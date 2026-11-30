@@ -75,7 +75,7 @@
     function fit(){if(!img.complete||!img.naturalWidth)return;const scale=Math.min((stage.clientWidth-24)/img.naturalWidth,(stage.clientHeight-20)/img.naturalHeight,1);img.style.width=`${Math.max(1,img.naturalWidth*scale*zoom)}px`;img.style.maxWidth='none';img.style.maxHeight='none';stage.classList.toggle('is-zoomed',zoom>1);meta.querySelector('[aria-label="配图适应窗口"]').textContent=zoom===1?'适应':Math.round(zoom*100)+'%'}
     function redraw(){
       const ids=indices(),owner=images[imageAt].owner;meta.querySelector('.gallery-name').textContent=names[owner];modal.querySelector('#counter').textContent=`${scope==='channel'?'本渠道':'全部配图'} · ${ids.indexOf(imageAt)+1} / ${ids.length}`;
-      film.innerHTML=ids.map((i,j)=>`<button type="button" class="gallery-thumb" data-image="${i}" aria-label="查看第${j+1}张原稿配图" aria-pressed="${i===imageAt}"><img src="${esc(images[i].src)}" loading="lazy" alt=""><small>${String(j+1).padStart(2,'0')}</small></button>`).join('');
+      film.innerHTML=ids.map((i,j)=>`<button type="button" class="gallery-thumb" data-image="${i}" aria-label="查看第${j+1}张原稿配图" aria-pressed="${i===imageAt}"><img src="${esc(images[i].src)}" loading="eager" alt=""><small>${String(j+1).padStart(2,'0')}</small></button>`).join('');
       source.href=`#source-image-${imageAt}`;zoom=1;stage.scrollTop=0;stage.scrollLeft=0;fit();
       requestAnimationFrame(()=>{const current=film.querySelector('[aria-pressed="true"]');if(current)film.scrollTo({left:Math.max(0,current.offsetLeft-film.clientWidth/2+current.offsetWidth/2),behavior:moving()?'smooth':'instant'})});
     }
