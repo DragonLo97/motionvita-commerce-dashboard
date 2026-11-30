@@ -1,0 +1,105 @@
+{
+  "sourceRows": 13747,
+  "sourceOrders": 5055,
+  "droppedFooterRows": 1,
+  "preservedMonths": [
+    "2026-09",
+    "2026-10"
+  ],
+  "newSkus": [
+    {
+      "code": "026112601",
+      "name": "动力之巅-包装袋（胶你PB/羊年）",
+      "spec": "默认规格",
+      "product": "materials",
+      "unit": "件",
+      "multiplier": 1
+    },
+    {
+      "code": "0121002",
+      "name": "耐力燃脂营养粉（酸樱桃味）10g*20袋/盒",
+      "spec": "动力之巅-耐力燃脂营养粉（酸樱桃味）10g*20袋/盒",
+      "product": "endurance",
+      "unit": "袋",
+      "multiplier": 20
+    }
+  ],
+  "summary": {
+    "2026-09": {
+      "orders": 4139,
+      "rows": 8718,
+      "allBusinessPayment": 288699.55,
+      "onlineStorePayment": 274724.15,
+      "allocated": 288699.62,
+      "onlineChannels": {
+        "天猫": 159247.04,
+        "拼多多": 56916.69,
+        "快手": 1024.9,
+        "抖音": 22622.6,
+        "京东POP": 5164.43,
+        "得物": 4807.99,
+        "小红书": 24940.5
+      }
+    },
+    "2026-10": {
+      "orders": 3197,
+      "rows": 7452,
+      "allBusinessPayment": 245241.76,
+      "onlineStorePayment": 191496.11,
+      "allocated": 245242.54,
+      "onlineChannels": {
+        "拼多多": 34935.78,
+        "天猫": 87733.56,
+        "抖音": 34874.8,
+        "得物": 4917.14,
+        "京东POP": 10775.83,
+        "快手": 1295.0,
+        "小红书": 16964.0
+      }
+    },
+    "2026-11": {
+      "orders": 5055,
+      "rows": 13747,
+      "allBusinessPayment": 290074.29,
+      "onlineStorePayment": 174902.43,
+      "allocated": 290094.02,
+      "onlineChannels": {
+        "拼多多": 37462.6,
+        "得物": 3360.43,
+        "京东POP": 5701.35,
+        "抖音": 68565.7,
+        "快手": 996.5,
+        "天猫": 54052.85,
+        "小红书": 4763.0
+      }
+    }
+  },
+  "oldNovemberOnlinePayment": 146095.13,
+  "materialAllocation": {
+    "orders": 1409,
+    "amount": 22027.18,
+    "unresolvedOrders": 32,
+    "unresolvedAmount": 966.82,
+    "byProduct": {
+      "isotonic-gel": 21845.41,
+      "red-bottle": 126.61,
+      "strength": 0.94,
+      "segment-gel": 15.65,
+      "beet": 27.31,
+      "protein": 1.39,
+      "endurance": 6.06,
+      "ultra": 3.81
+    }
+  },
+  "actualSalesUnchanged": [
+    152555,
+    159778
+  ],
+  "sourceLineOrderDifference": 19.73,
+  "novemberActualSalesUpdated": {
+    "amount": 174902.43,
+    "days": 29,
+    "end": "2026-11-29",
+    "basis": "按用户最新确认，使用新表网店销售实际支付额；跑鞋单品支付为0，不重复扣成本"
+  }
+}
