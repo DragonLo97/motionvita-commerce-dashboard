@@ -1,0 +1,843 @@
+{
+  "meta": {
+    "sourceUrl": "https://dragonlo97.github.io/motionvita-commerce-dashboard/design-preview.html",
+    "basis": "旺店通出库文件 · 网店销售 · 单品支付金额 · 应用11月抖音物料归回",
+    "updated": "2026-11-30",
+    "allocationSourceSha256": "c74c7004ad87cd15ae9112611ec7f8a16ef3cf7fd78001ea3f20dce678d32f04"
+  },
+  "products": [
+    {
+      "id": "segment-gel",
+      "name": "分段式电解质能量胶",
+      "image": "assets/product-segment-gel.png",
+      "color": "#40505e"
+    },
+    {
+      "id": "isotonic-gel",
+      "name": "等渗水合能量胶",
+      "image": "assets/product-isotonic-gel.png",
+      "color": "#428da8"
+    },
+    {
+      "id": "electrolyte",
+      "name": "多维电解质粉",
+      "image": "assets/product-electrolyte.png",
+      "color": "#a28fbf"
+    },
+    {
+      "id": "red-bottle",
+      "name": "动力小红瓶",
+      "image": "assets/product-red-bottle.png",
+      "color": "#cc7c8e"
+    },
+    {
+      "id": "gold",
+      "name": "金装赛速饮",
+      "image": "assets/product-gold.png",
+      "color": "#c89a52"
+    },
+    {
+      "id": "protein",
+      "name": "欧福蛋白饮",
+      "image": "assets/product-protein.png",
+      "color": "#6aab9e"
+    },
+    {
+      "id": "beet",
+      "name": "甜菜根液",
+      "image": "assets/product-beet.png",
+      "color": "#936c9b"
+    },
+    {
+      "id": "ultra",
+      "name": "清酸Ultra",
+      "image": "assets/product-ultra.png",
+      "color": "#647bb9"
+    },
+    {
+      "id": "strength",
+      "name": "速度力量粉",
+      "image": "assets/product-strength.png",
+      "color": "#76b7c7"
+    },
+    {
+      "id": "endurance",
+      "name": "耐力粉",
+      "image": "assets/product-endurance.png",
+      "color": "#b3b57e"
+    }
+  ],
+  "channels": [
+    {
+      "id": "抖音",
+      "name": "抖音"
+    },
+    {
+      "id": "天猫",
+      "name": "天猫"
+    },
+    {
+      "id": "拼多多",
+      "name": "拼多多"
+    },
+    {
+      "id": "京东自营",
+      "name": "京东自营"
+    },
+    {
+      "id": "京东POP",
+      "name": "京东POP"
+    },
+    {
+      "id": "小红书",
+      "name": "小红书"
+    },
+    {
+      "id": "快手",
+      "name": "快手"
+    },
+    {
+      "id": "得物",
+      "name": "得物"
+    },
+    {
+      "id": "视频号",
+      "name": "视频号"
+    }
+  ],
+  "periods": [
+    {
+      "id": "total",
+      "label": "11月累计 · 至29日",
+      "range": "11.01—11.29"
+    },
+    {
+      "id": "week",
+      "label": "本周 · 20—27日",
+      "range": "11.20—11.27",
+      "index": 0
+    }
+  ],
+  "rows": [
+    {
+      "channel": "抖音",
+      "product": "segment-gel",
+      "total": 1035.11,
+      "weeks": [
+        784.47
+      ]
+    },
+    {
+      "channel": "抖音",
+      "product": "isotonic-gel",
+      "total": 51254.03,
+      "weeks": [
+        14482.51
+      ]
+    },
+    {
+      "channel": "抖音",
+      "product": "electrolyte",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "抖音",
+      "product": "red-bottle",
+      "total": 8871.95,
+      "weeks": [
+        1809.17
+      ]
+    },
+    {
+      "channel": "抖音",
+      "product": "gold",
+      "total": 172.66,
+      "weeks": [
+        172.66
+      ]
+    },
+    {
+      "channel": "抖音",
+      "product": "protein",
+      "total": 102.8,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "抖音",
+      "product": "beet",
+      "total": 3538.41,
+      "weeks": [
+        15.9
+      ]
+    },
+    {
+      "channel": "抖音",
+      "product": "ultra",
+      "total": 1094.07,
+      "weeks": [
+        55.11
+      ]
+    },
+    {
+      "channel": "抖音",
+      "product": "strength",
+      "total": 530.08,
+      "weeks": [
+        145.19
+      ]
+    },
+    {
+      "channel": "抖音",
+      "product": "endurance",
+      "total": 1016.83,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "天猫",
+      "product": "segment-gel",
+      "total": 515.41,
+      "weeks": [
+        433.92
+      ]
+    },
+    {
+      "channel": "天猫",
+      "product": "isotonic-gel",
+      "total": 3520.84,
+      "weeks": [
+        1931.66
+      ]
+    },
+    {
+      "channel": "天猫",
+      "product": "electrolyte",
+      "total": 313.66,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "天猫",
+      "product": "red-bottle",
+      "total": 12238.56,
+      "weeks": [
+        2054.06
+      ]
+    },
+    {
+      "channel": "天猫",
+      "product": "gold",
+      "total": 1191.94,
+      "weeks": [
+        59.74
+      ]
+    },
+    {
+      "channel": "天猫",
+      "product": "protein",
+      "total": 9615.65,
+      "weeks": [
+        6614.59
+      ]
+    },
+    {
+      "channel": "天猫",
+      "product": "beet",
+      "total": 8014.8,
+      "weeks": [
+        472.04
+      ]
+    },
+    {
+      "channel": "天猫",
+      "product": "ultra",
+      "total": 15046.14,
+      "weeks": [
+        5544.55
+      ]
+    },
+    {
+      "channel": "天猫",
+      "product": "strength",
+      "total": 539.39,
+      "weeks": [
+        24.97
+      ]
+    },
+    {
+      "channel": "天猫",
+      "product": "endurance",
+      "total": 1298.04,
+      "weeks": [
+        621.2
+      ]
+    },
+    {
+      "channel": "拼多多",
+      "product": "segment-gel",
+      "total": 264.63,
+      "weeks": [
+        13.9
+      ]
+    },
+    {
+      "channel": "拼多多",
+      "product": "isotonic-gel",
+      "total": 9893.87,
+      "weeks": [
+        3587.11
+      ]
+    },
+    {
+      "channel": "拼多多",
+      "product": "electrolyte",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "拼多多",
+      "product": "red-bottle",
+      "total": 4118.67,
+      "weeks": [
+        646.53
+      ]
+    },
+    {
+      "channel": "拼多多",
+      "product": "gold",
+      "total": 34.5,
+      "weeks": [
+        19.8
+      ]
+    },
+    {
+      "channel": "拼多多",
+      "product": "protein",
+      "total": 8263.37,
+      "weeks": [
+        2744.39
+      ]
+    },
+    {
+      "channel": "拼多多",
+      "product": "beet",
+      "total": 4306.87,
+      "weeks": [
+        1432.91
+      ]
+    },
+    {
+      "channel": "拼多多",
+      "product": "ultra",
+      "total": 4786.09,
+      "weeks": [
+        2133.02
+      ]
+    },
+    {
+      "channel": "拼多多",
+      "product": "strength",
+      "total": 814.04,
+      "weeks": [
+        48.22
+      ]
+    },
+    {
+      "channel": "拼多多",
+      "product": "endurance",
+      "total": 1188.39,
+      "weeks": [
+        140.96
+      ]
+    },
+    {
+      "channel": "京东自营",
+      "product": "segment-gel",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "京东自营",
+      "product": "isotonic-gel",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "京东自营",
+      "product": "electrolyte",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "京东自营",
+      "product": "red-bottle",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "京东自营",
+      "product": "gold",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "京东自营",
+      "product": "protein",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "京东自营",
+      "product": "beet",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "京东自营",
+      "product": "ultra",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "京东自营",
+      "product": "strength",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "京东自营",
+      "product": "endurance",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "京东POP",
+      "product": "segment-gel",
+      "total": 36.38,
+      "weeks": [
+        36.38
+      ]
+    },
+    {
+      "channel": "京东POP",
+      "product": "isotonic-gel",
+      "total": 146.15,
+      "weeks": [
+        21.15
+      ]
+    },
+    {
+      "channel": "京东POP",
+      "product": "electrolyte",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "京东POP",
+      "product": "red-bottle",
+      "total": 3035.88,
+      "weeks": [
+        704.07
+      ]
+    },
+    {
+      "channel": "京东POP",
+      "product": "gold",
+      "total": 9.67,
+      "weeks": [
+        9.67
+      ]
+    },
+    {
+      "channel": "京东POP",
+      "product": "protein",
+      "total": 141.34,
+      "weeks": [
+        17.15
+      ]
+    },
+    {
+      "channel": "京东POP",
+      "product": "beet",
+      "total": 1145.23,
+      "weeks": [
+        60.82
+      ]
+    },
+    {
+      "channel": "京东POP",
+      "product": "ultra",
+      "total": 498.69,
+      "weeks": [
+        165.46
+      ]
+    },
+    {
+      "channel": "京东POP",
+      "product": "strength",
+      "total": 47.78,
+      "weeks": [
+        12.16
+      ]
+    },
+    {
+      "channel": "京东POP",
+      "product": "endurance",
+      "total": 533.77,
+      "weeks": [
+        108.8
+      ]
+    },
+    {
+      "channel": "小红书",
+      "product": "segment-gel",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "小红书",
+      "product": "isotonic-gel",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "小红书",
+      "product": "electrolyte",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "小红书",
+      "product": "red-bottle",
+      "total": 22.41,
+      "weeks": [
+        22.41
+      ]
+    },
+    {
+      "channel": "小红书",
+      "product": "gold",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "小红书",
+      "product": "protein",
+      "total": 299.35,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "小红书",
+      "product": "beet",
+      "total": 3382.5,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "小红书",
+      "product": "ultra",
+      "total": 1035.15,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "小红书",
+      "product": "strength",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "小红书",
+      "product": "endurance",
+      "total": 23.59,
+      "weeks": [
+        23.59
+      ]
+    },
+    {
+      "channel": "快手",
+      "product": "segment-gel",
+      "total": 21.54,
+      "weeks": [
+        21.54
+      ]
+    },
+    {
+      "channel": "快手",
+      "product": "isotonic-gel",
+      "total": 51.9,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "快手",
+      "product": "electrolyte",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "快手",
+      "product": "red-bottle",
+      "total": 715.39,
+      "weeks": [
+        131.0
+      ]
+    },
+    {
+      "channel": "快手",
+      "product": "gold",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "快手",
+      "product": "protein",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "快手",
+      "product": "beet",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "快手",
+      "product": "ultra",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "快手",
+      "product": "strength",
+      "total": 49.43,
+      "weeks": [
+        23.73
+      ]
+    },
+    {
+      "channel": "快手",
+      "product": "endurance",
+      "total": 106.56,
+      "weeks": [
+        12.03
+      ]
+    },
+    {
+      "channel": "得物",
+      "product": "segment-gel",
+      "total": 72.3,
+      "weeks": [
+        43.3
+      ]
+    },
+    {
+      "channel": "得物",
+      "product": "isotonic-gel",
+      "total": 39.34,
+      "weeks": [
+        18.67
+      ]
+    },
+    {
+      "channel": "得物",
+      "product": "electrolyte",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "得物",
+      "product": "red-bottle",
+      "total": 3096.74,
+      "weeks": [
+        760.98
+      ]
+    },
+    {
+      "channel": "得物",
+      "product": "gold",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "得物",
+      "product": "protein",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "得物",
+      "product": "beet",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "得物",
+      "product": "ultra",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "得物",
+      "product": "strength",
+      "total": 12.25,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "得物",
+      "product": "endurance",
+      "total": 12.25,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "视频号",
+      "product": "segment-gel",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "视频号",
+      "product": "isotonic-gel",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "视频号",
+      "product": "electrolyte",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "视频号",
+      "product": "red-bottle",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "视频号",
+      "product": "gold",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "视频号",
+      "product": "protein",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "视频号",
+      "product": "beet",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "视频号",
+      "product": "ultra",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "视频号",
+      "product": "strength",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    },
+    {
+      "channel": "视频号",
+      "product": "endurance",
+      "total": 0.0,
+      "weeks": [
+        0.0
+      ]
+    }
+  ]
+}

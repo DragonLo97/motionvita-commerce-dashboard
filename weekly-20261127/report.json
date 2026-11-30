@@ -1,0 +1,3235 @@
+{
+  "meta": {
+    "reportId": "2026-1120-1127-update-1130",
+    "title": "销售部门周报",
+    "period": "2026.11.20—11.27",
+    "month": "11月截至27日 · 待Excel精核",
+    "productPeriod": "11月累计至29日；本周20—27日"
+  },
+  "owners": [
+    {
+      "name": "子强",
+      "channel": "抖音",
+      "period": "11.20—11.26",
+      "lead": "GMV1.74万元、确收1.60万元，周报ROI1.68；话题曝光37.6万、能量胶近7日商品榜TOP10（原报截图）。",
+      "recommend": "把冬训套餐、素材、达人投放分组复盘；日播12小时与月销15万属于下月目标，先落实排班和预算。",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "11.20-11.26工作汇报",
+          "source_index": 0
+        },
+        {
+          "type": "p",
+          "text": "数据汇总",
+          "source_index": 1
+        },
+        {
+          "type": "p",
+          "text": "本月销售数据",
+          "source_index": 2
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "渠道",
+              "GMV",
+              "确收",
+              "退款率",
+              "销售占比",
+              "费用",
+              "roi"
+            ],
+            [
+              "店铺",
+              "73,857.37",
+              "61,962.04",
+              "16.11%",
+              "100.00%",
+              "30,533.25",
+              "2.03"
+            ],
+            [
+              "自营",
+              "56,661.43",
+              "46,271.87",
+              "18.34%",
+              "74.68%",
+              "25,208.67",
+              "1.84"
+            ],
+            [
+              "直播",
+              "30,777.03",
+              "28,240.46",
+              "8.24%",
+              "45.58%",
+              "18,081.12",
+              "1.56"
+            ],
+            [
+              "商品卡",
+              "25,884.40",
+              "18,031.41",
+              "30.34%",
+              "29.10%",
+              "7,127.55",
+              "2.53"
+            ],
+            [
+              "达人",
+              "17,195.94",
+              "15,690.17",
+              "8.76%",
+              "25.32%",
+              "5,324.58",
+              "2.95"
+            ]
+          ],
+          "source_index": 3
+        },
+        {
+          "type": "p",
+          "text": "本周销售数据",
+          "source_index": 5
+        },
+        {
+          "type": "p",
+          "text": "本周整体销售增长16.3%，其中自营增长9.28%，达人增长43.78%，其中主要是达人短视频产出增长157%",
+          "source_index": 6
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "渠道",
+              "GMV",
+              "确收",
+              "退款率",
+              "销售占比",
+              "费用",
+              "roi"
+            ],
+            [
+              "店铺",
+              "17,416.10",
+              "16,010.06",
+              "8.07%",
+              "100.00%",
+              "9,524.36",
+              "1.68"
+            ],
+            [
+              "自营",
+              "12,844.40",
+              "11,819.06",
+              "7.98%",
+              "28.20%",
+              "7,007.39",
+              "1.69"
+            ],
+            [
+              "直播",
+              "9,268.10",
+              "8,640.96",
+              "6.77%",
+              "17.40%",
+              "5,824.88",
+              "1.48"
+            ],
+            [
+              "商品卡",
+              "3,576.30",
+              "3,178.10",
+              "11.13%",
+              "10.80%",
+              "1,182.51",
+              "2.69"
+            ],
+            [
+              "达人",
+              "4,571.70",
+              "4,191.00",
+              "8.33%",
+              "9.30%",
+              "2,516.97",
+              "1.67"
+            ]
+          ],
+          "source_index": 7
+        },
+        {
+          "type": "p",
+          "text": "达人推广数据",
+          "source_index": 8
+        },
+        {
+          "type": "p",
+          "text": "目前抖音#动力之巅电解质能量胶话题已有325人参与，增加8条视频，曝光量37.6w，较上周增加5.3w",
+          "source_index": 9
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_1.jpeg",
+          "context": "目前抖音#动力之巅电解质能量胶话题已有325人参与，增加8条视频，曝光量37.6w，较上周增加5.3w",
+          "source_index": 10,
+          "sha256": "21532099d8cb78f632eec87fff87f315045fec8a4496ba214fe723c6ccad2442",
+          "source_part": "word/media/image1.jpeg"
+        },
+        {
+          "type": "p",
+          "text": "人群资产数据",
+          "source_index": 11
+        },
+        {
+          "type": "p",
+          "text": "本月截止25日经过达人推广及自播销售，动力之巅总人群资产已达到31.5w人，较上周增加3.7w人，其中A1人群25w，A2人群5.7w，A3人群0.8w。",
+          "source_index": 12
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_2.png",
+          "context": "本月截止25日经过达人推广及自播销售，动力之巅总人群资产已达到31.5w人，较上周增加3.7w人，其中A1人群25w，A2人群5.7w，A3人群0.8w。",
+          "source_index": 13,
+          "sha256": "94b837db4886d163a782147b1bb624282699d4a7a4a6d89b346b775e2e5d27b2",
+          "source_part": "word/media/image2.png"
+        },
+        {
+          "type": "p",
+          "text": "抖音大盘榜单",
+          "source_index": 14
+        },
+        {
+          "type": "p",
+          "text": "抖音近七天能量胶商品销售榜，等渗水合能量胶已提升到榜单top10，超过了康比特的黑胶和迈胜的能量胶链接，下个月目标前TOP5，对标ALL keep能量胶。",
+          "source_index": 15
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_3.png",
+          "context": "抖音近七天能量胶商品销售榜，等渗水合能量胶已提升到榜单top10，超过了康比特的黑胶和迈胜的能量胶链接，下个月目标前TOP5，对标ALL keep能量胶。",
+          "source_index": 16,
+          "sha256": "13a7040388b5cd27c43d07f098c505a5991f37d0f2781f8d350f0085e9498a80",
+          "source_part": "word/media/image3.png"
+        },
+        {
+          "type": "p",
+          "text": "二、上周重点工作",
+          "source_index": 17
+        },
+        {
+          "type": "p",
+          "text": "1. 直播",
+          "source_index": 18
+        },
+        {
+          "type": "p",
+          "text": "（1）货：",
+          "source_index": 19
+        },
+        {
+          "type": "p",
+          "text": "主卖机制：\n29.9=5支电解质能量胶+送5支能量胶\n59.9=10支电解质能量胶+送10支能量胶",
+          "source_index": 20
+        },
+        {
+          "type": "p",
+          "text": "89.9=15支电解质能量胶+送10支能量胶",
+          "source_index": 21
+        },
+        {
+          "type": "p",
+          "text": "（2）人",
+          "source_index": 22
+        },
+        {
+          "type": "p",
+          "text": "话术调整：主播话术推品由原来尽快买，调整为主推15支高客单价产品，本周多支数套餐有明显增长",
+          "source_index": 23
+        },
+        {
+          "type": "p",
+          "text": "（3）场：本周直播间销售以双12提前购主题为主，借助平台活动做促销",
+          "source_index": 24
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_4.png",
+          "context": "（3）场：本周直播间销售以双12提前购主题为主，借助平台活动做促销",
+          "source_index": 24,
+          "sha256": "09f2cbd8e069e0c5e0382e79c07b34817756a7901b44500b5dc9daf675da40dc",
+          "source_part": "word/media/image4.png"
+        },
+        {
+          "type": "p",
+          "text": "内容",
+          "source_index": 25
+        },
+        {
+          "type": "p",
+          "text": "本周共计产出视频素材44条，其中北京28条，邯郸16条，本周素材内容方向进行了调整，硬广素材主要以讲机制为主，本周投流TOP1素材消耗1759元，产出2623.9元，roi 149，TOP2素材为新素材，消耗306，产出508，roi1.66，新素材仍需要继续测试和培养。",
+          "source_index": 26
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_5.png",
+          "context": "本周共计产出视频素材44条，其中北京28条，邯郸16条，本周素材内容方向进行了调整，硬广素材主要以讲机制为主，本周投流TOP1素材消耗1759元，产出2623.9元，roi 149，TOP2素材为新素材，消耗306，产出508，roi1.66，新素材仍需要继续测试和培养。",
+          "source_index": 27,
+          "sha256": "f1d734cb4655d6ca1a101fecf98b4a2b73f12dc743861db0b720aac9c3ea4d09",
+          "source_part": "word/media/image5.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_6.png",
+          "context": "本周共计产出视频素材44条，其中北京28条，邯郸16条，本周素材内容方向进行了调整，硬广素材主要以讲机制为主，本周投流TOP1素材消耗1759元，产出2623.9元，roi 149，TOP2素材为新素材，消耗306，产出508，roi1.66，新素材仍需要继续测试和培养。",
+          "source_index": 27,
+          "sha256": "70f5a6463c90740f164f5aa9305addf15331c9662339ec1471c9268a683a82d9",
+          "source_part": "word/media/image6.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_7.png",
+          "context": "本周共计产出视频素材44条，其中北京28条，邯郸16条，本周素材内容方向进行了调整，硬广素材主要以讲机制为主，本周投流TOP1素材消耗1759元，产出2623.9元，roi 149，TOP2素材为新素材，消耗306，产出508，roi1.66，新素材仍需要继续测试和培养。",
+          "source_index": 27,
+          "sha256": "1ae24af7db3693957d0197f58e59f3afe80bd8225717d7dec8bf84206091ea8c",
+          "source_part": "word/media/image7.png"
+        },
+        {
+          "type": "p",
+          "text": "商品卡及达人短视频板块",
+          "source_index": 28
+        },
+        {
+          "type": "p",
+          "text": "本周商品卡投放共计销售5244.2，环比增长48%，消耗3256元，整体roi1.55",
+          "source_index": 29
+        },
+        {
+          "type": "p",
+          "text": "本周新增投放视频15条，目前出单视频48条，培养出2条主力视频，1条爱手工的小心心本月已销售1980，其次糊涂安逸平凡已销售706",
+          "source_index": 30
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_8.png",
+          "context": "本周新增投放视频15条，目前出单视频48条，培养出2条主力视频，1条爱手工的小心心本月已销售1980，其次糊涂安逸平凡已销售706",
+          "source_index": 31,
+          "sha256": "1de18199772d44cb7a97981e68271f0fcb2dda817ff42e8a47dcd08edf1f1bdb",
+          "source_part": "word/media/image8.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_9.png",
+          "context": "本周新增投放视频15条，目前出单视频48条，培养出2条主力视频，1条爱手工的小心心本月已销售1980，其次糊涂安逸平凡已销售706",
+          "source_index": 31,
+          "sha256": "efde73a3add372084f2b61610728ffd279acb79541af93b62aaf4c1157632c09",
+          "source_part": "word/media/image9.png"
+        },
+        {
+          "type": "p",
+          "text": "四、下月重点工作规划",
+          "source_index": 32
+        },
+        {
+          "type": "p",
+          "text": "对标ALL Keep能量胶",
+          "source_index": 33
+        },
+        {
+          "type": "p",
+          "text": "（1）排行榜TOP5",
+          "source_index": 34
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_10.png",
+          "context": "（1）排行榜TOP5",
+          "source_index": 35,
+          "sha256": "13a7040388b5cd27c43d07f098c505a5991f37d0f2781f8d350f0085e9498a80",
+          "source_part": "word/media/image3.png"
+        },
+        {
+          "type": "p",
+          "text": "（2）销售渠道：自营销售占比82%，其中自营直播占48%，达人销售占18%",
+          "source_index": 36
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_11.png",
+          "context": "（2）销售渠道：自营销售占比82%，其中自营直播占48%，达人销售占18%",
+          "source_index": 37,
+          "sha256": "baa135a86efee4ee4f47b6677fb0ee90bd4933517ffd992b2abe9199f6d2c6ec",
+          "source_part": "word/media/image10.png"
+        },
+        {
+          "type": "p",
+          "text": "（3）SKU分布",
+          "source_index": 38
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "SKU",
+              "价格",
+              "销售金额占比",
+              "TOP5排名"
+            ],
+            [
+              "青苹果6支",
+              "29.9",
+              "29.18%",
+              "1"
+            ],
+            [
+              "混合口味10支+送运动帽",
+              "59",
+              "20.17%",
+              "2"
+            ],
+            [
+              "混合口味6支",
+              "29.9",
+              "14.64%",
+              "3"
+            ],
+            [
+              "青苹果10支+送运动帽",
+              "59",
+              "13.44%",
+              "4"
+            ],
+            [
+              "凤梨10支+送运动帽",
+              "59",
+              "8.85%",
+              "5"
+            ],
+            [
+              "凤梨5支+送冰袖",
+              "29.9",
+              "",
+              ""
+            ],
+            [
+              "凤梨6支",
+              "29.9",
+              "",
+              ""
+            ],
+            [
+              "混合口味5支+送冰袖",
+              "29.9",
+              "",
+              ""
+            ],
+            [
+              "青苹果5支+送冰袖",
+              "29.9",
+              "",
+              ""
+            ]
+          ],
+          "source_index": 39
+        },
+        {
+          "type": "p",
+          "text": "抖音销售策略规划",
+          "source_index": 41
+        },
+        {
+          "type": "p",
+          "text": "1）推广方向：把等渗水合胶打造成冬训口粮胶第一选择，植入用户心智，冬训就选等渗水合胶",
+          "source_index": 42
+        },
+        {
+          "type": "p",
+          "text": "2）主打卖点：性价比高",
+          "source_index": 43
+        },
+        {
+          "type": "p",
+          "text": "投流视频测试，产出效果：价格机制>口感>胶盐同补",
+          "source_index": 44
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_12.png",
+          "context": "投流视频测试，产出效果：价格机制>口感>胶盐同补",
+          "source_index": 45,
+          "sha256": "12d8e88f2b8613ef7b0a215f5a25c8df50b4ee6858cdd8253a537b23edcbdc23",
+          "source_part": "word/media/image11.png"
+        },
+        {
+          "type": "p",
+          "text": "销售及推广策略",
+          "source_index": 46
+        },
+        {
+          "type": "p",
+          "text": "全线上架【胶你PB】补给包，利用【胶你PB】创意趣味话题+新包装+羊年专属定制作为噱头进行推广",
+          "source_index": 47
+        },
+        {
+          "type": "p",
+          "text": "自营直播：",
+          "source_index": 48
+        },
+        {
+          "type": "p",
+          "text": "①直播间主推机制，买5支送5支取消，恢复原价5支30元，用于抗价",
+          "source_index": 49
+        },
+        {
+          "type": "p",
+          "text": "②主播话术由比赛场景转为冬训场景，主推【胶你PB】羊年专属定制补给包，",
+          "source_index": 50
+        },
+        {
+          "type": "p",
+          "text": "59.9=10支+送10支，提高直播间客单价",
+          "source_index": 51
+        },
+        {
+          "type": "p",
+          "text": "③从12月份开始拉时长，由原日播6小时提升到日播12小时，根据荣荣排班情况，拉满15小时，直播间日销冲5000，月目标15w",
+          "source_index": 52
+        },
+        {
+          "type": "p",
+          "text": "达人板块",
+          "source_index": 53
+        },
+        {
+          "type": "p",
+          "text": "①借助【胶你PB】专属补给包话题，招募300+达人进行推广，至少发布300条视频（直播），新增曝光30w+",
+          "source_index": 54
+        },
+        {
+          "type": "p",
+          "text": "主推话题：冬训就选【胶你PB】专属定制补给包，不光顶，性价比超高",
+          "source_index": 55
+        },
+        {
+          "type": "p",
+          "text": "②为了激励达人能持续带货，开启达人战榜活动，销售榜单TOP达人，给予奖励",
+          "source_index": 56
+        },
+        {
+          "type": "p",
+          "text": "③批量已跑出的达人短视频销售模型，达人发布带货短视频后，给予投流支持，帮助更多达人快速出单，激发达人带货热情，本月达人短视频销售目标3w",
+          "source_index": 57
+        },
+        {
+          "type": "p",
+          "text": "④与兔子嗨跑营合作，借助【胶你PB】专属定制包及达人战榜活动，重点发展直播带货达人，本月达人直播带货销售目标2w",
+          "source_index": 58
+        },
+        {
+          "type": "p",
+          "text": "4）其他工作",
+          "source_index": 59
+        },
+        {
+          "type": "p",
+          "text": "寻找体考达人，提前建联、寄样铺视频，为明年体考做准备",
+          "source_index": 60
+        },
+        {
+          "type": "p",
+          "text": "支持需求",
+          "source_index": 61
+        },
+        {
+          "type": "p",
+          "text": "短视频素材支持，每周千川视频15条+7条主页视频",
+          "source_index": 62
+        },
+        {
+          "type": "p",
+          "text": "赛事活动现场需要子龙帮忙去建联更多优质达人",
+          "source_index": 63
+        },
+        {
+          "type": "p",
+          "text": "其他渠道如有线下活动，帮忙建联更多达人，如跑团有抖音粉丝3000人以上或内容能力比较出众的，也可以推荐给我",
+          "source_index": 64
+        },
+        {
+          "type": "p",
+          "text": "工作微信",
+          "source_index": 65
+        },
+        {
+          "type": "img",
+          "path": "week-assets/0_13.png",
+          "context": "工作微信",
+          "source_index": 66,
+          "sha256": "b7d8d7d9535dd0090e6d6871228c43b4f67047c48da6e645bb6df9c98ea208e3",
+          "source_part": "word/media/image12.png"
+        }
+      ],
+      "correction": "本区保留原报周期与字段；主汇总以金山表为主，差异见核对记录。"
+    },
+    {
+      "name": "葛玉变",
+      "channel": "天猫 · 小红书",
+      "period": "11.20—11.27",
+      "lead": "天猫净支付14236.35元，小红书46元；两店ROI分别3.5、5.6，跑团与公域分别追踪。",
+      "recommend": "保留稳定主链接，胶与半马/全马SKU分别测试；小红书建联55人、合作21人，逐条追踪内容与进店成交。",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "葛玉变11.20-11.27工作汇报",
+          "source_index": 0
+        },
+        {
+          "type": "p",
+          "text": "时间 | 2026年11月20日 - 11月27日",
+          "source_index": 2
+        },
+        {
+          "type": "p",
+          "text": "汇报人 | 葛玉变",
+          "source_index": 3
+        },
+        {
+          "type": "p",
+          "text": "上周数据汇总 【11月20日-11月27日】",
+          "source_index": 6
+        },
+        {
+          "type": "p",
+          "text": "动力之巅旗舰店+动健未来专营店：总成交金额14236元；跑团成交金额8800元；公域成交金额5436元",
+          "source_index": 8
+        },
+        {
+          "type": "p",
+          "text": "11月1日-11月27日总成交金额：51702元",
+          "source_index": 9
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "店铺",
+              "本期目标",
+              "净支付金额",
+              "完成率",
+              "总推广费",
+              "下周目标"
+            ],
+            [
+              "动力之巅旗舰店",
+              "30,000",
+              "8,341.57",
+              "27.8%",
+              "2,409",
+              "10000"
+            ],
+            [
+              "动健未来专营店",
+              "5,000",
+              "5,894.78",
+              "117.9%",
+              "1,036",
+              "8000"
+            ],
+            [
+              "小红书店铺",
+              "500",
+              "46.00",
+              "9.2%",
+              "0",
+              "500"
+            ],
+            [
+              "合计",
+              "35,500",
+              "14,282.35",
+              "40.2%",
+              "3,445",
+              "18500"
+            ]
+          ],
+          "source_index": 12
+        },
+        {
+          "type": "p",
+          "text": "流量和成交效率",
+          "source_index": 16
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "店铺",
+              "访客数",
+              "支付买家",
+              "支付转化率",
+              "人均净支付",
+              "投产比"
+            ],
+            [
+              "动力之巅旗舰店",
+              "4,866",
+              "126",
+              "2.59%",
+              "66.20",
+              "3.5"
+            ],
+            [
+              "动健未来专营店",
+              "12,874",
+              "21",
+              "0.16%",
+              "280.70",
+              "5.6"
+            ],
+            [
+              "小红书店铺",
+              "120",
+              "1",
+              "0.83%",
+              "46.00",
+              "/"
+            ]
+          ],
+          "source_index": 17
+        },
+        {
+          "type": "p",
+          "text": "店铺人群资产数据",
+          "source_index": 18
+        },
+        {
+          "type": "p",
+          "text": "本月截至11月27日经过店铺推广及线下拉新，动力之巅旗舰店总人群资产为：10.2w人，较上周期10月底（1.1w人），增加9.1w人。",
+          "source_index": 19
+        },
+        {
+          "type": "p",
+          "text": "动力之巅专营店总人群资产为：2.9w人，较上周期10月底（0.2w人），增加2.7w人。",
+          "source_index": 20
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_1.png",
+          "context": "动力之巅专营店总人群资产为：2.9w人，较上周期10月底（0.2w人），增加2.7w人。",
+          "source_index": 21,
+          "sha256": "1b4b7ced147adec91c01de8fd4e9b7856cae79579c7d9e3543815c92ac28e0aa",
+          "source_part": "word/media/image1.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_2.png",
+          "context": "动力之巅专营店总人群资产为：2.9w人，较上周期10月底（0.2w人），增加2.7w人。",
+          "source_index": 22,
+          "sha256": "fa165ea617bdfa59e0387d74c4a070abdb8513df7ff09b2829bf416eadcadbef",
+          "source_part": "word/media/image2.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_3.png",
+          "context": "动力之巅专营店总人群资产为：2.9w人，较上周期10月底（0.2w人），增加2.7w人。",
+          "source_index": 23,
+          "sha256": "3f02afd30b66b87766313c98ee5853cdf491cb1b7f10481f54023c0c7e009a01",
+          "source_part": "word/media/image3.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_4.png",
+          "context": "动力之巅专营店总人群资产为：2.9w人，较上周期10月底（0.2w人），增加2.7w人。",
+          "source_index": 24,
+          "sha256": "90f881df56761957b06b03de415973c3780f724f355a7155cd6532e51700a408",
+          "source_part": "word/media/image4.png"
+        },
+        {
+          "type": "p",
+          "text": "店铺整体运动规划",
+          "source_index": 25
+        },
+        {
+          "type": "p",
+          "text": "1、TOP SPU",
+          "source_index": 26
+        },
+        {
+          "type": "p",
+          "text": "目前主推的是能量胶、赛速饮、蛋白饮三个品。",
+          "source_index": 27
+        },
+        {
+          "type": "p",
+          "text": "旗舰店能量胶近30天新上榜，排名58，近30天支付件数：161件；总销量556件",
+          "source_index": 28
+        },
+        {
+          "type": "p",
+          "text": "专营店能量胶近7天新上榜，排名38，目前链接总销量116件",
+          "source_index": 29
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_5.png",
+          "context": "专营店能量胶近7天新上榜，排名38，目前链接总销量116件",
+          "source_index": 30,
+          "sha256": "ffbdb0f461b87e3b3a030bf10984040dcf6ce4edb7d4619fc18ee39144ef7146",
+          "source_part": "word/media/image5.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_6.png",
+          "context": "专营店能量胶近7天新上榜，排名38，目前链接总销量116件",
+          "source_index": 31,
+          "sha256": "29360b4daa0807206f325b143c6e3aeca2c9982260d5d963c99355fa6cef88e3",
+          "source_part": "word/media/image6.png"
+        },
+        {
+          "type": "p",
+          "text": "sku设置：计划有稳定成交的链接里面都设置能量胶以及全半马套餐sku提升客单价的同时为后续的赛事复购客户做蓄水【做复购立减劵】",
+          "source_index": 33
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_7.png",
+          "context": "sku设置：计划有稳定成交的链接里面都设置能量胶以及全半马套餐sku提升客单价的同时为后续的赛事复购客户做蓄水【做复购立减劵】",
+          "source_index": 34,
+          "sha256": "52f3977055fe70704c2d41e1b295ef1165b8aac4847dd044a780cb9de168334d",
+          "source_part": "word/media/image7.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_8.png",
+          "context": "sku设置：计划有稳定成交的链接里面都设置能量胶以及全半马套餐sku提升客单价的同时为后续的赛事复购客户做蓄水【做复购立减劵】",
+          "source_index": 35,
+          "sha256": "ab3c347aa3ad674001d13be2f81094d6eb4a6b85376ad852b2a96642330c7d88",
+          "source_part": "word/media/image8.png"
+        },
+        {
+          "type": "p",
+          "text": "推广设置：全站推广+关键词推广+内容推广（直播加热、视频加热）",
+          "source_index": 36
+        },
+        {
+          "type": "p",
+          "text": "主品链接分别起两个链接，全半马套餐链接（替换此前养的有成交的链接，跑鞋链接以及u先试用链接）",
+          "source_index": 37
+        },
+        {
+          "type": "p",
+          "text": "有稳定成交的链接放全站推广：有稳定消耗，整体投产比在30%以内；",
+          "source_index": 38
+        },
+        {
+          "type": "p",
+          "text": "全站消耗不出去的链接，放关键词推广：调关键词出价，尽量控制在单次点击消耗在0.5元左右；能量胶只添加：能量胶、盐丸相关词汇，精准词即人群，养计划，提高店铺资产人群】主品能量胶走内容加热，增加进店方可以及成交转化",
+          "source_index": 39
+        },
+        {
+          "type": "p",
+          "text": "内容推广侧：不断测试视频素材，择优。提升进店和转化。目前近7天计划投产0.63.",
+          "source_index": 40
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_9.png",
+          "context": "内容推广侧：不断测试视频素材，择优。提升进店和转化。目前近7天计划投产0.63.",
+          "source_index": 41,
+          "sha256": "50bf69c84dec274bf121007ff117f931ce54c9bdfc0c3f498bfd7dde5b139889",
+          "source_part": "word/media/image9.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_10.png",
+          "context": "内容推广侧：不断测试视频素材，择优。提升进店和转化。目前近7天计划投产0.63.",
+          "source_index": 41,
+          "sha256": "146b00dd97b789e0866bb51adf6a29e83c2237d3e38ef4a472fa7b13f6e46c44",
+          "source_part": "word/media/image10.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_11.png",
+          "context": "内容推广侧：不断测试视频素材，择优。提升进店和转化。目前近7天计划投产0.63.",
+          "source_index": 43,
+          "sha256": "e505358d564f730152cca160011584be5bfa16f1980562176f42b10d4d99b780",
+          "source_part": "word/media/image11.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_12.png",
+          "context": "内容推广侧：不断测试视频素材，择优。提升进店和转化。目前近7天计划投产0.63.",
+          "source_index": 44,
+          "sha256": "72790e08508320eb63794c37605db48a97622e273360750e666107da841ddacf",
+          "source_part": "word/media/image12.png"
+        },
+        {
+          "type": "p",
+          "text": "产品链接优化工作：",
+          "source_index": 48
+        },
+        {
+          "type": "p",
+          "text": "建联跑团以及站外引流活动，提前储备新店商品链接以及未来新品链接提前做计划，竞品分析以及评价储备、主副图详情页收集工作。",
+          "source_index": 49
+        },
+        {
+          "type": "p",
+          "text": "小红书建联私域55人，合作21人。【活动持续进行】",
+          "source_index": 50
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_13.png",
+          "context": "小红书建联私域55人，合作21人。【活动持续进行】",
+          "source_index": 51,
+          "sha256": "e9fdae3c6f57dca7dad274aaaefb753e592073cf436b6256d8bf9086575d0da2",
+          "source_part": "word/media/image13.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_14.jpeg",
+          "context": "小红书建联私域55人，合作21人。【活动持续进行】",
+          "source_index": 51,
+          "sha256": "44984a5721174d4898b191304eac3394afa243649f170a3a82a73d9aa2aa89d4",
+          "source_part": "word/media/image14.jpeg"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_15.jpeg",
+          "context": "小红书建联私域55人，合作21人。【活动持续进行】",
+          "source_index": 51,
+          "sha256": "2738c8af470f3a78d50a176556f6e937c99d94a93a47a5dfb272136d5e35b6a8",
+          "source_part": "word/media/image15.jpeg"
+        },
+        {
+          "type": "p",
+          "text": "2.天猫渠道销售sku",
+          "source_index": 52
+        },
+        {
+          "type": "p",
+          "text": "【目前主推：低客单sku做引流，限购1-5件；高客单sku规格做回购立减劵】",
+          "source_index": 53
+        },
+        {
+          "type": "p",
+          "text": "有稳定成交的链接里面都设置能量胶以及全半马套餐sku提升客单价的同时为后续的赛事复购客户做蓄水",
+          "source_index": 54
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_16.png",
+          "context": "有稳定成交的链接里面都设置能量胶以及全半马套餐sku提升客单价的同时为后续的赛事复购客户做蓄水",
+          "source_index": 55,
+          "sha256": "53ec9a528f1bfb052a5ec63067f8170562dc7b7af22dbb69cf5c9566ac794f99",
+          "source_part": "word/media/image16.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_17.png",
+          "context": "有稳定成交的链接里面都设置能量胶以及全半马套餐sku提升客单价的同时为后续的赛事复购客户做蓄水",
+          "source_index": 56,
+          "sha256": "eb2921f1d464a929369396073a444dfece1aadf6acff2337ad77a490ed422163",
+          "source_part": "word/media/image17.png"
+        },
+        {
+          "type": "p",
+          "text": "店铺工作细节",
+          "source_index": 57
+        },
+        {
+          "type": "p",
+          "text": "关注平台活动，提报活动，优先提报有稳定成交的链接！！！",
+          "source_index": 59
+        },
+        {
+          "type": "p",
+          "text": "店铺超级88活动提报；店铺推广计划调整，视频推广择优测试",
+          "source_index": 60
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_18.png",
+          "context": "店铺超级88活动提报；店铺推广计划调整，视频推广择优测试",
+          "source_index": 61,
+          "sha256": "2de323fe7645adc308f1fb774a181af070ddb72262135b94478d5436b696357a",
+          "source_part": "word/media/image18.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_19.png",
+          "context": "店铺超级88活动提报；店铺推广计划调整，视频推广择优测试",
+          "source_index": 61,
+          "sha256": "dea4aad67e029e0f8a90344ae6460a907f3e071b2fd5be1f3fdcb14a3c557a46",
+          "source_part": "word/media/image19.png"
+        },
+        {
+          "type": "p",
+          "text": "能量胶对标竞品：迈胜黑胶，全半马套餐链接",
+          "source_index": 66
+        },
+        {
+          "type": "p",
+          "text": "其次随时同步站外引流种草，抖音推冬训套餐，天猫同步商品链接以及sku进行引流收割，蓄水",
+          "source_index": 67
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_20.png",
+          "context": "其次随时同步站外引流种草，抖音推冬训套餐，天猫同步商品链接以及sku进行引流收割，蓄水",
+          "source_index": 68,
+          "sha256": "535bdabaad830dda9887c92003c25560e574290f25ad3c1fa4f15ea314bb3efe",
+          "source_part": "word/media/image20.png"
+        },
+        {
+          "type": "p",
+          "text": "主要分析参考竞品的曝光来源，对应的支付买家数主要来源，以及客群分析。择优学习",
+          "source_index": 69
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_21.png",
+          "context": "主要分析参考竞品的曝光来源，对应的支付买家数主要来源，以及客群分析。择优学习",
+          "source_index": 70,
+          "sha256": "596ac9154d679e8ee8d27011dbe56d0ddc1b4f01b93e1a2dea00547171460902",
+          "source_part": "word/media/image21.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_22.png",
+          "context": "主要分析参考竞品的曝光来源，对应的支付买家数主要来源，以及客群分析。择优学习",
+          "source_index": 71,
+          "sha256": "e2c12bbaf6a5f455ff166882278d31668b09040f7135c526a8257ba8ab65bc06",
+          "source_part": "word/media/image22.png"
+        },
+        {
+          "type": "p",
+          "text": "Sku规格：参考热卖规格黑胶咖啡味占比41%；可以考虑：金装赛速饮+能量胶，主推测试。",
+          "source_index": 72
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_23.png",
+          "context": "Sku规格：参考热卖规格黑胶咖啡味占比41%；可以考虑：金装赛速饮+能量胶，主推测试。",
+          "source_index": 73,
+          "sha256": "25c004941cdfc31412952e28da50aa6fc0932f445979837efc7f079fa79ad25a",
+          "source_part": "word/media/image23.png"
+        },
+        {
+          "type": "p",
+          "text": "全半马套餐spu对应的规格，热卖的是半马套餐规格，可以参考，主推测试。过程中调整。",
+          "source_index": 83
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_24.png",
+          "context": "全半马套餐spu对应的规格，热卖的是半马套餐规格，可以参考，主推测试。过程中调整。",
+          "source_index": 84,
+          "sha256": "5d030ea40abd9ba8375fac67de3e963dd83ec3aa95f544c44de39cb886b9724c",
+          "source_part": "word/media/image24.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/1_25.png",
+          "context": "全半马套餐spu对应的规格，热卖的是半马套餐规格，可以参考，主推测试。过程中调整。",
+          "source_index": 85,
+          "sha256": "e2c12bbaf6a5f455ff166882278d31668b09040f7135c526a8257ba8ab65bc06",
+          "source_part": "word/media/image22.png"
+        }
+      ],
+      "correction": "本区保留原报周期与字段；主汇总以金山表为主，差异见核对记录。"
+    },
+    {
+      "name": "周晨",
+      "channel": "拼多多",
+      "period": "11.19—11.25",
+      "lead": "原报三店周经营数据分列；蛋白粉竞品材料已整理，规格、价格及配方比较并入本周专题。",
+      "recommend": "套餐按跑量与距离区分，记录实付、退款和单品构成；蛋白粉口味与售价建议仍需统一到最终打样任务书。",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "周晨11.19-11.25工作汇报",
+          "source_index": 0
+        },
+        {
+          "type": "p",
+          "text": "时间丨2026年11.19日-11月25日",
+          "source_index": 1
+        },
+        {
+          "type": "p",
+          "text": "汇报人丨周晨",
+          "source_index": 2
+        },
+        {
+          "type": "p",
+          "text": "上周拼多多数据汇总",
+          "source_index": 4
+        },
+        {
+          "type": "p",
+          "text": "本月销售数据",
+          "source_index": 5
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "店铺",
+              "GMV",
+              "退款金额",
+              "支付买家",
+              "访客数",
+              "推广花费",
+              "去退roi"
+            ],
+            [
+              "动力之巅旗舰店",
+              "11080.4",
+              "1498.18",
+              "472",
+              "4979",
+              "3089",
+              "3.1"
+            ],
+            [
+              "动建未来食品保健专营店",
+              "26095",
+              "1436.39",
+              "362",
+              "5337",
+              "4244",
+              "5.8"
+            ],
+            [
+              "动力之颠动建未来专卖店",
+              "318",
+              "83.14",
+              "8",
+              "307",
+              "0",
+              "/"
+            ]
+          ],
+          "source_index": 6
+        },
+        {
+          "type": "p",
+          "text": "本周销售数据",
+          "source_index": 13
+        },
+        {
+          "type": "p",
+          "text": "退款后成交总金额汇总",
+          "source_index": 14
+        },
+        {
+          "type": "p",
+          "text": "动力之巅旗舰店：总成交金额4206.81元;跑团成交金额0元；达人成交金额0元",
+          "source_index": 15
+        },
+        {
+          "type": "p",
+          "text": "动建未来食品保健专营店：总成交金额6251.58元;跑团成交金额479元；达人成交金额0元",
+          "source_index": 16
+        },
+        {
+          "type": "p",
+          "text": "动力之巅专卖店：总成交金额67.2元；跑团成交金额0；达人成交金额0元",
+          "source_index": 17
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "店铺名称",
+              "本周目标",
+              "GMV",
+              "退款金额",
+              "完成度",
+              "支付买家数",
+              "访客数",
+              "总推广花费",
+              "去退投产",
+              "下周目标"
+            ],
+            [
+              "旗舰店",
+              "5568",
+              "4206.81",
+              "719.6",
+              "75%",
+              "229",
+              "2801",
+              "1106",
+              "3.16",
+              "5568"
+            ],
+            [
+              "专营店",
+              "6960",
+              "6251.58",
+              "518",
+              "89%",
+              "",
+              "",
+              "995",
+              "",
+              "6960"
+            ],
+            [
+              "专卖店",
+              "1000",
+              "67.5",
+              "9.5",
+              "6.75%",
+              "2",
+              "70",
+              "0",
+              "/",
+              "1000"
+            ]
+          ],
+          "source_index": 18
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_1.png",
+          "context": "动力之巅专卖店：总成交金额67.2元；跑团成交金额0；达人成交金额0元",
+          "source_index": 20,
+          "sha256": "8d5a2d8adf157031d80ab6aa486f463d0187cc76e7c0ef9347b65c35a120047f",
+          "source_part": "word/media/image1.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_2.png",
+          "context": "动力之巅专卖店：总成交金额67.2元；跑团成交金额0；达人成交金额0元",
+          "source_index": 21,
+          "sha256": "0259cfc9cc5f7af53c3fd4147f07b16b3af5ea759dc16d6e73b2e5f417fc3cc5",
+          "source_part": "word/media/image2.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_3.png",
+          "context": "动力之巅专卖店：总成交金额67.2元；跑团成交金额0；达人成交金额0元",
+          "source_index": 29,
+          "sha256": "675cd5130f30a27e558d584b21cdc97a920038f02b614fed0023c87a241c8f47",
+          "source_part": "word/media/image3.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_4.png",
+          "context": "动力之巅专卖店：总成交金额67.2元；跑团成交金额0；达人成交金额0元",
+          "source_index": 30,
+          "sha256": "7e9d3dc6aff5a3a37d3392bde73c9c4535af690a44a020e2b6174831a794de3d",
+          "source_part": "word/media/image4.png"
+        },
+        {
+          "type": "p",
+          "text": "主要工作内容",
+          "source_index": 38
+        },
+        {
+          "type": "p",
+          "text": "1.本周主要销售链接是能量胶的链接，主要销售的规格是2支、10支规格",
+          "source_index": 39
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_5.png",
+          "context": "1.本周主要销售链接是能量胶的链接，主要销售的规格是2支、10支规格",
+          "source_index": 40,
+          "sha256": "bce3084ba6e774a2bab196a130165d489392ab7d6ac8b9905c79a373564110c3",
+          "source_part": "word/media/image5.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_6.png",
+          "context": "1.本周主要销售链接是能量胶的链接，主要销售的规格是2支、10支规格",
+          "source_index": 41,
+          "sha256": "63199056151c5198832b4a1d3020ce661e7a0d0f97a42f5cfa3ce5753f985a11",
+          "source_part": "word/media/image6.png"
+        },
+        {
+          "type": "p",
+          "text": "冬训营链接",
+          "source_index": 42
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_7.png",
+          "context": "冬训营链接",
+          "source_index": 43,
+          "sha256": "7afacd4399f7fd701fbda163baf991e980b0e0dbe9db0cf22c43677b1e98528a",
+          "source_part": "word/media/image7.png"
+        },
+        {
+          "type": "p",
+          "text": "主图生成",
+          "source_index": 44
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_8.png",
+          "context": "主图生成",
+          "source_index": 45,
+          "sha256": "93a4229e1faac3cf574ca13c2d0c3405337201dd80e6f5898604aae9ddc66056",
+          "source_part": "word/media/image8.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_9.png",
+          "context": "主图生成",
+          "source_index": 45,
+          "sha256": "08991a1598120b017d8fc826b14fd2cd7381bc988ebbc04715ccb1bc2495a548",
+          "source_part": "word/media/image9.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_10.png",
+          "context": "主图生成",
+          "source_index": 45,
+          "sha256": "59edd722a5fc3241c1096f55f7225bb1c9c3566daefd78656e374cb4df829621",
+          "source_part": "word/media/image10.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_11.png",
+          "context": "主图生成",
+          "source_index": 46,
+          "sha256": "d9c85f4e8a983f67ace8fa52fc0b60b640d225c71d2df2d3f34b7bf4065ae5a4",
+          "source_part": "word/media/image11.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_12.png",
+          "context": "主图生成",
+          "source_index": 46,
+          "sha256": "fcf43edc204b9f2672e6fa949d8158f7033d6541934f2cb612907031dcaf769e",
+          "source_part": "word/media/image12.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_13.png",
+          "context": "主图生成",
+          "source_index": 46,
+          "sha256": "ab28764d948c913aeca683dd368ed832ef357790894617496ce6fdf50480cad4",
+          "source_part": "word/media/image13.png"
+        },
+        {
+          "type": "p",
+          "text": "专营店登上了食品行业畅销榜和保健食品热门关注榜",
+          "source_index": 58
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_14.png",
+          "context": "专营店登上了食品行业畅销榜和保健食品热门关注榜",
+          "source_index": 59,
+          "sha256": "46d2c83e08a840629290d79db11018c58320bb793f1fafdee08dfe17a948f632",
+          "source_part": "word/media/image14.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_15.png",
+          "context": "专营店登上了食品行业畅销榜和保健食品热门关注榜",
+          "source_index": 60,
+          "sha256": "3bcef6fd96de9259e1403c9f58c5d2b59dce10459aa86463837e83d7b75407dc",
+          "source_part": "word/media/image15.png"
+        },
+        {
+          "type": "p",
+          "text": "2.日常比价链接修改",
+          "source_index": 61
+        },
+        {
+          "type": "img",
+          "path": "week-assets/2_16.png",
+          "context": "2.日常比价链接修改",
+          "source_index": 62,
+          "sha256": "2db20d9361133a7103743dde536db85fef84e4c8c0c4935f73759595bd02a386",
+          "source_part": "word/media/image16.png"
+        },
+        {
+          "type": "p",
+          "text": "蛋白粉竞品分析",
+          "source_index": 65
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "执行摘要\n本次对标覆盖市面 9 款在售蛋白粉。主流规格为 750g、价格带 187–231 元，蛋白含量普遍达到 75%。竞品\"重数\"竞争已白热化（4–6 重），高价产品均由代言或实测数据背书支撑。建议本品定位\"75%高蛋白 + 三重精准矩阵 + 179 元左右\"，以实测数据和快中慢三段吸收话术建立差异化，优先抢占赛霸所在的 750g 主流价格带。"
+            ]
+          ],
+          "source_index": 66
+        },
+        {
+          "type": "p",
+          "text": "一、分析背景与目标",
+          "source_index": 67
+        },
+        {
+          "type": "p",
+          "text": "本报告针对拟开发的「750g 三重矩阵蛋白粉」，对市面 9 款在售竞品进行对标分析，数据来源为《750g三重矩阵蛋白竞品.xlsx》。该表以 WPS 单元格内嵌图片形式存储了各竞品的产品主图与成分/营养图，本次分析已将 18 张内嵌图片逐一提取并按坐标对应到品牌，识别其中文字信息，形成完整对标。",
+          "source_index": 68
+        },
+        {
+          "type": "p",
+          "text": "分析目标：明确主流价格带与规格、拆解竞品蛋白矩阵与配方卖点、给出本品的定价与产品定义建议。",
+          "source_index": 69
+        },
+        {
+          "type": "p",
+          "text": "二、竞品全维度对比表",
+          "source_index": 70
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "品牌",
+              "价格(元)",
+              "规格",
+              "蛋白重数",
+              "蛋白含量",
+              "每份蛋白",
+              "配方/核心卖点",
+              "口味"
+            ],
+            [
+              "赛霸",
+              "187",
+              "750g",
+              "三重乳清",
+              "未标注",
+              "25份",
+              "浓缩+分离+水解乳清+牛初乳+酪蛋白，主打\"干净配料\"",
+              "抹茶"
+            ],
+            [
+              "训练怪兽",
+              "231",
+              "750g",
+              "单一乳清",
+              "浓缩乳清≥94%",
+              "22g/份",
+              "冻干草莓、德国进口乳清、奥赛中国指定、陈康代言",
+              "草莓酸奶"
+            ],
+            [
+              "foyes 6重",
+              "189",
+              "750g",
+              "六重",
+              "72%",
+              "≈21.6g/份",
+              "浓缩/分离乳清+浓缩牛奶+酪蛋白+分离牛乳+分离卵清",
+              "花生牛乳"
+            ],
+            [
+              "迈斯朋克 6重",
+              "152.88",
+              "1.8磅",
+              "六重",
+              "未标注",
+              "未标注",
+              "六重蛋白矩阵+3项专利益生菌+沛力肽，200亿",
+              "香蕉牛奶"
+            ],
+            [
+              "foyes 速生",
+              "249",
+              "未标注",
+              "多重",
+              "75%",
+              "≈22.8g/份",
+              "高倍亮氨酸、强势增肌扩维、赠摇杯",
+              "抹茶"
+            ],
+            [
+              "hotrule 6重",
+              "319",
+              "4磅/1.30kg",
+              "六重",
+              "70%（六种蛋白≥90%）",
+              "30g/份",
+              "菊粉益生菌LP28+MCT+乌龙茶，学生蛋白加油站",
+              "草莓酸奶"
+            ],
+            [
+              "北欧海盗",
+              "129",
+              "750g",
+              "四重",
+              "未标注",
+              "30g/份",
+              "乳清+鸡蛋+分离牛肉+浓缩牛奶蛋白+6种益生菌",
+              "椰奶"
+            ],
+            [
+              "foyes 长效",
+              "189",
+              "750g",
+              "四阶快慢",
+              "75%（乳清≥60%）",
+              "30g/份",
+              "8h长效、95%消化利用率、江南大学联合实测",
+              "椰香蜜瓜"
+            ],
+            [
+              "康比特",
+              "299",
+              "750g",
+              "单一乳清",
+              "75%",
+              "22.5g/份",
+              "益生菌0.1%+水苏糖+牛磺酸+维B族，苏炳添代言",
+              "香草牛奶"
+            ]
+          ],
+          "source_index": 71
+        },
+        {
+          "type": "p",
+          "text": "注：价格区间 129–319 元，均价约 216 元，中位价 189 元；其中 5 款集中在 187–249 元的主流带。",
+          "source_index": 72
+        },
+        {
+          "type": "p",
+          "text": "三、核心洞察",
+          "source_index": 73
+        },
+        {
+          "type": "p",
+          "text": "（一）750g 是绝对主流规格",
+          "source_index": 74
+        },
+        {
+          "type": "p",
+          "text": "9 款中 6 款为 750g，定价集中在 187–231 元（赛霸 187、foyes 189、训练怪兽 231）。",
+          "source_index": 75
+        },
+        {
+          "type": "p",
+          "text": "（二）\"重数\"已陷入军备竞赛",
+          "source_index": 76
+        },
+        {
+          "type": "p",
+          "text": "4 重、6 重产品遍地，本品若做\"三重\"单纯拼数字并不占优（3 < 6）。",
+          "source_index": 77
+        },
+        {
+          "type": "p",
+          "text": "（三）高价逻辑靠\"背书+实测\"",
+          "source_index": 78
+        },
+        {
+          "type": "p",
+          "text": "训练怪兽靠奥赛中国/陈康代言、康比特靠苏炳添代言、foyes 靠江南大学 8h 长效与 95% 消化率实测。卖到 249–319 元的产品均靠信任背书支撑，而非单纯堆砌蛋白种类。",
+          "source_index": 79
+        },
+        {
+          "type": "p",
+          "text": "（四）foyes 以同一套蛋白做产品矩阵",
+          "source_index": 80
+        },
+        {
+          "type": "p",
+          "text": "foyes 形成 6 重（日常 189）→ 速生（增肌 249）→ 长效（8h 189）的产品矩阵，以不同功能场景切分同一蛋白体系，这是最值得借鉴的打法。",
+          "source_index": 81
+        },
+        {
+          "type": "p",
+          "text": "四、本品产品建议",
+          "source_index": 82
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "维度",
+              "建议",
+              "依据"
+            ],
+            [
+              "定价",
+              "169–189 元起步，不超过 199 元",
+              "750g 主流锚点为赛霸 187、foyes 189；三重概念在缺乏背书前不宜定高价"
+            ],
+            [
+              "蛋白含量",
+              "≥75%，每份≥22g",
+              "75% 已是主流入场券（foyes速生/长效、康比特均为 75%）"
+            ],
+            [
+              "配方",
+              "浓缩+分离+水解乳清构成\"三重\"，另加益生菌或亮氨酸等功能点",
+              "对标赛霸三重乳清；益生菌已成迈斯朋克/hotrule/康比特标配"
+            ],
+            [
+              "传播话术",
+              "避开\"比6重少\"，改打\"三重精准矩阵·快中慢三段吸收\"+实测数据",
+              "借鉴 foyes 长效\"四阶快慢矩阵+95%消化率\"逻辑"
+            ],
+            [
+              "背书投入",
+              "优先检测报告/实测数据，其次达人代言",
+              "竞品高价均由背书支撑，无背书只能走性价比路线"
+            ],
+            [
+              "口味",
+              "抹茶、花生牛乳、草莓酸奶",
+              "甜品化口味为主流，避开传统巧克力味"
+            ]
+          ],
+          "source_index": 83
+        },
+        {
+          "type": "p",
+          "text": "五、结论",
+          "source_index": 84
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "核心结论\n建议将本品定位为\"75%高蛋白 + 三重精准矩阵 + 179 元左右\"，以实测数据和吸收话术建立差异化，首要对标并抢占赛霸（187 元）所在的 750g 主流价格带，在建立品牌背书之前不宜冲入 249 元以上价位。"
+            ]
+          ],
+          "source_index": 85
+        },
+        {
+          "type": "p",
+          "text": "协助处理京东自营业务",
+          "source_index": 87
+        },
+        {
+          "type": "p",
+          "text": "协助新来运营处理京东自营店铺各个模块业务",
+          "source_index": 88
+        },
+        {
+          "type": "p",
+          "text": "下周销售策略",
+          "source_index": 90
+        },
+        {
+          "type": "p",
+          "text": "下周销售策略（马拉松赛季尾声，转向冬训 + 越野赛道）",
+          "source_index": 91
+        },
+        {
+          "type": "p",
+          "text": "背景：常规马拉松单款能量胶流量下滑，从单品售卖切换为距离场景化组合套餐，主打冬训长距离拉练、越野赛补给，覆盖：冬训 10km、冬训 20km、冬训半马、冬训全马、越野 10km、越野 30km、越野 100km 共 7 套场景套餐；兼顾原有单品销售，稳住投产，拉高客单价，承接冬训跑步人群流量。",
+          "source_index": 92
+        },
+        {
+          "type": "p",
+          "text": "套餐 SKU 规划（7 套场景组合，以能量胶为核心，搭配蛋清蛋白饮）",
+          "source_index": 93
+        },
+        {
+          "type": "p",
+          "text": "逻辑：按跑步距离的实际补给需求搭配，冬训侧重日常长距离拉练；越野侧重长时间户外、电解质补给，套餐整体比单独购买优惠，提升成套下单意愿",
+          "source_index": 94
+        },
+        {
+          "type": "p",
+          "text": "表格",
+          "source_index": 95
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "套餐名称",
+              "产品组合思路",
+              "目标人群"
+            ],
+            [
+              "冬训 10km 套餐",
+              "能量胶 + 赛速饮；短距离间歇、有氧训练补给，训练后恢复",
+              "入门跑者，日常冬训慢跑"
+            ],
+            [
+              "冬训 20km 套餐",
+              "能量胶+赛速饮+清酸片+蛋白饮；周末长距离 LSD 拉练",
+              "进阶跑者，备战来年马拉松"
+            ],
+            [
+              "冬训半马套餐",
+              "能量胶+赛速饮+清酸片+蛋白饮；模拟半马比赛完整补给",
+              "半马备赛人群，冬训模拟赛"
+            ],
+            [
+              "冬训全马套餐",
+              "能量胶+赛速饮+清酸片+蛋白饮；全马冬训长距离拉练",
+              "全马备赛硬核跑者"
+            ],
+            [
+              "越野 10km 套餐",
+              "便携能量胶组合，轻量化，适合短距离越野进山",
+              "入门越野玩家"
+            ],
+            [
+              "越野 30km 套餐",
+              "小红瓶+能量胶，蛋白饮做中途恢复；长时山地爬升消耗大",
+              "中级越野选手"
+            ],
+            [
+              "越野 100km 套餐",
+              "大套装，能量胶混合+赛速饮+蛋白饮；超长耐力补给，主打高客单",
+              "硬核超马越野玩家，利润款"
+            ]
+          ],
+          "source_index": 96
+        }
+      ],
+      "correction": "本区保留原报周期与字段；主汇总以金山表为主，差异见核对记录。"
+    },
+    {
+      "name": "狄佳欣",
+      "channel": "京东自营",
+      "period": "11.20—11.27",
+      "lead": "本周核心推进裸采蛋白粉、采销资源、仓配与新品起量；原报GMV997元、ROI2.27，与金山销售口径另列核对。",
+      "recommend": "优先交付750g样品与完整背标、同口径竞品表、裸采报价及锁价条件；赛事直播、白名单与补贴均列待落地。",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "动力之巅｜京东自营渠道周报",
+          "source_index": 0
+        },
+        {
+          "type": "p",
+          "text": "统计周期：2026年11月20日—11月27日",
+          "source_index": 1
+        },
+        {
+          "type": "p",
+          "text": "汇报人：狄佳欣",
+          "source_index": 2
+        },
+        {
+          "type": "p",
+          "text": "一、本周核心数据汇总",
+          "source_index": 3
+        },
+        {
+          "type": "p",
+          "text": "本周店铺总成交金额997元，成交件数18件；访客数92人，浏览量395次；推广端以账户搭建与小额测试为主，投产比2.27。联合线下业务员共同推进店铺关注人数已达2021人。",
+          "source_index": 4
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_1.png",
+          "context": "本周店铺总成交金额997元，成交件数18件；访客数92人，浏览量395次；推广端以账户搭建与小额测试为主，投产比2.27。联合线下业务员共同推进店铺关注人数已达2021人。",
+          "source_index": 5,
+          "sha256": "b8d8c6989938c0915e793445619e3e2d2b287b887ab188ae55a8073702f56244",
+          "source_part": "word/media/image1.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_2.png",
+          "context": "本周店铺总成交金额997元，成交件数18件；访客数92人，浏览量395次；推广端以账户搭建与小额测试为主，投产比2.27。联合线下业务员共同推进店铺关注人数已达2021人。",
+          "source_index": 5,
+          "sha256": "8bf0cd08a343972146937995516938807a1f0eb8246a19848a73b0d6bc55dba0",
+          "source_part": "word/media/image2.png"
+        },
+        {
+          "type": "p",
+          "text": "表1　本周核心数据概览",
+          "source_index": 6
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "指标",
+              "本周",
+              "上周环比",
+              "说明"
+            ],
+            [
+              "店铺GMV（元）",
+              "997",
+              "128.69%",
+              "自然流量转化为主，新品未形成贡献"
+            ],
+            [
+              "成交单量（单）",
+              "10",
+              "150%",
+              "以在售单品小额成交为主"
+            ],
+            [
+              "成交件数（件）",
+              "18",
+              "350%",
+              "与单量走势基本同步"
+            ],
+            [
+              "访客数（人）",
+              "92",
+              "109.09%",
+              "基础流量盘平稳"
+            ],
+            [
+              "浏览量（次）",
+              "395",
+              "98.49%",
+              "详情页承接能力待新品补位"
+            ],
+            [
+              "投产比（ROI）",
+              "2.27",
+              "××",
+              "暂不具备规模投放参考性"
+            ]
+          ],
+          "source_index": 7
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_3.png",
+          "context": "表1　本周核心数据概览",
+          "source_index": 9,
+          "sha256": "ce967d11cd789f1c8cfd89b9087671528658ac730adb20688c76924f327bb0d2",
+          "source_part": "word/media/image3.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_4.jpeg",
+          "context": "表1　本周核心数据概览",
+          "source_index": 10,
+          "sha256": "cfb63b6c62a02fe91c3a081b8e0737abedd004e3918e9cebdd979d89a7398375",
+          "source_part": "word/media/image4.jpeg"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_5.jpeg",
+          "context": "表1　本周核心数据概览",
+          "source_index": 10,
+          "sha256": "937a7f43311e1f6c6e2a416367ca5f6909d23de6e99b184c5931d401141716fc",
+          "source_part": "word/media/image5.jpeg"
+        },
+        {
+          "type": "p",
+          "text": "二、本周重点工作内容",
+          "source_index": 11
+        },
+        {
+          "type": "p",
+          "text": "本周工作围绕“新品上新链路打通”与“赛事资源前置对接”两条主线展开：一方面完成后台运维、商品搭建、组套设计、条码核对、入仓筹备与采控提报等基础铺垫工作；另一方面与平台采销就全年资源、双计模式、产品矩阵、供应链机制、清货玩法与竞争环境完成一轮系统面谈，形成后续打法输入。",
+          "source_index": 12
+        },
+        {
+          "type": "p",
+          "text": "（一）日常自营运营工作",
+          "source_index": 13
+        },
+        {
+          "type": "p",
+          "text": "1. 开启会员权益。",
+          "source_index": 14
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_6.png",
+          "context": "1. 开启会员权益。",
+          "source_index": 15,
+          "sha256": "e4c1016918454b4ca84da338ddfd84d8f96172ab15b954ce9c46d3007d16c8c5",
+          "source_part": "word/media/image6.png"
+        },
+        {
+          "type": "p",
+          "text": "2. 日常商品SPU/SKU搭建。",
+          "source_index": 16
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_7.png",
+          "context": "2. 日常商品SPU/SKU搭建。",
+          "source_index": 16,
+          "sha256": "01cf7b870b5625a1b6ac840035331f77bf2517acabe78fed021ffc39cf92d722",
+          "source_part": "word/media/image7.png"
+        },
+        {
+          "type": "p",
+          "text": "3. 条码核对。对照包装标签、入仓单据与后台SKU逐条核对条码，统一规格命名规则，梳理条码缺失与不一致项，形成待补清单反馈对接人，避免入仓验收与扫码上柜环节出现卡单。",
+          "source_index": 17
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_8.png",
+          "context": "3. 条码核对。对照包装标签、入仓单据与后台SKU逐条核对条码，统一规格命名规则，梳理条码缺失与不一致项，形成待补清单反馈对接人，避免入仓验收与扫码上柜环节出现卡单。",
+          "source_index": 17,
+          "sha256": "b6d09e3af1c918e0d9438aab4971cc6e26c489d4aa9b5385f70f89f6a76bc0d7",
+          "source_part": "word/media/image8.png"
+        },
+        {
+          "type": "p",
+          "text": "4. 公域视频推广，绑定商品链接。",
+          "source_index": 18
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_9.png",
+          "context": "4. 公域视频推广，绑定商品链接。",
+          "source_index": 19,
+          "sha256": "bedf2b2e4023b71ab5a10b015df389e1255f580b9214fafc05c483e0ec787075",
+          "source_part": "word/media/image9.png"
+        },
+        {
+          "type": "p",
+          "text": "体验官建联",
+          "source_index": 20
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_10.png",
+          "context": "体验官建联",
+          "source_index": 21,
+          "sha256": "a201d22d10b7cce998e2fce0a11cc6da5c2ecc42ab01fd9e9ff884077d57e8d2",
+          "source_part": "word/media/image10.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_11.png",
+          "context": "体验官建联",
+          "source_index": 22,
+          "sha256": "10732c1b0c339655b2831a256351ed7d4492c6215f185a3b8251d02f688f1055",
+          "source_part": "word/media/image11.png"
+        },
+        {
+          "type": "p",
+          "text": "（二）采销深度面谈记录",
+          "source_index": 23
+        },
+        {
+          "type": "p",
+          "text": "本周与平台采销围绕全年资源、双计模式、产品矩阵、供应链机制、清货玩法与竞争环境六个议题开展深度面谈，按议题顺序记录如下。",
+          "source_index": 24
+        },
+        {
+          "type": "p",
+          "text": "1. ✅ 采销对接资源：2场赛事直播、京东健康（线下可以进行软装配置以及合作）、AI营养师社群维护",
+          "source_index": 25
+        },
+        {
+          "type": "p",
+          "text": "1.赛事直播资源：协商置换两场官方赛事直播，单场时长1小时；直播内可实现品牌展位露出、品牌LOGO展示，同时挂载商品直达链接，依托赛事流量完成品牌曝光与商品引流。",
+          "source_index": 26
+        },
+        {
+          "type": "p",
+          "text": "2. AI营养师社群运营资源：平台提供AI营养师，用于私域社群人群维护、运动营养科普、用户咨询答疑，持续沉淀精准运动人群，做长期种草和用户复购运营。",
+          "source_index": 27
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_12.jpeg",
+          "context": "2. AI营养师社群运营资源：平台提供AI营养师，用于私域社群人群维护、运动营养科普、用户咨询答疑，持续沉淀精准运动人群，做长期种草和用户复购运营。",
+          "source_index": 27,
+          "sha256": "b0be807d3c131247a96da9dc4eccfd65f6c97dae7292d5b929ed5a58ac9467a8",
+          "source_part": "word/media/image12.jpeg"
+        },
+        {
+          "type": "p",
+          "text": "3. 常规平台营销坑位资源：争取类目日常活动坑位、新品推荐坑位等基础流量资源，配合新品冷启动、节点活动，补充常态化曝光渠道。",
+          "source_index": 28
+        },
+        {
+          "type": "p",
+          "text": "②平台双计模式操作规则对接。（投的越多，广告消耗可以折算对冲毛保，相当于 “投得多，毛利考核压力变小 ”这套打法，对标竞品赛霸，该品牌依托京东自营广告双计政策放量起量",
+          "source_index": 29
+        },
+        {
+          "type": "p",
+          "text": "③全品类产品矩阵规划。围绕蛋白粉主线推进三项工作：市场预判：乳清原料持续下行，头部竞品降价，下半年蛋白粉赛道价格内卷，抓住窗口期控成本抢红利。新品矩阵：肌酸软糖、甜菜根软糖差异化新品；蛋白饮作为潜力补充；蛋白粉（核心）规划桶内单支分装；也可以研发袋装蛋白咖（红黄蓝优先级）",
+          "source_index": 30
+        },
+        {
+          "type": "p",
+          "text": "④供应链合作与新品补充协议、裸采价格锁定机制。就新品补充协议的供货范围、交付周期、质量责任与账期条款交换意见；裸采价格锁定方面，明确锁价周期、锁量门槛与调价触发条件，争取原料价格波动下的成本确定性，同时保留节点促销的价格弹性，为后续活动报价留出空间。",
+          "source_index": 31
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_13.png",
+          "context": "④供应链合作与新品补充协议、裸采价格锁定机制。就新品补充协议的供货范围、交付周期、质量责任与账期条款交换意见；裸采价格锁定方面，明确锁价周期、锁量门槛与调价触发条件，争取原料价格波动下的成本确定性，同时保留节点促销的价格弹性，为后续活动报价留出空间。",
+          "source_index": 32,
+          "sha256": "9fe53056a6f6e88056dec6c8de988f298331afdf72605ae4f4b26ae9dc02bb87",
+          "source_part": "word/media/image13.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_14.jpeg",
+          "context": "④供应链合作与新品补充协议、裸采价格锁定机制。就新品补充协议的供货范围、交付周期、质量责任与账期条款交换意见；裸采价格锁定方面，明确锁价周期、锁量门槛与调价触发条件，争取原料价格波动下的成本确定性，同时保留节点促销的价格弹性，为后续活动报价留出空间。",
+          "source_index": 33,
+          "sha256": "ba182c84aa3e2603bd1f9d985317841b4e72b4c51ed8b741fe5ece645ab7e106",
+          "source_part": "word/media/image14.jpeg"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_15.jpeg",
+          "context": "④供应链合作与新品补充协议、裸采价格锁定机制。就新品补充协议的供货范围、交付周期、质量责任与账期条款交换意见；裸采价格锁定方面，明确锁价周期、锁量门槛与调价触发条件，争取原料价格波动下的成本确定性，同时保留节点促销的价格弹性，为后续活动报价留出空间。",
+          "source_index": 33,
+          "sha256": "da207bb58b835012c9387dfa8fac44d6096f5bca1eae5e9e2f78fc22f9937c10",
+          "source_part": "word/media/image15.jpeg"
+        },
+        {
+          "type": "p",
+          "text": "关键决策：蛋白粉产品按乳清为主、少量添加分离乳清（成本高）和牛奶蛋白的配方方向推进。蛋白粉配方采用乳清、分离乳清、牛奶蛋白三重结构，优先保证乳清含量最高，分离乳清可少量添加控制成本。",
+          "source_index": 34
+        },
+        {
+          "type": "p",
+          "text": "- 问题：需快速推进蛋白粉产品落地，抢占市场守住基本销量，暂未明确国内裸采蛋白粉的供货定价标准。",
+          "source_index": 35
+        },
+        {
+          "type": "p",
+          "text": "- 决策依据：既匹配市场用户对乳清蛋白的核心需求，又能控制原料成本，符合快速落地抢占市场的目标。",
+          "source_index": 36
+        },
+        {
+          "type": "p",
+          "text": "运营环节需开启平台智能补贴券，该补贴由广告部承担，利于提升销售。",
+          "source_index": 37
+        },
+        {
+          "type": "p",
+          "text": "智能补贴券（投放越多、滚动补贴额度越高这套玩法），圈内拿来对标、最典型的就是 FoYes（FourYes 赴野士）",
+          "source_index": 38
+        },
+        {
+          "type": "p",
+          "text": "⑤轻货仓开白与1元赠品秒杀玩法。梳理滞销与临期老品清单，按“组合搭赠—限时折扣—资源位清仓”分层盘活；轻货仓白名单开通明确前置条件与提报路径，加快低周转品入仓；1元赠品秒杀作为拉新与评价积累玩法，重点解决新品零销量、零评价的冷启动问题，先跑通小流量模型再放大。",
+          "source_index": 39
+        },
+        {
+          "type": "p",
+          "text": "⑥行业原料行情与头部竞品研判。就乳清蛋白等核心原料的价格走势、供给紧张度与采购节奏交换判断，为成本与定价预留缓冲；竞品层面重点研判康比特、FOYES、ON、迈胜等头部品牌在产品结构、价格带、榜单占位与内容打法上的差异，明确我方在性价比与场景化两条路径上的切入点，作为下一步竞品分析与差异化定位的输入。",
+          "source_index": 40
+        },
+        {
+          "type": "img",
+          "path": "week-assets/5_16.png",
+          "context": "⑥行业原料行情与头部竞品研判。就乳清蛋白等核心原料的价格走势、供给紧张度与采购节奏交换判断，为成本与定价预留缓冲；竞品层面重点研判康比特、FOYES、ON、迈胜等头部品牌在产品结构、价格带、榜单占位与内容打法上的差异，明确我方在性价比与场景化两条路径上的切入点，作为下一步竞品分析与差异化定位的输入。",
+          "source_index": 41,
+          "sha256": "ce2560bf22cee9ff4392e6371bada916bdb3629b3e93ad55f7696087190d5de6",
+          "source_part": "word/media/image16.png"
+        },
+        {
+          "type": "p",
+          "text": "三、本周工作卡点与现存问题",
+          "source_index": 42
+        },
+        {
+          "type": "p",
+          "text": "卡点1：采控审核滞后。采控绑定与供货关系提报后审核周期不可控，商品虽已完成主档搭建，但供货资格未闭环，导致上架时间不可预判，连带影响后续活动报名的节点前置。改进思路：按商品分批提报并建立审核台账，逐条记录提报时间与当前节点，对超期项主动向采销发起跟催；同时准备备选品项，避免单点卡审导致整批上新延后。",
+          "source_index": 43
+        },
+        {
+          "type": "p",
+          "text": "卡点2：新品尚处入仓筹备与在途阶段。改进思路：按“先主仓后分仓”的顺序优先完成核心仓入库，形成可售库存后再做分仓铺货；同步跟进到仓验收与上柜节奏，把入仓完成时间锁定在赛事开跑前的安全窗口内。",
+          "source_index": 44
+        },
+        {
+          "type": "p",
+          "text": "卡点3：轻货仓白名单待开通。",
+          "source_index": 45
+        },
+        {
+          "type": "p",
+          "text": "卡点5：新品无基础销量，无法申报新品活动。改进思路：以赛事线下引流、1元赠品秒杀与低价引流款组合破冰，先完成首批真实订单与评价积累；再叠加站内小额投放测试点击率与转化率，数据达标后再放大预算，避免无依据投流。",
+          "source_index": 46
+        },
+        {
+          "type": "p",
+          "text": "四、下周重点工作计划",
+          "source_index": 47
+        },
+        {
+          "type": "p",
+          "text": "下周以“上海马拉松赛事”为第一优先级，其余工作围绕上新闭环与四季度打法筹备同步推进，做到货品、活动、流量三条线在赛事节点前完成合拢。",
+          "source_index": 48
+        },
+        {
+          "type": "p",
+          "text": "1. 全力备战上海马拉松赛事，完成新品基础曝光与销量突破。倒排赛事节点完成货品备货与库存落位，按参赛动线配置赛前、赛中、赛后三段套餐及配套优惠券；站内以关键词与推荐位承接赛事搜索流量，站外以赛事物料与社群做人群导入；赛事期以转化与评价积累为核心目标，赛后按数据回流复盘投放效率，形成可复用的赛事运营模型。",
+          "source_index": 49
+        },
+        {
+          "type": "p",
+          "text": "2. 持续跟进采控审核与新品入仓闭环。逐条跟催提报节点，推动主仓入库与分仓铺货落地，确保赛事期形成稳定可售库存，上架后第一时间完成信息复核与活动挂接。",
+          "source_index": 50
+        },
+        {
+          "type": "p",
+          "text": "3. 跟进轻货仓开白、清货权限与新品资源申请。推动白名单开通与清货权限落地，同步申请新品所需的资源位、补贴券与内容分发支持，把资源申请节点前置到活动排期之前。",
+          "source_index": 51
+        },
+        {
+          "type": "p",
+          "text": "4. 敲定四季度爆品打法与增量规划。明确四季度主推爆品与各品类增量目标，完成TOP3 SPU的对标方案（对标竞品规格、价格带与卖点），并统一全渠道推广节奏，使站内投放、内容种草与线下赛事形成同一套人群与预算安排。",
+          "source_index": 52
+        }
+      ],
+      "correction": "本区保留原报周期与字段；主汇总以金山表为主，差异见核对记录。"
+    },
+    {
+      "name": "杨乐",
+      "channel": "快手 · 视频号 · 得物",
+      "period": "11.20—11.26",
+      "lead": "快手净支付138.5元、得物871元；视频号0元。达人建联41人、寄样13份，直播15场暂未转化。",
+      "recommend": "区分体考与马拉松场景，小预算验证素材；寄样到发布、挂车到订单逐级追踪，避免只看曝光。",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "杨乐11.20-11.26工作汇报",
+          "source_index": 0
+        },
+        {
+          "type": "p",
+          "text": "时间：2026.11.20-2026.11.26",
+          "source_index": 1
+        },
+        {
+          "type": "p",
+          "text": "汇报人：杨乐",
+          "source_index": 2
+        },
+        {
+          "type": "p",
+          "text": "上周数据汇总",
+          "source_index": 3
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "店铺名称",
+              "净支付金额\n【剔除退款】",
+              "支付买家数",
+              "访客数",
+              "总推广花费",
+              "投产比",
+              ""
+            ],
+            [
+              "快手-动力之巅官方旗舰店",
+              "138.5",
+              "5",
+              "460",
+              "25",
+              "0",
+              ""
+            ],
+            [
+              "视频号-动力之巅",
+              "0",
+              "0",
+              "0",
+              "/",
+              "/",
+              ""
+            ],
+            [
+              "得物-北京麦克",
+              "871",
+              "36",
+              "838",
+              "185",
+              "0.67"
+            ],
+            [
+              "月至今",
+              "1009.5",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "source_index": 4
+        },
+        {
+          "type": "p",
+          "text": "工作事项",
+          "source_index": 6
+        },
+        {
+          "type": "p",
+          "text": "1.体考套餐上架得物和快手（修改小红瓶详情页，各sku图，副图）",
+          "source_index": 7
+        },
+        {
+          "type": "p",
+          "text": "2.内容：",
+          "source_index": 8
+        },
+        {
+          "type": "p",
+          "text": "设计端：优化各套餐的头图及sku图，制作海报4张，",
+          "source_index": 9
+        },
+        {
+          "type": "p",
+          "text": "短视频端：体考套餐视频上传10条，科普内容0条",
+          "source_index": 10
+        },
+        {
+          "type": "p",
+          "text": "得物：好物众测开箱精选-体考耐力套餐提报20套，目前返0条",
+          "source_index": 11
+        },
+        {
+          "type": "p",
+          "text": "达人建联：41人，邮寄样品13位，已收回视频1条。其中三人需费用（脱严正700/条，图文类博主1000元/月/账号，黑皮6k）",
+          "source_index": 12
+        },
+        {
+          "type": "p",
+          "text": "工作中遇到的问题",
+          "source_index": 13
+        },
+        {
+          "type": "p",
+          "text": "快手：",
+          "source_index": 14
+        },
+        {
+          "type": "p",
+          "text": "店铺主页单条视频曝光不破百，需协助出科普知识内容视频（每周3-5条），田径内容相关。",
+          "source_index": 15
+        },
+        {
+          "type": "p",
+          "text": "达人：体育类达人无网感，且未开通橱窗，100粉丝达人还要费用，目前沟通达人以种草为主，发产品耐力套餐/爆发套餐各1套",
+          "source_index": 16
+        },
+        {
+          "type": "p",
+          "text": "投流计划跑不动，降低投产；需要优质田径体育相关内容（已沟通调整方向，需要子龙总配合协调）",
+          "source_index": 17
+        },
+        {
+          "type": "p",
+          "text": "得物",
+          "source_index": 18
+        },
+        {
+          "type": "p",
+          "text": "投流：得物新耐力套餐投流计划开启，roi2，测试中。",
+          "source_index": 19
+        },
+        {
+          "type": "p",
+          "text": "2.能量胶：好物评价邮寄产品20件，目前已回收14条内容，能量胶曝光8242次，转化订单2单，60元",
+          "source_index": 20
+        },
+        {
+          "type": "img",
+          "path": "week-assets/3_1.png",
+          "context": "2.能量胶：好物评价邮寄产品20件，目前已回收14条内容，能量胶曝光8242次，转化订单2单，60元",
+          "source_index": 21,
+          "sha256": "6d42042ce5ec90c7df765eb12fa6e215f57e0109fb59d785fec0d06d5c547714",
+          "source_part": "word/media/image1.png"
+        },
+        {
+          "type": "p",
+          "text": "上周投流计划：调整投流计划侧重体考主套餐，调至roi1.6进行测试",
+          "source_index": 22
+        },
+        {
+          "type": "img",
+          "path": "week-assets/3_2.png",
+          "context": "上周投流计划：调整投流计划侧重体考主套餐，调至roi1.6进行测试",
+          "source_index": 23,
+          "sha256": "245694775ae470c4f8351d48617b1bc351523d1d3b565c24218454e34fef80c8",
+          "source_part": "word/media/image2.png"
+        },
+        {
+          "type": "p",
+          "text": "内容：视频上传10条，实拍视频5条",
+          "source_index": 25
+        },
+        {
+          "type": "img",
+          "path": "week-assets/3_3.png",
+          "context": "内容：视频上传10条，实拍视频5条",
+          "source_index": 26,
+          "sha256": "e746fc71f64fa59c9fa810620867f5ca02138362c56ad2cd4aeee2d9c0a4775a",
+          "source_part": "word/media/image3.png"
+        },
+        {
+          "type": "p",
+          "text": "4.直播无产出：开播15场，观看直播人数681人，主讲能量胶，无产出。",
+          "source_index": 27
+        },
+        {
+          "type": "p",
+          "text": "是否考虑切换田径类产品讲解，还是后续体考和马拉松分开直播间",
+          "source_index": 28
+        },
+        {
+          "type": "img",
+          "path": "week-assets/3_4.png",
+          "context": "是否考虑切换田径类产品讲解，还是后续体考和马拉松分开直播间",
+          "source_index": 29,
+          "sha256": "64014951978ea5f779acf3cf809218d2813bce598481f18bf04109949c9af571",
+          "source_part": "word/media/image4.png"
+        },
+        {
+          "type": "p",
+          "text": "视频号",
+          "source_index": 32
+        },
+        {
+          "type": "p",
+          "text": "类目申请问题，目前搁置。",
+          "source_index": 33
+        },
+        {
+          "type": "p",
+          "text": "下周工作计划",
+          "source_index": 34
+        },
+        {
+          "type": "p",
+          "text": "得物平台：新链接耐力套餐做基础权重，开箱精选3条",
+          "source_index": 35
+        },
+        {
+          "type": "p",
+          "text": "内容：设计：图文类知识科普内容输出5张，视频类科普输出3条，实拍视频3条，沟通剪辑视频调整方向，可以参考战泵",
+          "source_index": 36
+        },
+        {
+          "type": "p",
+          "text": "达人：日常打招呼10人，建联3人，预计周打招呼70人，建联20人，邮寄产品10人",
+          "source_index": 37
+        },
+        {
+          "type": "p",
+          "text": "快手和得物调整投流计划",
+          "source_index": 38
+        },
+        {
+          "type": "p",
+          "text": "得物人群画像",
+          "source_index": 40
+        },
+        {
+          "type": "img",
+          "path": "week-assets/3_5.png",
+          "context": "得物人群画像",
+          "source_index": 41,
+          "sha256": "2c22aa5ef98a3717a6b424b8b667d09bf7bea430c3a36fec515d9457cdacba30",
+          "source_part": "word/media/image5.png"
+        },
+        {
+          "type": "img",
+          "path": "week-assets/3_6.png",
+          "context": "得物人群画像",
+          "source_index": 41,
+          "sha256": "cd8da10821746fab35b3ab63d89680f281fa5df168a842390af62941cc8d4010",
+          "source_part": "word/media/image6.png"
+        },
+        {
+          "type": "p",
+          "text": "快手人群画像：12-17岁的青少年，主要活跃时间集中在中午，晚上及凌晨",
+          "source_index": 44
+        },
+        {
+          "type": "img",
+          "path": "week-assets/3_7.png",
+          "context": "快手人群画像：12-17岁的青少年，主要活跃时间集中在中午，晚上及凌晨",
+          "source_index": 45,
+          "sha256": "8c23f9261da3dfc5a07289d6016dae71c8aad12219f29b5d2f899557315b668c",
+          "source_part": "word/media/image7.png"
+        }
+      ],
+      "correction": "本区保留原报周期与字段；主汇总以金山表为主，差异见核对记录。"
+    },
+    {
+      "name": "以田",
+      "channel": "京东POP",
+      "period": "11.20—11.26",
+      "lead": "原报支付1094元、月累计5133元、ROI1.28；3家新店上链接，继续低预算测词测图。",
+      "recommend": "按店铺分别记录新链接曝光、点击和支付，先积累真实反馈，再扩大预算。",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "11.20--11.26工作汇报",
+          "source_index": 0
+        },
+        {
+          "type": "p",
+          "text": "上周数据汇总",
+          "source_index": 1
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "店铺名称",
+              "本周目标",
+              "支付金额",
+              "完成度",
+              "支付买家数",
+              "访客数",
+              "总推广花费",
+              "投产比",
+              "下周目标"
+            ],
+            [
+              "动力之巅旗舰店",
+              "3000",
+              "1094",
+              "36%",
+              "16",
+              "463",
+              "726",
+              "1.28",
+              "3000"
+            ]
+          ],
+          "source_index": 2
+        },
+        {
+          "type": "p",
+          "text": "上周完成1094元，月至今完成5133元。",
+          "source_index": 3
+        },
+        {
+          "type": "img",
+          "path": "week-assets/4_1.png",
+          "context": "上周完成1094元，月至今完成5133元。",
+          "source_index": 4,
+          "sha256": "10521cfdb0b918bba0948f6f844c0afa7a8ef21105911278c5fd4637a0bf6c83",
+          "source_part": "word/media/image1.png"
+        },
+        {
+          "type": "p",
+          "text": "二、工作事项",
+          "source_index": 5
+        },
+        {
+          "type": "p",
+          "text": "三个新店铺链接全部完成上架",
+          "source_index": 6
+        },
+        {
+          "type": "p",
+          "text": "新主图、新sku图跟新",
+          "source_index": 7
+        },
+        {
+          "type": "p",
+          "text": "2、能量胶、速耐饮小红瓶、清酸片商品推广适时优化，投产比下调",
+          "source_index": 8
+        },
+        {
+          "type": "img",
+          "path": "week-assets/4_2.png",
+          "context": "2、能量胶、速耐饮小红瓶、清酸片商品推广适时优化，投产比下调",
+          "source_index": 10,
+          "sha256": "08fc43c2f253f645bbe678d9120e61f028bda95996a708cdbdc30a11da03045e",
+          "source_part": "word/media/image2.png"
+        },
+        {
+          "type": "p",
+          "text": "工作中遇到的问题",
+          "source_index": 11
+        },
+        {
+          "type": "p",
+          "text": "1、新品权重低，触达曝光少",
+          "source_index": 12
+        },
+        {
+          "type": "p",
+          "text": "2、付费投产低，低预算先跑词，测图",
+          "source_index": 13
+        },
+        {
+          "type": "p",
+          "text": "四、下周工作计划",
+          "source_index": 14
+        },
+        {
+          "type": "p",
+          "text": "三个新店铺正式开始运营，前期销量、评价累积",
+          "source_index": 17
+        },
+        {
+          "type": "p",
+          "text": "动力之巅旗舰店能量胶、速耐饮小红瓶、清酸片商品推广适时优化",
+          "source_index": 18
+        },
+        {
+          "type": "p",
+          "text": "五、销售增量",
+          "source_index": 19
+        },
+        {
+          "type": "p",
+          "text": "1、产品聚焦速耐饮小红瓶、能量胶，累积销量评价，付费推广引流",
+          "source_index": 20
+        },
+        {
+          "type": "p",
+          "text": "2、赛道速耐饮对标康比特赛速饮、迈胜速耐饮，主打提神提状态、马拉松助力PB、提升运动表现，单品+马拉松套餐并行推广",
+          "source_index": 21
+        },
+        {
+          "type": "p",
+          "text": "3、TOP3 SPU规划：",
+          "source_index": 22
+        },
+        {
+          "type": "p",
+          "text": "速耐饮小红瓶 对标 康比特赛速饮、疾虎",
+          "source_index": 23
+        },
+        {
+          "type": "p",
+          "text": "等渗水合能量胶 对标 康比特能量胶、迈胜能量胶",
+          "source_index": 24
+        },
+        {
+          "type": "p",
+          "text": "欧福蛋白饮 对标 迈胜蛋白饮",
+          "source_index": 25
+        },
+        {
+          "type": "p",
+          "text": "4、新sku：马拉松套餐：甜菜根液+能量胶+蛋白饮+赛道速耐饮+清酸片+速耐饮小红瓶",
+          "source_index": 26
+        },
+        {
+          "type": "p",
+          "text": "5、推广节奏：新品销量评价累积→店铺全品sku全站推广→主推品sku京东快车推广→投产比超过50%同行→适时调整投产比、获取平台补贴券",
+          "source_index": 27
+        }
+      ],
+      "correction": "本区保留原报周期与字段；主汇总以金山表为主，差异见核对记录。"
+    }
+  ],
+  "rows": [
+    {
+      "channel": "抖音",
+      "store": "店铺汇总",
+      "owner": 0,
+      "values": [
+        "",
+        "16010.06（确收）",
+        "",
+        "",
+        "",
+        "9524.36",
+        "1.68",
+        ""
+      ],
+      "salesSupplement": 17416.1,
+      "supplementLabel": "GMV"
+    },
+    {
+      "channel": "天猫",
+      "store": "动力之巅旗舰店",
+      "owner": 1,
+      "values": [
+        30000,
+        8341.57,
+        "27.8%",
+        126,
+        4866,
+        2409,
+        3.5,
+        10000
+      ]
+    },
+    {
+      "channel": "天猫",
+      "store": "动健未来食品专营店",
+      "owner": 1,
+      "values": [
+        5000,
+        5894.78,
+        "117.9%",
+        21,
+        12874,
+        1036,
+        5.6,
+        8000
+      ]
+    },
+    {
+      "channel": "小红书",
+      "store": "动力之巅的店",
+      "owner": 1,
+      "values": [
+        500,
+        46,
+        "9.2%",
+        1,
+        120,
+        0,
+        "",
+        500
+      ]
+    },
+    {
+      "channel": "拼多多",
+      "store": "动力之巅旗舰店",
+      "owner": 2,
+      "values": [
+        5568,
+        "",
+        "",
+        "229",
+        2801,
+        1106,
+        3.16,
+        5568
+      ],
+      "salesSupplement": 4206.81,
+      "supplementLabel": "原报表头GMV；正文称退款后"
+    },
+    {
+      "channel": "拼多多",
+      "store": "动健未来食品专营店",
+      "owner": 2,
+      "values": [
+        6960,
+        "",
+        "",
+        "",
+        "",
+        995,
+        "",
+        6960
+      ],
+      "salesSupplement": 6251.58,
+      "supplementLabel": "原报表头GMV；正文称退款后"
+    },
+    {
+      "channel": "拼多多",
+      "store": "动力之巅专卖店",
+      "owner": 2,
+      "values": [
+        1000,
+        "",
+        "6.75%",
+        2,
+        70,
+        0,
+        "",
+        1000
+      ],
+      "salesSupplement": 67.5,
+      "supplementLabel": "表格GMV（正文67.2）"
+    },
+    {
+      "channel": "京东自营",
+      "store": "京东自营旗舰店",
+      "owner": 3,
+      "values": [
+        "",
+        "",
+        "",
+        "",
+        92,
+        "",
+        2.27,
+        ""
+      ],
+      "salesSupplement": 997,
+      "supplementLabel": "GMV"
+    },
+    {
+      "channel": "京东POP",
+      "store": "京东旗舰店",
+      "owner": 5,
+      "values": [
+        3000,
+        "",
+        "36%",
+        16,
+        463,
+        726,
+        1.28,
+        3000
+      ],
+      "salesSupplement": 1094,
+      "supplementLabel": "支付金额（退款未注明）"
+    },
+    {
+      "channel": "快手",
+      "store": "动力之巅旗舰店",
+      "owner": 4,
+      "values": [
+        "",
+        138.5,
+        "",
+        5,
+        460,
+        25,
+        "0",
+        ""
+      ]
+    },
+    {
+      "channel": "得物",
+      "store": "动力之巅",
+      "owner": 4,
+      "values": [
+        "",
+        871,
+        "",
+        36,
+        838,
+        185,
+        0.67,
+        ""
+      ]
+    },
+    {
+      "channel": "视频号",
+      "store": "动力之巅",
+      "owner": 4,
+      "values": [
+        "",
+        0,
+        "",
+        0,
+        0,
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "channel": "济南分公司",
+      "store": "济南分公司",
+      "owner": null,
+      "values": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "channel": "广州分公司",
+      "store": "广州分公司",
+      "owner": null,
+      "values": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "channel": "天目湖采购",
+      "store": "天目湖采购",
+      "owner": null,
+      "values": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "抖音",
+      "owner": 0,
+      "week": 18113.0,
+      "month": 64279.3,
+      "online": 18113.0,
+      "offline": 0,
+      "monthOnline": 64279.3,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": []
+    },
+    {
+      "name": "天猫",
+      "owner": 1,
+      "week": 14516,
+      "month": 46786,
+      "online": 5709,
+      "offline": 8807,
+      "monthOnline": 20667,
+      "monthOffline": 26119,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": []
+    },
+    {
+      "name": "拼多多",
+      "owner": 2,
+      "week": 11734.58,
+      "month": 37307,
+      "online": 8973.58,
+      "offline": 2761,
+      "monthOnline": 31259,
+      "monthOffline": 6048,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": []
+    },
+    {
+      "name": "京东自营",
+      "owner": 3,
+      "week": 1708.1,
+      "month": 2305,
+      "online": 1708.1,
+      "offline": 0,
+      "monthOnline": 2305,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": []
+    },
+    {
+      "name": "京东POP",
+      "owner": 5,
+      "week": 812.57,
+      "month": 4806,
+      "online": 812.57,
+      "offline": 0,
+      "monthOnline": 4806,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": []
+    },
+    {
+      "name": "小红书",
+      "owner": 1,
+      "week": 46,
+      "month": 4962,
+      "online": 46,
+      "offline": 0,
+      "monthOnline": 4962,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": []
+    },
+    {
+      "name": "快手",
+      "owner": 4,
+      "week": 138.5,
+      "month": 800,
+      "online": 138.5,
+      "offline": 0,
+      "monthOnline": 800,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": []
+    },
+    {
+      "name": "得物",
+      "owner": 4,
+      "week": 871,
+      "month": 3578,
+      "online": 871,
+      "offline": 0,
+      "monthOnline": 3578,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": []
+    },
+    {
+      "name": "视频号",
+      "owner": 4,
+      "week": 0,
+      "month": 80,
+      "online": 0,
+      "offline": 0,
+      "monthOnline": 80,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": []
+    },
+    {
+      "name": "济南分公司",
+      "owner": null,
+      "week": null,
+      "month": 4603,
+      "online": 0,
+      "offline": null,
+      "monthOnline": 0,
+      "monthOffline": 4603,
+      "basis": "沿用上期累计，当前周增量待补；不计入本周完成额",
+      "stores": []
+    },
+    {
+      "name": "广州分公司",
+      "owner": null,
+      "week": null,
+      "month": 5606,
+      "online": 0,
+      "offline": null,
+      "monthOnline": 0,
+      "monthOffline": 5606,
+      "basis": "沿用上期累计，当前周增量待补；不计入本周完成额",
+      "stores": []
+    },
+    {
+      "name": "天目湖采购",
+      "owner": null,
+      "week": null,
+      "month": 24000,
+      "online": 0,
+      "offline": null,
+      "monthOnline": 0,
+      "monthOffline": 24000,
+      "basis": "沿用上期累计，当前周增量待补；不计入本周完成额",
+      "stores": []
+    }
+  ],
+  "issues": [
+    "主汇总使用金山11月销售表；渠道周报的GMV、净支付与确收在经营区分别保留，不能把它们视作相同口径。",
+    "金山表已填至28日，仅抖音28日新增872.70元；本页截至27日已剔除。页面各渠道合计与总计约有1元显示舍入差异，最终待Excel逐日精核。",
+    "抖音周报11.20—26 GMV17416.10元、确收16010.06元；金山20—27日销售18113元，周期和字段均不同。",
+    "拼多多原报周期11.19—25，正文称退款后、表头称GMV；第三店周报正文67.2元、表格67.5元。主汇总不用这组冲突字段代替金山逐日数。",
+    "京东自营原报20—27日GMV997元，金山同区间1708.10元。金山20—21日合计711元，22—27日997.10元，与原报约997元基本对应；原报很可能按22日起新增填报，待负责人确认统计区间。本页主汇总统一使用20—27日，不重复加上期910元。",
+    "快手/得物/视频号周报“月至今1009.5元”恰等于本周净支付合计，累计改用金山表显值，待源表精核。",
+    "分公司先顺延上期累计：济南4603元GSV、广州5606元；天目湖采购24000元仅计一次。本周分公司暂空，不重复计入旧周3408/2066元。",
+    "原稿中的下一步目标、申请中的平台资源均为计划，不当作已达成结果。原稿个别ROI或销售占比疑似误写，仅在原文保留，汇总不据此推算。",
+    "产品结构按最新旺店通看板单品支付金额重算：本周20—27日、累计至29日，应用11月抖音物料归回；不覆盖上方金山动销汇总。"
+  ],
+  "monthChannels": [
+    {
+      "name": "抖音",
+      "owner": 0,
+      "week": 18113.0,
+      "month": 64279.3,
+      "online": 64279.3,
+      "offline": 0,
+      "monthOnline": 64279.3,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": [],
+      "sales": 64279.3
+    },
+    {
+      "name": "天猫",
+      "owner": 1,
+      "week": 14516,
+      "month": 46786,
+      "online": 20667,
+      "offline": 26119,
+      "monthOnline": 20667,
+      "monthOffline": 26119,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": [],
+      "sales": 46786
+    },
+    {
+      "name": "拼多多",
+      "owner": 2,
+      "week": 11734.58,
+      "month": 37307,
+      "online": 31259,
+      "offline": 6048,
+      "monthOnline": 31259,
+      "monthOffline": 6048,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": [],
+      "sales": 37307
+    },
+    {
+      "name": "京东自营",
+      "owner": 3,
+      "week": 1708.1,
+      "month": 2305,
+      "online": 2305,
+      "offline": 0,
+      "monthOnline": 2305,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": [],
+      "sales": 2305
+    },
+    {
+      "name": "京东POP",
+      "owner": 5,
+      "week": 812.57,
+      "month": 4806,
+      "online": 4806,
+      "offline": 0,
+      "monthOnline": 4806,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": [],
+      "sales": 4806
+    },
+    {
+      "name": "小红书",
+      "owner": 1,
+      "week": 46,
+      "month": 4962,
+      "online": 4962,
+      "offline": 0,
+      "monthOnline": 4962,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": [],
+      "sales": 4962
+    },
+    {
+      "name": "快手",
+      "owner": 4,
+      "week": 138.5,
+      "month": 800,
+      "online": 800,
+      "offline": 0,
+      "monthOnline": 800,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": [],
+      "sales": 800
+    },
+    {
+      "name": "得物",
+      "owner": 4,
+      "week": 871,
+      "month": 3578,
+      "online": 3578,
+      "offline": 0,
+      "monthOnline": 3578,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": [],
+      "sales": 3578
+    },
+    {
+      "name": "视频号",
+      "owner": 4,
+      "week": 0,
+      "month": 80,
+      "online": 80,
+      "offline": 0,
+      "monthOnline": 80,
+      "monthOffline": 0,
+      "basis": "金山11月销售逐日20—27日；月累计为页面表显近似值，待Excel精核",
+      "stores": [],
+      "sales": 80
+    },
+    {
+      "name": "济南分公司",
+      "owner": null,
+      "week": null,
+      "month": 4603,
+      "online": 0,
+      "offline": 4603,
+      "monthOnline": 0,
+      "monthOffline": 4603,
+      "basis": "沿用上期累计，当前周增量待补；不计入本周完成额",
+      "stores": [],
+      "sales": 4603
+    },
+    {
+      "name": "广州分公司",
+      "owner": null,
+      "week": null,
+      "month": 5606,
+      "online": 0,
+      "offline": 5606,
+      "monthOnline": 0,
+      "monthOffline": 5606,
+      "basis": "沿用上期累计，当前周增量待补；不计入本周完成额",
+      "stores": [],
+      "sales": 5606
+    },
+    {
+      "name": "天目湖采购",
+      "owner": null,
+      "week": null,
+      "month": 24000,
+      "online": 0,
+      "offline": 24000,
+      "monthOnline": 0,
+      "monthOffline": 24000,
+      "basis": "沿用上期累计，当前周增量待补；不计入本周完成额",
+      "stores": [],
+      "sales": 24000
+    }
+  ],
+  "metrics": {
+    "week": {
+      "total": 47939.75,
+      "online": 36371.75,
+      "offline": 11568,
+      "caption": "金山销售明细20—27日人工核读汇总，待Excel复核；分公司本周待补，不计入本周新增。得物归线上。该区间为8个自然日，不直接计算7日环比。"
+    },
+    "month": {
+      "total": 199112.3,
+      "online": 132736.3,
+      "offline": 66376,
+      "caption": "近似累计：按页面各渠道月累计汇总，扣除28日抖音872.70元；沿用济南4603、广州5606及天目湖24000元各一次。表显四舍五入，金额待Excel精确复核，非结算数。"
+    }
+  },
+  "dailySource": {
+    "天猫旗舰店": [
+      539,
+      202,
+      653,
+      3622,
+      756,
+      1082,
+      1292,
+      477
+    ],
+    "天猫专营店": [
+      70,
+      68,
+      300,
+      4344,
+      363,
+      364,
+      301,
+      83
+    ],
+    "天猫跑团": [
+      0,
+      0,
+      0,
+      7182,
+      193,
+      636,
+      796,
+      0
+    ],
+    "天猫公域": [
+      609,
+      270,
+      953,
+      784,
+      926,
+      810,
+      797,
+      606
+    ],
+    "拼多多旗舰店": [
+      397,
+      380.55,
+      719.5,
+      665.51,
+      580.97,
+      723.24,
+      464,
+      562.84
+    ],
+    "拼多多专营店": [
+      664.5,
+      1961.95,
+      426.71,
+      1016.15,
+      837.75,
+      539.33,
+      983.26,
+      763.32
+    ],
+    "拼多多专卖店": [
+      0,
+      0,
+      0,
+      48,
+      0,
+      0,
+      0,
+      0
+    ],
+    "拼多多跑团": [
+      0,
+      0,
+      199,
+      0,
+      280,
+      0,
+      2083,
+      199
+    ],
+    "京东POP": [
+      100.48,
+      56,
+      87.8,
+      0,
+      185.33,
+      198.36,
+      108.9,
+      75.7
+    ],
+    "京东自营": [
+      237,
+      474,
+      0,
+      189.05,
+      10,
+      50,
+      219,
+      529.05
+    ],
+    "抖音": [
+      2279,
+      2060.2,
+      1581.1,
+      2629.5,
+      2990.2,
+      2930.3,
+      2606.9,
+      1035.8
+    ],
+    "快手": [
+      0,
+      22.9,
+      46.9,
+      22.9,
+      22.9,
+      22.9,
+      0,
+      0
+    ],
+    "视频号": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "得物": [
+      209,
+      309,
+      117,
+      118,
+      45,
+      20,
+      53,
+      0
+    ]
+  }
+}
