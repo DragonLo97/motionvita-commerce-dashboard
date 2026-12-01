@@ -1,0 +1,12 @@
+{
+  "updatedAt": "2026-12-01",
+  "month": "2026-11",
+  "amount": 182619.07,
+  "through": "2026-11-30",
+  "source": "金山11月销售，渠道逐店求和",
+  "previousAmount": 174902.43,
+  "previousThrough": "2026-11-29",
+  "scope": "仅独立剔除跑鞋月度汇总；不更改旺店通原始总额及产品明细",
+  "branchesExcluded": true,
+  "shoeTreatment": "按此前用户确认使用11月实际销售额，不额外扣减跑鞋成本"
+}
