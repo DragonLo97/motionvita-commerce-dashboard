@@ -54,4 +54,6 @@
 @media(min-width:761px){[data-surface=cockpit] .quick-path{display:none}[data-surface=cockpit] .quick-path+main{padding-top:20px}[data-surface=cockpit] .kpi{min-height:114px}[data-surface=cockpit] .overview-trend .mv-scrubber{gap:6px}.mv-scrubber label{max-width:72px;overflow:hidden;text-overflow:ellipsis}}
 @media(min-width:1201px){[data-surface=cockpit] .dashboard-grid{grid-template-rows:minmax(330px,calc((100svh - 390px)*.56)) minmax(230px,calc((100svh - 390px)*.44))}}
 @media(max-width:760px){.mv-scrubber{flex-wrap:wrap}.mv-scrubber input{flex-basis:calc(100% - 80px)}.mv-scrubber label{margin-right:auto}.mv-chart-expand{margin-left:0}[data-surface=cockpit] .overview-trend{height:355px}}
+.mv-scrubber input{width:0;flex:1 1 0}.mv-scrubber>button,.mv-scrubber>label{flex-shrink:0}.mv-scrubber .mv-chart-expand{width:auto;flex:0 0 auto;font-size:9px;padding:3px 6px;line-height:1.5;white-space:nowrap}
+@media(max-width:760px){.mv-scrubber input{flex-basis:calc(100% - 80px)}}
 @media print{.mv-reading-dock,.mv-tool,.mv-scrubber,.mv-chart-toolbar{display:none!important}}
