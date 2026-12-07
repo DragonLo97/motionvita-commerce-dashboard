@@ -1,6 +1,6 @@
 (()=>{
 'use strict';
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],reduce=matchMedia('(prefers-reduced-motion: reduce)');
 const presets=[['aurora','晨雾青粉','linear-gradient(120deg,#afd9d6,#e3eff0 45%,#ecc7d5)'],['rose','奶油杏白','linear-gradient(120deg,#dfcbd7,#f7e6dc 50%,#f1d5b9)'],['sage','青瓷雾绿','linear-gradient(120deg,#b7d4c3,#e4e8ca 60%,#e9d0bf)']];
 let selected='aurora',live=!reduce.matches;try{const old=JSON.parse(localStorage.getItem('mv-report-clarity-v1')||'{}');if(presets.some(p=>p[0]===old.paper))selected=old.paper;}catch{}
 const url=new URL(location.href);if(presets.some(p=>p[0]===url.searchParams.get('paper')))selected=url.searchParams.get('paper');
