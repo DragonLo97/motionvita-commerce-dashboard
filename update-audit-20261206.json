@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "source": "出库明细12.1-12.6(1).xls",
+    "exportDate": "2026-12-07",
+    "shipmentThrough": "2026-12-06",
+    "paymentFrom": "2026-12-01",
+    "paymentThrough": "2026-12-05",
+    "reportThrough": "2026-12-06",
+    "missingPaymentDates": [
+      "2026-11-30",
+      "2026-12-06"
+    ],
+    "rowCount": 3816,
+    "orderCount": 1536,
+    "onlinePayment": 58019.73,
+    "allPayment": 66466.73,
+    "policy": "追加12月，9—11月逐行保留；付款时间只到5日，6日不补造销售；物料沿用源表分摊，不自动扩展11月抖音归回规则。"
+  },
+  "summary": {
+    "网店销售": {
+      "orderCount": 1136,
+      "positiveOrders": 1035,
+      "amount": 58019.73,
+      "lineAmount": 58024.92,
+      "channels": {
+        "天猫": 30250.57,
+        "拼多多": 11611.36,
+        "抖音": 15558.6,
+        "快手": 114.5,
+        "得物": 154.11,
+        "京东POP": 330.59
+      },
+      "products": {
+        "protein": 22584.26,
+        "isotonic-gel": 14305.76,
+        "red-bottle": 2283.69,
+        "ultra": 7884.97,
+        "beet": 2978.83,
+        "materials": 7347.2,
+        "endurance": 26.35,
+        "gold": 573.75,
+        "strength": 40.11
+      }
+    },
+    "线下零售": {
+      "orderCount": 68,
+      "positiveOrders": 6,
+      "amount": 5469.0,
+      "lineAmount": 5469.0,
+      "channels": {
+        "线下": 60.0,
+        "拼多多": 129.0,
+        "京东自营": 5280.0
+      },
+      "products": {
+        "materials": 0.0,
+        "gold": 0.0,
+        "isotonic-gel": 5310.0,
+        "ultra": 0.0,
+        "beet": 0.0,
+        "protein": 159.0,
+        "electrolyte": 0.0,
+        "strength": 0.0,
+        "red-bottle": 0.0
+      }
+    },
+    "订单补发": {
+      "orderCount": 332,
+      "positiveOrders": 5,
+      "amount": 2978.0,
+      "lineAmount": 2978.0,
+      "channels": {
+        "拼多多": 338.0,
+        "天猫": 0.0,
+        "线下": 0.0,
+        "抖音": 0.0,
+        "京东自营": 2640.0
+      },
+      "products": {
+        "materials": 0.0,
+        "protein": 0.0,
+        "gold": 0.0,
+        "isotonic-gel": 2640.0,
+        "beet": 338.0,
+        "red-bottle": 0.0,
+        "strength": 0.0,
+        "other": 0.0,
+        "ultra": 0.0,
+        "endurance": 0.0
+      }
+    }
+  },
+  "sourceRows": 3816,
+  "sourceFooterRows": 1,
+  "newSkus": [
+    {
+      "code": "02608017",
+      "name": "电解质蛋白饮（红瓶草莓酸酸乳味）225ml*24瓶/箱",
+      "spec": "欧福蛋白饮（草莓酸酸乳味225ml）24瓶/箱",
+      "product": "protein",
+      "unit": "瓶",
+      "multiplier": 24
+    },
+    {
+      "code": "0260816",
+      "name": "支链氨基酸蛋白饮（蓝瓶百香果酸奶味）225ml*24瓶/箱",
+      "spec": "欧福蛋白饮（百香果酸奶味225ml）24瓶/箱",
+      "product": "protein",
+      "unit": "瓶",
+      "multiplier": 24
+    }
+  ],
+  "sourceSha256": "e2bcd420b01b22a1b3ccc59264cc9d4f16ba3966298a90bc04df27dab7bf19a4",
+  "checks": {
+    "lineAmountEqualsOrderAmount": false,
+    "baseDataUnchanged": true,
+    "noOriginalOrderIdsPublished": true,
+    "noCustomerFieldsPublished": true
+  }
+}
