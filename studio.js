@@ -29,8 +29,10 @@ function mount(){stopTimelines();if(report){$$('#stats .stat.big strong').forEac
  $$('.kpi-grid .kpi:first-child strong').forEach(dotNumber);$$('.mv-scrubber').forEach(addPlayback);$$('.flow-node[role=button]').forEach(n=>{if(n.dataset.studioKeyboard)return;n.dataset.studioKeyboard='true';n.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();n.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});});
 }
 let pending=false;const root=$(report?'#app':'#main');const observer=new MutationObserver(()=>{if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;mount();});}});if(root)observer.observe(root,{childList:true,subtree:true});mount();
+let tiltFrame=0;document.addEventListener('pointermove',e=>{if(!settings.motion||reduce.matches||!fine.matches)return;const p=e.target.closest('.leader-product,.top-product');if(!p||tiltFrame)return;tiltFrame=requestAnimationFrame(()=>{const r=p.getBoundingClientRect();p.style.setProperty('--product-tilt-y',((e.clientX-r.left)/r.width*12-6)+'deg');p.style.setProperty('--product-tilt-x',((e.clientY-r.top)/r.height*-8+4)+'deg');tiltFrame=0;});},{passive:true});
 // A visible, useful action in the header; no simulated business indicators.
 const present=make('button','mv-tool',report?'汇报演示 ↗':'本月全景 ↗');present.onclick=()=>{if(report){currentSection=0;guided();}else{document.querySelector('.range-tabs [data-range="12"]')?.click();document.querySelector('.sidebar [data-view="overview"]')?.click();}};$(report?'header':'.header-actions')?.append(present);
 // Keep the previous design and data scope available through a frozen presentation.
+if(report){const a=$('footer a');if(a){a.href='../archive/20261207-v1/weekly.html';}}
 if(!report){const a=$('.mv-backup');if(a){a.href='archive/20261207-v1/'+(location.pathname.endsWith('design-preview.html')?'design-preview.html':'index.html');a.textContent='↶ 本次升级前版本';}}
 })();
