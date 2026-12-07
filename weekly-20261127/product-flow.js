@@ -56,6 +56,11 @@
     return `<svg class="pd-donut" viewBox="0 0 320 320" aria-label="${safe(channelName(activeChannel))}产品销售占比环形图"><circle class="pd-donut-base" cx="160" cy="160" r="119" fill="none" stroke-width="40"/>${arcs.join('')}<g class="pd-donut-center"><text class="pd-center-label" x="160" y="143" text-anchor="middle">${productPicked?safe(selected.name):(activeChannel==='all'?'已报产品合计':safe(channelName(activeChannel)))}</text><text class="pd-center-value" x="160" y="177" text-anchor="middle">${fmt(productPicked?selected.value:total)}</text><text class="pd-center-unit" x="160" y="201" text-anchor="middle">${productPicked?'占比 '+share(selected.value,total):'销售金额 / 元'}</text></g></svg>`;
   }
   function render(){
+    const previousGraphScroll=root.querySelector('.mix-stage-graph')?.scrollLeft||0;
+    const focused=document.activeElement;let focusSelector=null;
+    if(focused?.matches?.('.mix-route'))focusSelector=`.mix-route[data-flow-channel="${CSS.escape(focused.dataset.flowChannel)}"][data-flow-product="${CSS.escape(focused.dataset.flowProduct)}"]`;
+    else if(focused?.dataset?.pdProduct){const kind=['mix-product-card','mix-leader','mix-product-node','pd-arc'].find(c=>focused.classList.contains(c));if(kind)focusSelector=`.${kind}[data-pd-product="${CSS.escape(focused.dataset.pdProduct)}"]`;}
+    else if(focused?.matches?.('.mix-channel-node'))focusSelector=`.mix-channel-node[data-pd-channel="${CSS.escape(focused.dataset.pdChannel)}"]`;
     const items=entries(),total=nsum(items.map(p=>p.value))||0,sorted=ordered(items),period=currentPeriod();
     if(!productPicked)activeProduct=sorted.find(p=>p.value>0)?.id||data.products[0].id;
     root.querySelector('#pd-view-title').innerHTML=`${safe(channelName(activeChannel))}<span>营养产品销售额</span><strong>¥${fmt(total)}</strong>`;
@@ -66,7 +71,10 @@
     const play=root.querySelector('[data-flow-play]');play.textContent=flowTimer?'暂停演示 Ⅱ':'演示渠道 ▷';play.setAttribute('aria-pressed',String(!!flowTimer));
     const leaders=sorted.filter(p=>p.value>0).slice(0,3);
     root.querySelector('#pd-analysis').innerHTML=`<div class="mix-stage"><div class="mix-stage-graph">${mode==='flow'?flowDiagram(items,total):`<div class="mix-donut-view">${donut(items,total)}<div><b>${items.filter(p=>p.value>0).length}款有动销</b><p>点击色环查看产品去向</p></div></div>`}</div><aside class="mix-leaders"><h4>当前筛选 TOP3 <small>销售占比</small></h4>${leaders.length?leaders.map((p,i)=>`<button class="mix-leader" data-pd-product="${p.id}" aria-pressed="${p.id===activeProduct}" style="--p:${p.color}"><span class="mix-rank">0${i+1}</span><img src="${p.image}" alt="${safe(p.name)}"><div><b>${safe(p.name)}</b><strong>${share(p.value,total)}</strong><small>¥${fmt(p.value)}</small></div><span class="mix-leader-arrow">↗</span></button>`).join(''):'<div class="mix-empty">当前筛选暂无网店支付产品记录</div>'}</aside></div><div class="mix-products-title"><h4>每一款产品的销售占比</h4><span>点击产品，联动路径与渠道贡献</span></div><div class="mix-product-grid">${sorted.map(p=>`<button class="mix-product-card" data-pd-product="${p.id}" aria-pressed="${p.id===activeProduct}" style="--p:${p.color}"><img src="${p.image}" alt="${safe(p.name)}" loading="eager"><b>${safe(p.name)}</b><strong>${share(p.value,total)||'0.00%'}</strong><span>¥${fmt(p.value||0)}</span><i><em style="width:${total?p.value/total*100:0}%"></em></i></button>`).join('')}</div>`;
-    renderFocus(items,total);renderComposition();renderMatrix();animate();
+    renderFocus(items,total);renderComposition();renderMatrix();
+    const graph=root.querySelector('.mix-stage-graph');if(graph)graph.scrollLeft=previousGraphScroll;
+    if(focusSelector)root.querySelector(focusSelector)?.focus({preventScroll:true});
+    animate();
   }
   function renderFocus(items,total){
     const p=items.find(p=>p.id===activeProduct),dest=data.channels.map(c=>({...c,value:entries(c.id).find(x=>x.id===p.id).value}));

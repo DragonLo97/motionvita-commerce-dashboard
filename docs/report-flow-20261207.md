@@ -30,3 +30,5 @@ The weekly report now has its own light visual system. It no longer inherits the
 - Node checks: 13,927 orders / 33,733 source lines; unchanged November reallocation 22,027.18; December 58,019.73; all monthly and period comparisons; report totals equal channels and online plus offline; ten unique product colors and all original product images.
 - Browser review and final publication checks are performed against the versioned review documents before promoting the original URLs.
 - Previous Studio presentation remains available at archive/20261207-studio/.
+
+Final browser checks: original public report and cockpit URLs load the new presentation; 390px report document width is 375px with no horizontal page overflow; all mounted images have nonzero natural dimensions. Monthly total 228,963.07 equals online plus offline; channel selection and product TOP3 reconcile to source. Route selection, composition-segment selection, donut mode, real channel demonstration and pause/resume were exercised. Mobile diagram horizontal position and keyboard focus are retained across selection.
