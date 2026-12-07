@@ -664,18 +664,20 @@
         {
           "type": "img",
           "path": "week-assets/1_1.png",
-          "context": "动力之巅专营店总人群资产为：2.9w人，较上周期10月底（0.2w人），增加2.7w人。",
+          "context": "天猫旗舰店11月人群资产原图",
           "source_index": 21,
           "sha256": "fa165ea617bdfa59e0387d74c4a070abdb8513df7ff09b2829bf416eadcadbef",
-          "source_part": "word/media/image1.png"
+          "source_part": "word/media/image1.png",
+          "sourceContextOriginal": "动力之巅专营店总人群资产为：2.9w人，较上周期10月底（0.2w人），增加2.7w人。"
         },
         {
           "type": "img",
           "path": "week-assets/1_2.png",
-          "context": "动力之巅专营店总人群资产为：2.9w人，较上周期10月底（0.2w人），增加2.7w人。",
+          "context": "天猫专营店11月人群资产原图",
           "source_index": 23,
           "sha256": "90f881df56761957b06b03de415973c3780f724f355a7155cd6532e51700a408",
-          "source_part": "word/media/image2.png"
+          "source_part": "word/media/image2.png",
+          "sourceContextOriginal": "动力之巅专营店总人群资产为：2.9w人，较上周期10月底（0.2w人），增加2.7w人。"
         },
         {
           "type": "p",
@@ -1207,34 +1209,38 @@
         {
           "type": "img",
           "path": "week-assets/2_1.png",
-          "context": "动力之巅专卖店：总成交金额17.8元；跑团成交金额0；达人成交金额0元",
+          "context": "拼多多旗舰店11.29—12.05经营数据原图",
           "source_index": 21,
           "sha256": "f6bb207f3af5e664a4100bf1a2e177f6215932713fbc8cf53f192f7ca4a0bd2f",
-          "source_part": "word/media/image1.png"
+          "source_part": "word/media/image1.png",
+          "sourceContextOriginal": "动力之巅专卖店：总成交金额17.8元；跑团成交金额0；达人成交金额0元"
         },
         {
           "type": "img",
           "path": "week-assets/2_2.png",
-          "context": "动力之巅专卖店：总成交金额17.8元；跑团成交金额0；达人成交金额0元",
+          "context": "拼多多旗舰店本期推广数据原图",
           "source_index": 22,
           "sha256": "d7e1d9cfad645c988e3a6c02c2792a3d3837ab979df09fa664c83d25fbe314f3",
-          "source_part": "word/media/image2.png"
+          "source_part": "word/media/image2.png",
+          "sourceContextOriginal": "动力之巅专卖店：总成交金额17.8元；跑团成交金额0；达人成交金额0元"
         },
         {
           "type": "img",
           "path": "week-assets/2_3.png",
-          "context": "动力之巅专卖店：总成交金额17.8元；跑团成交金额0；达人成交金额0元",
+          "context": "拼多多专营店11.29—12.05经营数据原图",
           "source_index": 28,
           "sha256": "61ec83c986f40079c72072fdbe94c1f1af0de87dc6efbcea0a9027a8f970c43e",
-          "source_part": "word/media/image3.png"
+          "source_part": "word/media/image3.png",
+          "sourceContextOriginal": "动力之巅专卖店：总成交金额17.8元；跑团成交金额0；达人成交金额0元"
         },
         {
           "type": "img",
           "path": "week-assets/2_4.png",
-          "context": "动力之巅专卖店：总成交金额17.8元；跑团成交金额0；达人成交金额0元",
+          "context": "拼多多专营店本期推广数据原图",
           "source_index": 32,
           "sha256": "6eec5f1275ecb3329f0edebaae8c9ee1115e65d16a36e511b08cdab7ce7a6855",
-          "source_part": "word/media/image4.png"
+          "source_part": "word/media/image4.png",
+          "sourceContextOriginal": "动力之巅专卖店：总成交金额17.8元；跑团成交金额0；达人成交金额0元"
         },
         {
           "type": "p",

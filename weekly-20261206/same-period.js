@@ -12,6 +12,8 @@ function bindSamePeriod(data){
  function path(points){return points.map(([x,y],i)=>i?`C${(points[i-1][0]+x)/2},${points[i-1][1]} ${(points[i-1][0]+x)/2},${y} ${x},${y}`:`M${x},${y}`).join(' ');}
  function render(){
   const rows=data.samePeriods[days],dec=rows[3],get=amount;
+  root.querySelector('.section-head h2').textContent=days==='6'?'同样的六天，销售走到哪里':'同样的五天，销售走到哪里';
+  root.querySelector('.section-head p').textContent=`9—12月各月1—${days}日 · 点月份看渠道，点渠道看同期变化。`;
   root.querySelectorAll('[data-same-days]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.sameDays===days)));
   root.querySelectorAll('[data-same-channel]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.sameChannel===channel)));
   q('#same-chart-title').textContent=(channel==='all'?'全渠道网店支付':channel+'网店支付')+' · 销售金额随月份变化';
