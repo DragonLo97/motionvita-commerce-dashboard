@@ -153,3 +153,21 @@ commerce-region-map .rg-loading {padding:25px;background:var(--rg-paper);color:v
 @media(prefers-reduced-motion:reduce){commerce-region-map *,commerce-region-map *::before {animation:none!important;transition:none!important}}
 body:is(.report-still,.paused,[data-motion="still"]) commerce-region-map .rg-pulse {animation:none}
 @media print {commerce-region-map .rg-shell {break-inside:avoid;color-adjust:exact;print-color-adjust:exact}commerce-region-map .rg-time,commerce-region-map .rg-search,commerce-region-map .rg-more {display:none}}
+commerce-region-map .rg-map-col {background:radial-gradient(ellipse at 70% 50%,#e79ab623,transparent 65%),radial-gradient(ellipse at 25% 30%,#71add129,transparent 68%),var(--rg-paper);color:var(--rg-ink);border-color:transparent}
+commerce-region-map .rg-map-top,commerce-region-map .rg-map-key {color:var(--rg-sub)}
+commerce-region-map .rg-province {fill:color-mix(in srgb, var(--rg-accent) 32%, var(--rg-paper));stroke:var(--rg-paper)}
+commerce-region-map .rg-province[fill="#23424c"] {fill:color-mix(in srgb,var(--rg-sub) 15%,var(--rg-paper))}
+commerce-region-map .rg-province[fill="#3e8585"] {fill:color-mix(in srgb,var(--rg-accent) 50%,var(--rg-paper))}
+commerce-region-map .rg-province[fill="#56a99b"] {fill:color-mix(in srgb,var(--rg-accent) 70%,var(--rg-paper))}
+commerce-region-map .rg-province[fill="#82d1b7"] {fill:var(--rg-accent)}
+commerce-region-map .rg-route {fill:none;stroke:var(--rg-sub);pointer-events:none}
+commerce-region-map .rg-route path:first-child {opacity:.32}
+commerce-region-map .rg-flight {stroke:#d76b91;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:5 95;animation:rg-transfer 3.6s linear infinite}
+@keyframes rg-transfer {to{stroke-dashoffset:-100}}
+commerce-region-map .rg-origin {pointer-events:none}
+commerce-region-map .rg-origin rect {fill:var(--rg-paper);stroke:var(--rg-sub)}
+commerce-region-map .rg-origin text {fill:var(--rg-ink);font:600 12px sans-serif}
+body:is(.paused,.report-still,[data-motion="still"]) .rg-flight {animation:none}
+.ledger {padding:clamp(18px,3vw,40px);margin:22px 0;border-radius:22px;background:linear-gradient(115deg,#ebf5f4,#fff7f3 65%,#f7e8ef);color:#253a4b}
+.ledger>strong {font:700 clamp(32px,5vw,64px)/1.2 system-ui;font-variant-numeric:tabular-nums}
+.ledger details {margin:14px 0}.ledger-scroll{overflow:auto}.ledger table{width:100%;white-space:nowrap}.ledger td,.ledger th{padding:6px;text-align:right}

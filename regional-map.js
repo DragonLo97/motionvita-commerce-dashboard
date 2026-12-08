@@ -167,7 +167,7 @@
       for (const b of this.querySelectorAll('[data-rg-tab]')) b.setAttribute('aria-pressed',String(b.dataset.rgTab===this.tab));
       this.drawMap(missing); this.drawTrend(); this.updateRanking(); this.syncTime();
       const gaps=this.data.paymentGaps.filter(d=>d>=this.scope.from&&d<=this.scope.to).map(d=>d.slice(5).replace('-','.'));
-      this.$('[data-rg-foot]').textContent='已出库且支付金额大于0的订单，按订单编号去重。'+(gaps.length?` ${gaps.join('、')} 付款明细待补。`:'')+(unavailable?' 所选渠道本期网店付款明细待补。':'')+' 圆点为城市代表位置。底图：DataV.GeoAtlas。';
+      this.$('[data-rg-foot]').textContent='已出库且支付金额大于0的订单，按订单编号去重。'+(gaps.length?` ${gaps.join('、')} 付款明细待补。`:'')+(unavailable?' 所选渠道本期网店付款明细待补。':'')+' 流线从渠道订单指向收货城市，展示当前前六名。圆点为城市代表位置。底图：DataV.GeoAtlas。';
     }
     drawMap(missing) {
       const {cities,provinces}=this.stats, metric=this.metric;
@@ -204,8 +204,15 @@
         }
         if(labels.length===(prov?5:3))break;
       }
+      // The entry is a channel node outside the geography, not an assumed warehouse.
+      const routes=(this.city?top.filter(([id])=>id===this.city):top.slice(0,6)).map(([id,v],i)=>{
+        const c=this.cities.get(id), x=c.x*zoom+dx, y=c.y*zoom+dy;
+        const path='M55 380 Q'+(95+x*.22)+' '+Math.min(350,y-42)+' '+x+' '+y;
+        return '<g class="rg-route"><path d="'+path+'" stroke-width="'+(1+2*v[metric]/mmax)+'"/><path class="rg-flight" d="'+path+'" pathLength="100" style="animation-delay:-'+i*.49+'s"/></g>';
+      }).join('');
+      const origin=routes?'<g class="rg-origin"><rect x="8" y="369" width="88" height="22" rx="10"/><text x="52" y="384" text-anchor="middle">'+escape(this.scope.channel==='all'?'渠道订单':this.scope.channel+'订单')+'</text></g>':'';
       const inset=!prov?`<g class="rg-inset" transform="translate(500 355)" aria-hidden="true"><rect width="81" height="115" rx="5"/><svg x="3" y="2" width="75" height="93" viewBox="0 0 78 100" preserveAspectRatio="xMidYMid meet"><path d="${this.atlas.south}"/></svg><text x="40.5" y="106" text-anchor="middle">南海诸岛</text></g>`:'';
-      this.$('[data-rg-map]').innerHTML=`<svg viewBox="0 0 590 485" aria-label="${prov?escape(prov.name):'全国'}成交分布图" role="group"><g transform="translate(${dx} ${dy}) scale(${zoom})">${shapes}${dots}</g>${labels.join('')}${inset}</svg>`;
+      this.$('[data-rg-map]').innerHTML=`<svg viewBox="0 0 590 485" aria-label="${prov?escape(prov.name):'全国'}成交分布图" role="group"><g transform="translate(${dx} ${dy}) scale(${zoom})">${shapes}</g>${routes}<g transform="translate(${dx} ${dy}) scale(${zoom})">${dots}</g>${origin}${labels.join('')}${inset}</svg>`;
       const unit=metric==='paid'?'元':'单', fmtBound=v=>metric==='paid'?number(Math.ceil(v/100)):number(v);
       this.$('[data-rg-key]').innerHTML=`<span class="rg-scale"><i></i>${metric==='paid'?'支付金额':'成交单数'}</span>
       <span class="rg-hot-key">城市前三${this.city?' / 已选城市':''}</span>
