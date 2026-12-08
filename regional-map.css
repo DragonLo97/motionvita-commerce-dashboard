@@ -1,0 +1,155 @@
+commerce-region-map {
+  --rg-ink:#eef8f4; --rg-sub:#a6c3c5; --rg-rule:rgba(176,223,216,.2);
+  --rg-paper:rgba(16,36,46,.96); --rg-accent:#90e0c9; --rg-chip:#254853;
+  --rg-field:rgba(15,36,44,.68);
+  display:block; min-width:0; container:atlas / inline-size; color:var(--rg-ink);
+  font:400 14px/1.5 "Inter","PingFang SC","Microsoft YaHei",sans-serif;
+  font-variant-numeric:tabular-nums; text-align:left; color-scheme:dark;
+}
+commerce-region-map[report],body[data-mv-theme="pearl"] commerce-region-map {
+  --rg-ink:#193842; --rg-sub:#466770; --rg-rule:#cbdedd; --rg-paper:rgba(246,250,247,.97);
+  --rg-accent:#176e67; --rg-chip:#dfefea; --rg-field:#f6faf8; color-scheme:light;
+}
+#main commerce-region-map {margin:0 0 18px}
+#regions {scroll-margin-top:98px}
+commerce-region-map *,commerce-region-map *::before,commerce-region-map *::after {box-sizing:border-box}
+commerce-region-map [hidden] {display:none!important}
+commerce-region-map .rg-shell {
+  position:relative; overflow:hidden; border:1px solid var(--rg-rule); border-radius:22px;
+  background:radial-gradient(ellipse at 5% 0%,color-mix(in srgb,var(--rg-accent) 13%,transparent),transparent 43%),
+             radial-gradient(ellipse at 97% 100%,#e9a98012,transparent 41%),var(--rg-paper);
+  box-shadow:0 12px 30px #0d26350d; color:var(--rg-ink);
+}
+commerce-region-map h2,commerce-region-map h3,commerce-region-map p,commerce-region-map dl,commerce-region-map dd {margin:0}
+commerce-region-map .rg-header {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px 15px;border-bottom:1px solid var(--rg-rule)}
+commerce-region-map .rg-header h2 {font:700 clamp(20px,2.3cqw,31px)/1.2 "Inter","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:-.03em;color:var(--rg-ink)}
+commerce-region-map .rg-header p {margin-top:5px;color:var(--rg-sub);font-size:12px}
+commerce-region-map .rg-switches,commerce-region-map .rg-segment,commerce-region-map .rg-time-actions {display:flex;align-items:center;gap:5px}
+commerce-region-map button,commerce-region-map select,commerce-region-map input {font:inherit;color:var(--rg-ink);letter-spacing:normal;box-shadow:none;min-height:0}
+commerce-region-map button {cursor:pointer}
+commerce-region-map button:disabled {cursor:default;opacity:.55}
+commerce-region-map button:focus-visible,commerce-region-map select:focus-visible,commerce-region-map input:focus-visible {outline:2px solid var(--rg-accent);outline-offset:2px}
+commerce-region-map .rg-segment {gap:2px;border:1px solid var(--rg-rule);padding:3px;border-radius:10px;background:var(--rg-field)}
+commerce-region-map .rg-segment button,commerce-region-map .rg-time button,commerce-region-map .rg-breadcrumb button {border:none;border-radius:7px;background:transparent;font-weight:600;white-space:nowrap;font-size:12px;color:var(--rg-sub);padding:6px 10px}
+commerce-region-map .rg-segment button[aria-pressed=true],commerce-region-map .rg-time button[aria-pressed=true] {color:var(--rg-accent);background:var(--rg-chip)}
+commerce-region-map .rg-switches select {max-width:140px;border:1px solid var(--rg-rule);border-radius:8px;background:var(--rg-field);font-size:12px;padding:6px 8px}
+commerce-region-map .rg-layout {display:grid;grid-template-columns:minmax(150px,.79fr) minmax(0,2.24fr) minmax(202px,1fr);align-items:stretch;min-width:0}
+commerce-region-map .rg-reading {min-width:0;display:flex;flex-direction:column;justify-content:space-between;padding:22px 20px 16px;color:var(--rg-ink)}
+commerce-region-map .rg-reading h3 {display:flex;flex-wrap:wrap;gap:4px 9px;align-items:baseline;color:var(--rg-ink);font-size:18px;line-height:1.3}
+commerce-region-map .rg-reading h3 small,commerce-region-map .rg-leader span,commerce-region-map .rg-money>span,commerce-region-map .rg-reading dt,commerce-region-map .rg-trend div {font-size:12px;color:var(--rg-sub);font-weight:500}
+commerce-region-map .rg-money {margin:19px 0 15px}
+commerce-region-map .rg-money strong {display:block;margin:4px 0;font:650 clamp(19px,2.0cqw,38px)/1.22 "Inter","Arial",sans-serif;letter-spacing:-.055em;white-space:nowrap;color:var(--rg-ink)}
+commerce-region-map .rg-money strong small {font-size:.52em;vertical-align:.12em;letter-spacing:0;padding-right:3px}
+commerce-region-map .rg-reading dl>div {border-top:1px solid var(--rg-rule);display:flex;align-items:baseline;justify-content:space-between;gap:4px;padding:9px 0}
+commerce-region-map .rg-reading dd {color:var(--rg-ink);font:650 clamp(16px,1.55cqw,23px)/1.2 "Inter","Arial",sans-serif}
+commerce-region-map .rg-reading dd small {font:500 10px/1 sans-serif;color:var(--rg-sub);margin-left:4px}
+commerce-region-map .rg-leader {font-size:12px;color:var(--rg-sub);padding:10px 0}
+commerce-region-map .rg-leader span {display:block;margin-bottom:3px}
+commerce-region-map .rg-leader strong {color:var(--rg-ink)}
+commerce-region-map .rg-trend {margin-top:15px}
+commerce-region-map .rg-trend div {display:flex;align-items:center;justify-content:space-between;gap:2px}
+commerce-region-map .rg-trend small {font-size:10px}
+commerce-region-map .rg-trend svg {width:100%;height:47px;display:block}
+commerce-region-map .rg-spark-line {fill:none;stroke:var(--rg-accent);stroke-width:1.9}
+commerce-region-map .rg-map-col {
+  position:relative;min-width:0;min-height:0;display:flex;flex-direction:column;justify-content:center;isolation:isolate;
+  color:#dcf3ef;background-color:#142e39;
+  background-image:radial-gradient(ellipse at 35% 28%,rgba(64,136,135,.39),transparent 70%),
+    radial-gradient(ellipse at 100% 98%,rgba(174,116,90,.19),transparent 57%),
+    linear-gradient(153deg,#142d39 3%,#133541 52%,#182e3a);
+  border-inline:1px solid var(--rg-rule)
+}
+commerce-region-map .rg-map-col::before {content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(#addbdc3b .65px,transparent .9px);background-size:15px 15px;opacity:.75;mask-image:radial-gradient(ellipse,black 30%,#0006 98%)}
+commerce-region-map .rg-map-top,commerce-region-map .rg-map-key {display:flex;align-items:center;justify-content:space-between;gap:6px;padding:9px 12px;color:#b3d3d1;font-size:11px}
+commerce-region-map .rg-map-top {z-index:1;min-height:35px}
+commerce-region-map .rg-map-top>span {letter-spacing:.11em}
+commerce-region-map .rg-breadcrumb {display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+commerce-region-map .rg-breadcrumb button {padding:3px 7px;background:#173b46;color:#def5ec;border:1px solid #5e9395;border-radius:5px}
+commerce-region-map .rg-breadcrumb b {font-weight:600;color:#ffe6c8}
+commerce-region-map .rg-map {display:grid;place-items:center;min-width:0;flex:1}
+commerce-region-map .rg-map>svg {display:block;width:100%;height:clamp(292px,31cqw,466px);overflow:hidden}
+commerce-region-map .rg-province {cursor:pointer;stroke:#a5d7ca93;stroke-width:.72;transition:fill .24s ease,stroke .2s;outline:0}
+commerce-region-map .rg-province:hover,commerce-region-map .rg-province:focus-visible {fill:#93c7b4;stroke:#ffdbb5;stroke-width:1.6}
+commerce-region-map .rg-city {cursor:pointer;outline:0}
+commerce-region-map .rg-point {stroke:#174551;stroke-width:.7}
+commerce-region-map .rg-city:hover .rg-point,commerce-region-map .rg-city:focus-visible .rg-point {stroke:#fff4d9;stroke-width:2;fill:#ffbf82}
+commerce-region-map .rg-pulse {pointer-events:none;fill:none;stroke:#ffd19d;stroke-opacity:.75;stroke-width:1;vector-effect:non-scaling-stroke;transform-box:fill-box;transform-origin:center;animation:rg-ripple 3.7s ease-out infinite}
+@keyframes rg-ripple {0%{transform:scale(.94);opacity:.76}80%,100%{transform:scale(1.85);opacity:0}}
+commerce-region-map .rg-place-label,commerce-region-map .rg-inset {pointer-events:none}
+commerce-region-map .rg-place-label rect {fill:#152d36;fill-opacity:.94;stroke:#bce9dd7a;stroke-width:.6}
+commerce-region-map .rg-place-label text,commerce-region-map .rg-inset text {font:600 11.5px "Inter","Microsoft YaHei",sans-serif;fill:#edf7ed}
+commerce-region-map .rg-inset rect {fill:#193b45;stroke:#78a7a575}
+commerce-region-map .rg-inset path {fill:#80ad9f;stroke:#b6d3bf;stroke-width:.3}
+commerce-region-map .rg-inset text {font-size:10px;fill:#c8ddd7}
+commerce-region-map .rg-map-key {min-height:32px;line-height:1.3}
+commerce-region-map .rg-scale {display:inline-flex;gap:6px;align-items:center}
+commerce-region-map .rg-scale i {display:inline-block;width:34px;height:5px;border-radius:4px;background:linear-gradient(90deg,#34636a,#3e8585,#56a99b,#82d1b7)}
+commerce-region-map .rg-hot-key {display:inline-flex;align-items:center;gap:6px}
+commerce-region-map .rg-hot-key::before {content:"";width:6px;height:6px;border:1px solid #ffd2af;border-radius:50%;background:#ffba87}
+commerce-region-map .rg-tooltip {position:absolute;left:50%;bottom:31px;z-index:2;transform:translateX(-50%);max-width:94%;white-space:nowrap;padding:5px 10px;border:1px solid #82adb1;border-radius:7px;background:#142e39f8;font-size:12px;color:#f4fbf5;pointer-events:none}
+commerce-region-map .rg-ranking {min-width:0;display:flex;flex-direction:column;padding:16px 15px 10px;gap:9px}
+commerce-region-map .rg-ranking-top {display:flex;align-items:center;justify-content:space-between;gap:4px}
+commerce-region-map .rg-ranking-top h3 {font:650 15px/1.3 "Inter","Microsoft YaHei",sans-serif;color:var(--rg-ink)}
+commerce-region-map .rg-ranking-top button {padding:3px 7px}
+commerce-region-map .rg-search {display:flex;align-items:center;gap:7px;border-bottom:1px solid var(--rg-rule);color:var(--rg-sub);padding:3px 1px}
+commerce-region-map .rg-search span {font:21px/1 sans-serif}
+commerce-region-map .rg-search input {width:100%;min-width:0;border:0;background:transparent;border-radius:0;padding:3px 0;font-size:12px;color:var(--rg-ink)}
+commerce-region-map .rg-search input::placeholder {color:var(--rg-sub);opacity:.92}
+commerce-region-map .rg-ranks {overflow:auto;max-height:clamp(237px,25.5cqw,389px);scrollbar-width:thin;scrollbar-color:var(--rg-rule) transparent;padding-right:2px}
+commerce-region-map .rg-rank {width:100%;padding:6px 2px;display:grid;grid-template-columns:20px minmax(0,1fr) auto;align-items:baseline;column-gap:5px;row-gap:2px;background:none;border:none;border-bottom:1px solid var(--rg-rule);border-radius:0;text-align:left;color:var(--rg-ink)}
+commerce-region-map .rg-rank[aria-pressed=true],commerce-region-map .rg-rank:hover {background:var(--rg-chip);border-radius:5px}
+commerce-region-map .rg-n {grid-row:span 2;color:var(--rg-sub);font-size:10px;align-self:center;font-weight:600}
+commerce-region-map .rg-rank-name {font-size:13px;line-height:1.25;font-weight:600}
+commerce-region-map .rg-rank strong {font:650 14px/1.2 "Inter","Arial",sans-serif;white-space:nowrap}
+commerce-region-map .rg-rank small {justify-self:end;font-size:10px;line-height:1.4;color:var(--rg-sub)}
+commerce-region-map .rg-bar {height:3px;align-self:center;width:90%;overflow:hidden;border-radius:3px;background:var(--rg-rule)}
+commerce-region-map .rg-bar i {display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#479d93,#9accad)}
+commerce-region-map .rg-rank:first-child .rg-bar i {background:linear-gradient(90deg,#d79773,#f4c087)}
+commerce-region-map .rg-more {background:transparent;border:0;color:var(--rg-accent);font-size:12px;font-weight:650;padding:9px 0}
+commerce-region-map .rg-empty {margin:14px 0;color:var(--rg-sub);font-size:13px}
+commerce-region-map .rg-time {display:grid;grid-template-columns:auto minmax(50px,1fr) auto;align-items:center;gap:15px;padding:10px 20px;border-top:1px solid var(--rg-rule)}
+commerce-region-map .rg-time button {border:1px solid var(--rg-rule)}
+commerce-region-map .rg-time input {padding:0;width:100%;margin:0;accent-color:#5cae9d;height:24px;cursor:pointer;border:none;background:transparent;box-shadow:none}
+commerce-region-map .rg-time output {color:var(--rg-sub);min-width:67px;text-align:right;font-size:12px}
+commerce-region-map .rg-foot {padding:0 20px 12px;color:var(--rg-sub);font-size:11px;line-height:1.6}
+commerce-region-map .rg-loading {padding:25px;background:var(--rg-paper);color:var(--rg-ink)}
+@container atlas (max-width:900px) {
+  commerce-region-map .rg-layout {grid-template-columns:minmax(0,1.65fr) minmax(196px,1fr)}
+  commerce-region-map .rg-reading {grid-column:1/-1;display:block;padding:12px 16px;border-bottom:1px solid var(--rg-rule)}
+  commerce-region-map [data-rg-readout] {display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  commerce-region-map .rg-reading h3 {font-size:15px}
+  commerce-region-map .rg-money {margin:0}
+  commerce-region-map .rg-money strong {font-size:23px;margin:0}
+  commerce-region-map .rg-reading dl {display:flex;gap:14px}
+  commerce-region-map .rg-reading dl>div {padding:0;display:block;border:0}
+  commerce-region-map .rg-reading dd {margin:3px 0 0;font-size:18px}
+  commerce-region-map .rg-leader {margin-left:auto;padding:0}
+  commerce-region-map .rg-trend {display:none}
+  commerce-region-map .rg-map-col {border-left:0}
+}
+@container atlas (max-width:580px) {
+  commerce-region-map .rg-header {display:grid;padding:14px 13px;gap:8px}
+  commerce-region-map .rg-header p {font-size:11px}
+  commerce-region-map .rg-layout {display:flex;flex-direction:column}
+  commerce-region-map .rg-reading {padding:10px 12px}
+  commerce-region-map [data-rg-readout] {display:grid;grid-template-columns:minmax(95px,1fr) minmax(0,1.35fr);gap:4px 8px}
+  commerce-region-map .rg-reading h3 {grid-column:1/-1;align-items:center}
+  commerce-region-map .rg-reading h3 small {font-size:10px}
+  commerce-region-map .rg-money strong {font-size:21px}
+  commerce-region-map .rg-money>span,commerce-region-map .rg-reading dt {font-size:10px}
+  commerce-region-map .rg-reading dl {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+  commerce-region-map .rg-reading dd {font-size:15px}
+  commerce-region-map .rg-leader {display:none}
+  commerce-region-map .rg-map-col {border-inline:0}
+  commerce-region-map .rg-map>svg {height:auto;max-height:330px}
+  commerce-region-map .rg-map-top,commerce-region-map .rg-map-key {padding:6px 9px}
+  commerce-region-map .rg-ranking {padding:12px}
+  commerce-region-map .rg-ranks {max-height:169px}
+  commerce-region-map .rg-time {grid-template-columns:1fr auto;gap:4px;padding:9px 12px}
+  commerce-region-map .rg-time input {order:3;grid-column:1/-1}
+  commerce-region-map .rg-time output {font-size:11px}
+  commerce-region-map .rg-foot {padding:0 12px 10px}
+}
+@media(prefers-reduced-motion:reduce){commerce-region-map *,commerce-region-map *::before {animation:none!important;transition:none!important}}
+body:is(.report-still,.paused,[data-motion="still"]) commerce-region-map .rg-pulse {animation:none}
+@media print {commerce-region-map .rg-shell {break-inside:avoid;color-adjust:exact;print-color-adjust:exact}commerce-region-map .rg-time,commerce-region-map .rg-search,commerce-region-map .rg-more {display:none}}
