@@ -9,13 +9,15 @@ function setupLight(){
   function paint(){hero.classList.toggle('motion-paused',paused);button.setAttribute('aria-pressed',String(paused));button.setAttribute('aria-label',paused?'播放全页光影':'暂停全页光影');button.querySelector('.motion-label').textContent=paused?'播放全页光影':'暂停全页光影';button.querySelector('.motion-icon').textContent=paused?'▷':'Ⅱ';window.dispatchEvent(new CustomEvent('mv-motion-change',{detail:{paused}}))}
   new IntersectionObserver(entries=>hero.classList.toggle('motion-offscreen',!entries[0].isIntersecting),{threshold:0}).observe(hero);
   paint();button.onclick=()=>{paused=!paused;paint();try{localStorage.setItem('mv-light-paused',String(paused))}catch{}};
-  hero.addEventListener('pointermove',e=>{if(paused||reduced.matches||e.pointerType==='touch')return;const box=hero.getBoundingClientRect();point={x:(e.clientX-box.left)/box.width*100,y:(e.clientY-box.top)/box.height*100};if(!frame)frame=requestAnimationFrame(()=>{art.style.setProperty('--light-x',Math.max(0,Math.min(100,(point.x-40)*1.7))+'%');art.style.setProperty('--light-y',point.y+'%');frame=0})},{passive:true});
-  hero.addEventListener('pointerleave',()=>{if(frame)cancelAnimationFrame(frame);frame=0;art.style.removeProperty('--light-x');art.style.removeProperty('--light-y')});
+  hero.addEventListener('pointermove',e=>{if(paused||reduced.matches||e.pointerType==='touch')return;if(!art)return;const box=hero.getBoundingClientRect();point={x:(e.clientX-box.left)/box.width*100,y:(e.clientY-box.top)/box.height*100};if(!frame)frame=requestAnimationFrame(()=>{art.style.setProperty('--light-x',Math.max(0,Math.min(100,(point.x-40)*1.7))+'%');art.style.setProperty('--light-y',point.y+'%');frame=0})},{passive:true});
+  hero.addEventListener('pointerleave',()=>{if(frame)cancelAnimationFrame(frame);frame=0;if(!art)return;art.style.removeProperty('--light-x');art.style.removeProperty('--light-y')});
   reduced.addEventListener('change',()=>{if(reduced.matches){paused=true;paint()}});
 }
 
 const init=()=>{if(started||!document.querySelector('#bars .bar'))return;started=true;
 setupLight();
+const visibleMaps=new IntersectionObserver(entries=>entries.forEach(entry=>entry.target.classList.toggle('map-visible',entry.isIntersecting)),{rootMargin:'100px'});
+document.querySelectorAll('commerce-region-map').forEach(el=>visibleMaps.observe(el));
 // Resolve deep links after the original report has been mounted.
 requestAnimationFrame(()=>requestAnimationFrame(()=>{if(location.hash){let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch{}document.getElementById(id)?.scrollIntoView({behavior:'instant',block:'start'})}}));
 const drawer=document.createElement('dialog');drawer.className='drawer';drawer.id='channel-drawer';drawer.setAttribute('aria-label','渠道详情');drawer.innerHTML='<div class="drawer-head"><span>动力之巅 / 渠道详情</span><button class="drawer-close" aria-label="关闭详情">×</button></div><div class="drawer-body"></div>';document.body.append(drawer);
