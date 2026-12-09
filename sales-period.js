@@ -1,0 +1,25 @@
+const periods=[{"month": 9, "online": 10441.2, "offline": 9113.0, "channels": {"抖音": 1832.6, "天猫": 3346.8, "拼多多": 4449.63, "京东自营": 0.0, "京东POP": 612.57, "小红书": 99.0, "快手": 100.6, "得物": null, "视频号": 0.0, "微盟": null}, "total": 19554.2}, {"month": 10, "online": 18021.48, "offline": 17667.0, "channels": {"抖音": 3669.4, "天猫": 3751.0, "拼多多": 5705.71, "京东自营": 0.0, "京东POP": 737.97, "小红书": 4020.0, "快手": 137.4, "得物": 0.0, "视频号": 0.0, "微盟": 0.0}, "total": 35688.48}, {"month": 11, "online": 31497.65, "offline": 6466.0, "channels": {"抖音": 18343.34, "天猫": 6352.21, "拼多多": 4415.89, "京东自营": 0.0, "京东POP": 1065.01, "小红书": 598.0, "快手": 132.6, "得物": 530.9, "视频号": 59.7, "微盟": null}, "total": 37963.65}, {"month": 12, "online": 54553.26, "offline": 20025.0, "channels": {"天猫": 19076.0, "拼多多": 14699.83, "京东POP": 577.49, "京东自营": 953, "抖音": 18761.54, "快手": 131.4, "得物": 354, "视频号": 0, "小红书": 0, "微盟": null}, "total": 74578.26}];
+const amount=v=>v==null?'未单列':v.toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const growth=(v,b)=>b>0?((v-b)/b*100).toFixed(1)+'%':b===0&&v>0?'新增':'—';
+class SalesPeriod extends HTMLElement {
+ connectedCallback(){
+  if(this.shadowRoot)return;
+  const root=this.attachShadow({mode:'open'});
+  root.innerHTML=`<style>
+ :host{display:block;margin:18px 0;color:#182d44;font:14px/1.55 system-ui,sans-serif}.panel{padding:clamp(16px,3vw,34px);border-radius:24px;background:radial-gradient(ellipse at 95% 0%,#f7dee9,transparent 52%),linear-gradient(125deg,#e3f3f7,#f9f5f2);box-shadow:0 8px 35px #19345417}h2{margin:0;font-size:clamp(22px,3vw,34px)}header,.controls,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}small,p{color:#40576b}strong{font-size:clamp(25px,3.2vw,42px);font-variant-numeric:tabular-nums}.controls{margin:15px 0}select{font:inherit;color:inherit;border:1px solid #b7c5cd;border-radius:9px;background:white;padding:5px}.row{display:grid;grid-template-columns:32px minmax(50px,1fr) minmax(80px,auto) 75px;margin:9px 0}.track{background:#cfdae1;border-radius:8px;overflow:hidden}.bar{display:block;height:12px;background:linear-gradient(90deg,#217b93,#6596bf 55%,#ad6690);border-radius:8px;transition:width .45s}.val{text-align:right;font-variant-numeric:tabular-nums}.delta{text-align:right;color:#485b70}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}th,td{padding:6px 10px;text-align:right;border-bottom:1px solid #bbcad4}th:first-child,td:first-child{text-align:left}summary{cursor:pointer;font-weight:650}p{margin:7px 0}label{display:flex;gap:6px;align-items:center}@media(prefers-reduced-motion:reduce){.bar{transition:none}}</style><section class="panel"><header><div><small>12月1—6日 · 公司已报动销</small><h2>六天同期销售</h2></div><strong>¥${amount(periods[3].total+1000)}</strong></header><p>线上 ¥${amount(periods[3].online)}　线下 ¥${amount(periods[3].offline+1000)}（含分公司 ¥1,000.00）</p><div class="controls"><label>趋势<select id="metric"></select></label><label>12月对比<select id="base"><option value="2">11月同期</option><option value="1">10月同期</option><option value="0">9月同期</option></select></label></div><div id="chart"></div><p aria-live="polite" id="insight"></p><details><summary>查看渠道金额与同期增幅</summary><div class="scroll"><table></table></div></details><p><small>各月均取1—6日。天猫、拼多多按店铺成交扣除跑团，得物归线上。可比线下为跑团；三家分公司仅12月有同期实报，单列于总额。济南550元、广州450元、内蒙0元。渠道金额按店铺明细重算。</small></p></section>`;
+  const q=s=>root.querySelector(s), keys=['total','online','offline',...Object.keys(periods[3].channels)], labels={total:'可比渠道合计',online:'线上',offline:'线下跑团'};
+  for(const key of keys)q('#metric').add(new Option(labels[key]||key,key));
+  const get=(p,k)=>k in labels?p[k]:p.channels[k];
+  const rows=periods.map(p=>`<div class="row"><b>${p.month}月</b><div class="track"><i class="bar"></i></div><span class="val"></span><small class="delta"></small></div>`).join('');
+  q('#chart').innerHTML=rows;
+  function render(){
+   const key=q('#metric').value,base=periods[+q('#base').value],values=periods.map(p=>get(p,key)),max=Math.max(1,...values);
+   root.querySelectorAll('.row').forEach((r,i)=>{r.querySelector('i').style.width=(100*(values[i]||0)/max)+'%';r.querySelector('.val').textContent=amount(values[i]);r.querySelector('.delta').textContent=i&&values[i]!=null&&values[i-1]!=null?growth(values[i],values[i-1]):'—'});
+   const a=values[3],b=get(base,key);
+   q('#insight').textContent='右列为相邻月同期环比。12月较'+base.month+'月同期'+(a==null||b==null?'缺少可比数据':(a>=b?'增加 ':'减少 ')+amount(Math.abs(a-b))+' 元（'+growth(a,b)+'）')+'。';
+   q('table').innerHTML='<thead><tr><th>销售口径</th>'+periods.map(p=>'<th>'+p.month+'月</th>').join('')+'<th>12月较'+base.month+'月</th></tr></thead><tbody>'+keys.map(k=>{const a=get(periods[3],k),b=get(base,k);return '<tr><td>'+(labels[k]||k)+'</td>'+periods.map(p=>'<td>'+amount(get(p,k))+'</td>').join('')+'<td>'+(a==null||b==null?'—':growth(a,b))+'</td></tr>'}).join('')+'</tbody>';
+  }
+  root.addEventListener('change',render);render();
+ }
+}
+customElements.define('sales-period',SalesPeriod);
