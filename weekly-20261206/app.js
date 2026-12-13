@@ -1,4 +1,4 @@
-import('../sales-period.js?v=1209-bars');
+import('../sales-period.js?v=1213-flow');
 const $=s=>document.querySelector(s),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),money=x=>x==null?'':Number(x).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2}),em=t=>esc(t).replace(/(\d[\d,.]*(?:%|\+|w|万)?(?:元|条|人|小时|单|位|场)?)/g,'<b>$1</b>').replace(/\n/g,'<br>');
 let d,period='week',selected=1,images=[],imageAt=0,briefs=[];
 const reportChannelColors=['#548fa3','#ca8295','#a08bb3','#d6a56e','#7798bd','#a278a2','#8caaa0','#a6aa76','#8a99a2','#bd967c','#8e9ebc','#9aabb1','#d6b77e'];

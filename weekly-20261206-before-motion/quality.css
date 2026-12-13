@@ -1,0 +1,9 @@
+/* Restore the approved November brand silhouette and spatial balance. */
+body[data-report-v2] #report-hero{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;min-height:330px;padding:38px 46px;overflow:hidden}
+body[data-report-v2] #report-hero .brand-light-scene{display:flex;align-items:center;justify-content:center;height:auto;min-height:240px;overflow:visible}
+body[data-report-v2] #report-hero .brand-light-art{width:100%;max-width:660px;aspect-ratio:2048/1008;transform:none;flex-shrink:0}
+body[data-report-v2] #report-hero .brand-light-caption{left:12%;right:12%;bottom:4%;font-size:10px}
+body[data-report-v2] #report-hero .brand-light-halo{opacity:.3}
+body[data-report-v2] .channel{content-visibility:auto;contain-intrinsic-size:auto 800px}
+body[data-report-v2] commerce-region-map:not(.map-visible) .rg-flight,body[data-report-v2] commerce-region-map:not(.map-visible) .rg-pulse{animation-play-state:paused!important}
+@media(max-width:700px){body[data-report-v2] #report-hero{grid-template-columns:1fr;padding:25px 22px;gap:16px}body[data-report-v2] #report-hero .brand-light-scene{display:flex;min-height:155px;width:100%;max-width:420px;justify-self:center}body[data-report-v2] #report-hero .brand-light-art{max-width:340px}body[data-report-v2] #report-hero .brand-light-caption{bottom:0;font-size:8px}}
