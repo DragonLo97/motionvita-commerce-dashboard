@@ -86,6 +86,10 @@
         this.provs=new Map(atlas.provinces.map(p=>[p.id,p]));
         this.cities=new Map(atlas.cities.map(([id,pid,name,x,y])=>[id,{id,pid,name,x,y}]));
         this.build(); this.filter();
+        if(!gel)fetch(new URL('assets/region-items.json',base)).then(r=>r.json()).then(([names,items])=>{
+          if(signal.aborted)return;
+          this.itemNames=names;data.rows.forEach((r,i)=>r[6]=items[i]);this.update();
+        }).catch(()=>{this.$('rg-products').textContent='产品明细加载失败，请刷新页面。'});
       }).catch(() => {
         if (!signal.aborted) this.innerHTML='<p class="rg-loading" role="alert">地图数据未加载。<button type="button" data-rg-retry>重新加载</button></p>';
       });
@@ -110,7 +114,7 @@
           <div class="rg-switches">${this.hasAttribute('report')?`<select aria-label="地图渠道" data-rg-channel><option value="all">全部渠道</option>${ch.map(c=>`<option>${escape(c)}</option>`).join('')}</select>`:''}
           <div class="rg-segment" role="group" aria-label="地图着色指标"><button data-rg-metric="paid">支付金额</button><button data-rg-metric="orders">成交单数</button></div></div></div>
         <div class="rg-layout">
-          <aside class="rg-reading" aria-label="地域成交指标"><div data-rg-readout></div><div class="rg-trend" data-rg-trend></div></aside>
+          <aside class="rg-reading" aria-label="地域成交指标"><div data-rg-readout></div>${this.hasAttribute('gel')?'':'<button data-mix style="color:inherit;border:1px solid var(--rg-rule);padding:8px;border-radius:18px">查看产品结构 ↓</button>'}<div class="rg-trend" data-rg-trend></div></aside>
           <div class="rg-map-col"><div class="rg-map-top"><div class="rg-breadcrumb" data-rg-crumb></div><span>收货地</span></div>
           <div class="rg-map" data-rg-map></div><div class="rg-tooltip" role="status" hidden></div>
           <div class="rg-map-key" data-rg-key></div></div>
@@ -118,7 +122,7 @@
           <label class="rg-search"><span aria-hidden="true">⌕</span><input data-rg-search type="search" aria-label="搜索地区" placeholder="搜索省份或城市" autocomplete="off"></label><div class="rg-ranks" data-rg-ranks></div></aside>
         </div>
         <div class="rg-time"><div class="rg-time-actions"><button data-rg-full>整段汇总</button><button data-rg-play>▷ 逐日播放</button></div><input type="range" data-rg-slider min="0" step="1" aria-label="选择付款日期"><output data-rg-time></output></div>
-        <p class="rg-foot" data-rg-foot></p></div>`;
+        ${this.hasAttribute('gel')?'':'<rg-products>正在读取产品结构…</rg-products>'}<p class="rg-foot"  data-rg-foot></p></div>`;
     }
     filter() {
       const {data,scope:s}=this;
@@ -132,6 +136,53 @@
         s.channel==='all'?'全部渠道':s.channel,s.store==='all'?'':data.stores[+s.store]?.name,
         s.type==='all'?'全部出库业务':s.type].filter(Boolean).join('  /  ');
       this.update();
+    }
+    mix(label,selected,missing){
+      const host=this.$('rg-products')
+      if(!host)return
+      const box=host.shadowRoot||host.attachShadow({mode:'open'})
+      const sums=new Map(),s=this.scope
+      for(const [di,si,ti,ri,count,paid,items] of this.filtered){
+        const [p,c]=this.data.regions[ri]
+        if(this.day&&this.data.days[di]!==this.day||this.province&&this.province!==p||this.city&&this.city!==c)continue
+        for(const [id,v] of items||[[-2,paid]])sums.set(id,(sums.get(id)||0)+v)
+      }
+      const colors=['#197d88','#eb9866','#7283cc','#5cb4a1','#cd7898','#ad963f','#598eb4','#9566a4','#5a9871','#ba6955']
+      const groups=new Map()
+      for(const [id,v] of sums){
+        if(id===-1||!v)continue
+        const name=this.itemNames[id]||'缺少地区商品明细'
+        const key=id===-2?name:/茉莉/.test(name)?'分段式能量胶':/樱桃味.*45/.test(name)?'等渗能量胶 · 樱桃':/草莓味.*45/.test(name)?'等渗能量胶 · 草莓':/蛋白饮/.test(name)?'蛋白饮 · '+(name.includes('草莓')?'草莓':'百香果'):/甜菜根/.test(name)?'甜菜根液':/速耐饮/.test(name)?(name.includes('30ml')?'赛道速耐饮':'小红瓶速耐饮'):/清酸/.test(name)?'清酸 Ultra':/燃脂/.test(name)?'耐力燃脂营养粉':/速度力量/.test(name)?'速度力量营养粉':/维生素电解质/.test(name)?'维生素电解质能量粉':'物料及其他'
+        if(!groups.has(key))groups.set(key,{key,v:0,lines:[]})
+        let g=groups.get(key);g.v+=v;g.lines.push([name,v])
+      }
+      const list=[...groups.values()].sort((a,b)=>b.v-a.v),diff=sums.get(-1)||0
+      const total=selected.paid-diff
+      let pos=0
+      const stops=list.map((g,i)=>{g.color=g.key==='缺少地区商品明细'?'#95a2ad':colors[i%colors.length];let start=pos;pos+=g.v*100/total;return g.color+' '+start+'% '+pos+'%'}).join(',')
+      const money=v=>(v<0?'−':'')+'¥'+amount(Math.abs(v))
+      const open=new Set([...box.querySelectorAll('details[open]')].map(e=>e.dataset.name))
+      box.innerHTML=`<style>
+      :host{display:block;margin:16px 0 0;color:var(--rg-ink);font-size:14px;container-type:inline-size}
+      *{box-sizing:border-box}header,footer,nav,summary,section{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+      header{border-top:1px solid var(--rg-rule);padding:20px 0 14px}strong{font-size:clamp(18px,2cqw,26px)}small,footer{color:var(--rg-sub);font-size:13px}
+      button{border:1px solid var(--rg-rule);border-radius:20px;background:transparent;color:inherit;padding:7px 12px;cursor:pointer}
+      main{display:grid;grid-template-columns:26% 1fr;gap:4%;align-items:center;padding:10px 0 20px}
+      aside,aside div{display:grid;place-content:center;text-align:center;border-radius:50%;aspect-ratio:1}aside{width:min(100%,218px);margin:auto;background:conic-gradient(${stops});padding:min(3cqw,26px);display:block}aside div{background:var(--rg-paper)}b{font-size:clamp(15px,1.8cqw,23px)}
+      details{border-bottom:1px solid var(--rg-rule);padding:10px 0}
+      summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:1fr auto 60px 14px;gap:6px;font-weight:600}
+      summary::-webkit-details-marker{display:none}summary:before{content:"";grid-area:2/1/3/-1;height:4px;border-radius:6px;background:linear-gradient(to right,var(--c) var(--w),var(--rg-rule) var(--w))}summary:after{content:'+';text-align:right}details[open] summary:after{content:'−'}
+      i{display:inline-block;width:9px;height:9px;background:var(--c);border-radius:50%;margin-right:7px}
+      article{max-height:315px;overflow:auto;padding:0 10px 0 0}
+      summary small{text-align:right}section{padding:8px 0 0 16px;font-size:13px;color:var(--rg-sub)}section span{flex:1}
+      hr{height:5px;border:0;background:var(--rg-rule);border-radius:6px;margin:7px 20px 0 16px}hr div{background:var(--c);height:100%;border-radius:6px}
+      footer{padding:8px 0}
+      @container(max-width:680px){main{grid-template-columns:100%;gap:8px}aside{width:154px;padding:20px}summary{font-size:12px;grid-template-columns:1fr auto 46px 10px;gap:3px}summary small{font-size:11px}article{padding:0}footer{font-size:12px}}
+      @media print{article{max-height:none;overflow:visible}}
+      </style><header><div><strong>${escape(label)} · 产品结构</strong><br><small>${this.day||s.from.slice(5)+' 至 '+s.to.slice(5)}　${s.channel==='all'?'全部渠道':escape(s.channel)}　${missing?'付款待补':selected.orders+' 单'}</small></div>
+      <nav>${this.city?'<button data-up>返回'+escape(this.provs.get(this.province).name)+'</button>':''}${this.province?'<button data-home>重新选地区</button>':''}</nav></header>
+      ${!list.length||sums.get(-2)===selected.paid?'<p>'+(missing?'当日付款待补':!selected.paid?'所选地区暂无成交':'该时段缺少地区商品明细，请选择 11 月或 12 月。')+'</p>':`<main><aside><div><small>地区实付</small><b>${money(selected.paid)}</b></div></aside><article>${list.map(g=>`<details data-name="${g.key}" ${open.has(g.key)?'open':''} style="--c:${g.color};--w:${100*g.v/list[0].v}%"><summary><span><i></i>${g.key}</span><span>${money(g.v)}</span><small>${g.v>0&&g.v*2000<total?'&lt;0.1%':share(g.v,total)}</small></summary>${g.lines.sort((a,b)=>b[1]-a[1]).map(([n,x])=>`<section><span>${escape(n)}</span>${money(x)}</section>`).join('')}</details>`).join('')}</article></main><footer>点产品查看规格与金额 · 按单品支付金额计算占比，含物料，零元赠品不计。${sums.has(-2)?'部分历史订单缺明细，单独列示。':''}<span>商品合计 ${money(total)}${diff?'　实付差额 '+money(diff):''}</span></footer>`}`
+      for(const b of box.querySelectorAll('button'))b.onclick=()=>{this.stop();this.$(b.hasAttribute('data-up')?'[data-rg-up]':'[data-rg-home]').click();this.$('[data-rg-crumb]').scrollIntoView({block:'center'})}
     }
     aggregate() {
       const provinces=new Map(),cities=new Map(),trend=new Map(),channels=new Map(),total=fresh(),selected=fresh();
@@ -155,6 +206,7 @@
       const label=this.city?this.cities.get(this.city)?.name:this.province?this.provs.get(this.province)?.name:'全国';
       const display=(v,formatter)=>missing||unavailable?'—':formatter(v);
       const leaders=ranked(channels,'paid');
+      if(this.itemNames)this.mix(label,selected,missing);
       const reading=this.$('[data-rg-readout]');
       reading.innerHTML=`<h3>${escape(label||'地区待识别')}<small>${this.day?this.day.slice(5).replace('-','.'):'所选期间'}</small></h3>
         <div class="rg-money"><span>支付金额</span><strong><small>¥</small>${display(selected.paid,amount)}</strong></div>
@@ -277,7 +329,7 @@
     stopAndSync() { this.stop();if(this.$('[data-rg-play]'))this.syncTime(); }
     clickControl(e) {
       const b=e.target.closest('button,[data-rg-place]'); if(!b)return;
-      if(b.hasAttribute('data-rg-retry')){this.disconnectedCallback();this.connectedCallback();return;}
+      if(b.hasAttribute('data-mix')){this.stop();this.$('rg-products').scrollIntoView({block:'center'});return;}if(b.hasAttribute('data-rg-retry')){this.disconnectedCallback();this.connectedCallback();return;}
       if(!this.data)return;
       if(b.hasAttribute('data-rg-place')){this.activate(b);return;}
       if(b.hasAttribute('data-rg-metric')){this.metric=b.dataset.rgMetric;this.update();return;}
