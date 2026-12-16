@@ -6,11 +6,11 @@ customElements.define('sales-pace',class extends HTMLElement{
  if(this.busy)return
  this.busy=true
  try{
- const res=await fetch('sales-progress.json',{cache:'no-store'})
+ const res=await fetch(this.hasAttribute('weekly')?'../sales-progress.json':'sales-progress.json',{cache:'no-store'})
  if(!res.ok)throw Error()
  const d=await res.json()
  if(!/^\d{4}-\d\d-\d\d$/.test(d.through)||d.rows.length!==11||!d.rows.every(r=>r[1]>0&&r.slice(1).every(Number.isFinite)))throw Error()
- if(this.err||JSON.stringify(d)!==JSON.stringify(this.d)){this.d=d;this.err=false;this.draw()}
+ if(this.err||JSON.stringify(d)!==JSON.stringify(this.d)){const jump=!this.d&&this.hasAttribute("weekly")&&location.hash==="#pace";this.d=d;this.err=false;this.draw();if(jump)requestAnimationFrame(()=>this.parentElement.scrollIntoView({behavior:"instant"}))}
  }catch{this.err=true;if(this.d)this.draw();else{this.box.innerHTML='<button>销售进度暂未加载，点此重试</button>';this.box.querySelector('button').onclick=()=>this.pull()}}
  finally{this.busy=false}}
  draw(){
@@ -37,7 +37,7 @@ customElements.define('sales-pace',class extends HTMLElement{
  #rows button{width:100%;display:grid;grid-template-columns:1fr 1.45fr 1.3fr 64px;gap:10px;align-items:center;text-align:right;border-bottom:1px solid #24455414}
  #rows span:first-child{text-align:left}footer{border-top:1px solid #24455422;padding-top:10px}footer button{border:1px solid #c7d7dd}
  @container(max-width:900px){main{display:block}article{margin-bottom:18px}#rows button{grid-template-columns:1fr auto 61px;gap:6px;padding:9px 2px;font-size:13px}#rows .bar{grid-row:2;grid-column:1/-1;height:5px}nav button{padding:7px}h2{font-size:20px}}
- </style><section><header><h2>${m} 月销售进度</h2><small>金山日报 · ${m} 月 1—${day} 日　｜　独立于下方旺店通筛选</small></header>
+ </style><section><header><h2>${m} 月销售进度</h2><small>金山日报 · ${m} 月 1—${day} 日　｜　${this.hasAttribute('weekly')?'月度累计，未另加分公司实报':'独立于下方旺店通筛选'}</small></header>
  <main><article><div>${esc(name)} · 累计销售额</div><strong>¥${fmt(sales)}</strong><p>月目标 ¥${fmt(target)}　<b>已完成 ${pct.toFixed(2)}%</b></p>
  ${bar(pct)}<p>时间进度 ${day}/${days} 天　<em>${time.toFixed(2)}%</em></p>
  <p>${delta>=0?'领先':'落后'}时间进度 <b>${Math.abs(delta).toFixed(2)} 个百分点</b></p>
