@@ -17,11 +17,126 @@
     load();
   }
   async function load(){
-    try{const res=await fetch('product-structure.json?v=1214r6');if(!res.ok)throw new Error('Product data unavailable');data=await res.json();mount();}
+    try{const res=await fetch('product-structure.json?v=1214r6');if(!res.ok)throw new Error('Product data unavailable');data=await res.json();mount();channelStage();}
     catch(error){root.innerHTML='<div class="pd-loading" role="status">产品结构暂未加载成功。<button type="button" class="pd-retry">重新加载</button></div>';root.querySelector('button').onclick=load;console.error(error);}
   }
+  const selling={
+   'segment-gel':['茉莉花味 · 60 g 旋盖装','35 g 碳水','142 kcal','长距离训练中分几次吃，拧回盖子就能收进腰包。'],
+   'isotonic-gel':['草莓 / 樱桃 · 45 g 等渗口感','22.9 g 碳水','≥300 mg 电解质','一袋同时补碳水和电解质。跑动中撕开就能吃，两种果味交替带。'],
+   electrolyte:['多维电解质能量粉','6 种电解质','10 种维生素','钠、钾、镁、钙、锌、磷。长时间训练前先冲进水壶，途中分次喝。'],
+   'red-bottle':['训练前 · 小瓶直饮','50 ml / 瓶','红参＋黄精','节奏跑和间歇训练前，随身带一瓶，开盖即饮。'],
+   gold:['赛道速耐饮 · 独立条装','50+ mg 咖啡因 / 袋','含牛磺酸','条包装进跑步腰带。搭配其他含咖啡因补给时留意摄入总量。'],
+   protein:['草莓 / 百香果 · 蛋清蛋白','20.5 g 蛋白质 / 瓶','0 乳糖','训练结束直接喝，省去带粉、找水和清洗摇摇杯的步骤。'],
+   beet:['天山雪莲甜菜根液 · 每瓶','500 mg 硝酸盐','20 mg 天山雪莲','跑前补给，小瓶定量，训练日不用自己榨汁。'],
+   ultra:['耐力运动营养片','肌肽配方','片剂便携','适合节奏跑、爬坡和间歇训练。按包装建议备好片数，随身携带。'],
+   strength:['速度力量营养粉','一水肌酸','西瓜粉','适合力量训练、短距离冲刺和高强度间歇训练，按包装说明冲调。'],
+   endurance:['耐力营养粉','三类快慢糖','碳水补给','长距离跑和骑行时，可提前冲好装进水壶，沿途分次补充。']
+  };
+  const actions={'抖音':'恢复 29.9 元入口，分开看单支与组合装的转化、退款。','天猫':'主测半马套餐，分开看搜索和视频推广的成交。','拼多多':'保留能量胶成交款，按冬训和越野距离测试组合装。'};
+  const paused=()=>matchMedia('(prefers-reduced-motion: reduce)').matches||document.body.classList.contains('page-motion-paused');
+  function wheel(parent,product,select){
+    const host=document.createElement('div');host.style.cssText='display:block;margin:16px 0;min-width:0;isolation:isolate';
+    parent.after(host);
+    const sh=host.attachShadow({mode:'open'});
+    sh.innerHTML=`<style>
+    *{box-sizing:border-box}article{--accent:#146481;color:#183247;font:14px/1.55 system-ui;background:radial-gradient(ellipse at 22% 0%,white,transparent 74%),linear-gradient(125deg,color-mix(in srgb,var(--accent) 22%,white),#fff8f4);border:1px solid #fff9;border-radius:24px;padding:clamp(13px,2vw,28px);transition:background .5s}
+    .top,.controls,.split,.stats{display:flex;align-items:center;justify-content:space-between;gap:8px}.top{flex-wrap:wrap}.area{width:57%;position:relative;height:320px;touch-action:pan-y;user-select:none;isolation:isolate}.area:before{content:'';position:absolute;inset:29% 9% 9%;border-radius:50%;border:1px solid white;box-shadow:inset 0 -18px 36px #fff8,0 9px 24px #35537813}
+    button{cursor:pointer;border-radius:30px;color:inherit;font:inherit;background:#ffffffa1;border:1px solid #19324726;padding:6px 12px;font-size:12px}button:hover,button[aria-pressed=true]{background:#163950;color:white}
+    h3{font-size:18px;margin:0}small{font-size:12px;color:#4b6372}.item{position:absolute;top:0;left:0;padding:0;width:94px;height:122px;transform-origin:50% 100%;will-change:transform;touch-action:pan-y;display:flex;flex-direction:column;align-items:center;justify-content:end}
+    .item,.item:hover,.item[aria-pressed]{background:none;border:0;color:#152f44}.item img{width:92px;height:96px;object-fit:contain;filter:drop-shadow(2px 6px 5px #19363325);pointer-events:none}.item b{font:600 12px/21px system-ui;background:#fffc;padding:0 7px;border-radius:12px;white-space:nowrap}.item[aria-pressed=true] b{background:#18374c;color:white}
+    .orb{width:85px;height:85px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 30% 16%,#fff9,transparent 51%),linear-gradient(150deg,var(--h),#17364e);color:white;text-shadow:0 1px 4px #17294175;font-size:16px;font-weight:bold;box-shadow:inset 0 -5px 10px #16365722,0 8px 14px #16365722;margin-bottom:5px}
+    aside{width:43%;padding:12px}h2{font-size:clamp(20px,2vw,30px);line-height:1.3;margin:4px 0}strong{font:600 clamp(31px,3.7vw,52px)/1.25 system-ui;letter-spacing:-.04em;color:var(--accent)}.stats{justify-content:start;gap:17px;flex-wrap:wrap}.stats span{font-size:18px;font-weight:600}p{margin:8px 0;font-size:13px}.facts{font-weight:650;border-top:1px solid #14394b22;padding-top:10px}.bottom{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.bottom button{padding:4px 10px}.bottom small{margin-right:auto}
+    @media(max-width:850px){.split{display:block}.area,aside{width:100%}.area{height:260px}aside{padding:8px 0 12px}.controls{gap:4px}.controls button{padding:6px 10px}.bottom small{width:100%}}
+    @media print{.controls,.bottom{display:none}article{break-inside:avoid}}
+    </style><article><div class="top"><div><h3>${product?'产品销售占比':'渠道动销占比'}</h3><small class="scope"></small></div><div class="controls"><button class="back" aria-label="上一项">←</button><button class="auto">逐项展示 ▷</button><button class="next" aria-label="下一项">→</button></div></div><div class="split"><div class="area"></div><aside aria-live="polite"></aside></div><div class="bottom"></div></article>`;
+    const q=s=>sh.querySelector(s),area=q('.area'),aside=q('aside');
+    let list=[],nodes=[],pos=0,goal=0,frame=0,time=0,drag=null,moved=false,timer,idx=0,overview=true,zoom=0;
+    const wrap=i=>(i%list.length+list.length)%list.length;
+    function draw(t){
+      frame=0;let f=paused()?1:1-Math.exp(-Math.min(55,t-time)/(drag?42:145));time=t;
+      pos+=(goal-pos)*f;zoom+=(Number(!overview)-zoom)*f;
+      if(Math.abs(goal-pos)<.001)pos=goal;
+      const w=area.clientWidth,h=area.clientHeight;
+      nodes.forEach((node,i)=>{
+        const a=(i-pos)*Math.PI*2/nodes.length,c=Math.cos(a),depth=(1+c)/2,front=depth**19;
+        const scale=Math.min(1,w/500)*(.68+.29*depth)+zoom*(front*(w<400?.58:.77)-.1);
+        node.style.transform='translate3d('+(w*(.5+.406*Math.sin(a))-47)+'px,'+(h*(.60+.31*c)-122)+'px,0) scale('+scale+')';
+        node.style.zIndex=1+Math.round(depth*80);node.style.opacity=1-zoom*(1-front)*(.36+.63*(1-depth)**5);
+      });
+      if(pos!==goal||Math.abs(zoom-Number(!overview))>.002)start()
+    }
+    function start(){if(!frame)frame=requestAnimationFrame(draw)}
+    function stop(){clearInterval(timer);timer=null;q('.auto').textContent='逐项展示 ▷'}
+    function pick(i){overview=false;select(list[wrap(i)].id);start()}
+    function manual(i){stop();pick(i)}
+    q('.back').onclick=()=>manual(idx-1);q('.next').onclick=()=>manual(idx+1);
+    q('.auto').onclick=()=>{if(timer)return stop();if(product)stopFlow();if(paused())return manual(idx+1);pick(overview?idx:idx+1);timer=setInterval(()=>{if(paused()||document.hidden)return stop();pick(idx+1)},5200);q('.auto').textContent='暂停 Ⅱ'};
+    new IntersectionObserver(([e])=>{if(!e.isIntersecting)stop()}).observe(host);
+    new ResizeObserver(start).observe(area);
+    document.addEventListener('report-motion',e=>{if(!e.detail.live)stop()});
+    area.onpointerdown=e=>{stop();drag=[e.clientX,pos];moved=false;e.target.setPointerCapture(e.pointerId)};
+    area.onpointermove=e=>{if(!drag)return;let dx=drag[0]-e.clientX;if(Math.abs(dx)<6&&!moved)return;moved=true;goal=drag[1]+dx/Math.min(140,area.clientWidth*.25);start()};
+    area.onpointercancel=()=>{drag=null;goal=Math.round(pos)+(idx-wrap(Math.round(pos)));start()};
+    area.onpointerup=()=>{drag=null;if(moved)manual(Math.round(goal))};
+    return {stop,focus:()=>{overview=false},show(rows,id,scope,total,detail,link){
+      list=rows;idx=Math.max(0,list.findIndex(x=>x.id===id));const row=list[idx];
+      goal=pos+wrap(idx-pos+list.length/2)-list.length/2;
+      q('.scope').textContent=scope;q('article').style.setProperty('--accent',row.color);
+      if(!nodes.length)nodes=list.map((r,i)=>{const b=document.createElement('button');b.className='item';b.onclick=e=>{if(!e.detail||!moved)manual(i)};area.append(b);return b});
+      nodes.forEach((b,i)=>{let r=list[i],pct=share(r.value,total)||'—';b.setAttribute('aria-label',r.name+' '+pct);b.setAttribute('aria-pressed',i===idx);b.title=r.name+' '+pct;
+        if(!b.firstChild)b.innerHTML=(product?'<img draggable="false" alt="" src="'+safe(r.image)+'">':'<span class="orb" style="--h:'+r.color+'">'+safe(r.name)+'</span>')+'<b></b>';
+        b.lastChild.textContent=pct});
+      const rank=1+list.filter(r=>r.value>row.value).length;
+      aside.innerHTML='<small>'+(row.value>0?'销售排名 '+String(rank).padStart(2,'0')+' / '+list.length:row.value==null?'未单列':'本期无销售额')+'</small><h2>'+safe(row.name)+'</h2><div class="stats"><strong>'+(share(row.value,total)||'—')+'</strong><span>'+(row.value==null?'未单列':'¥'+fmt(row.value))+'</span></div>'+detail(row);
+      if(!paused())aside.animate([{opacity:.3,transform:'translateY(7px)'},{opacity:1,transform:'none'}],{duration:340});
+      q('.bottom').innerHTML='<small>点选或左右滑动 · '+(product?'产品实付合计':'公司已报动销')+' ¥'+fmt(total)+'</small><button class="reset">全景</button>'+link;
+      q('.reset').onclick=()=>{stop();overview=true;start()};start();return sh
+    }}
+  }
+  let productsWheel,channelWheel;
+  function productStage(items,total){
+    if(!productsWheel)productsWheel=wheel(root.querySelector('.pd-channel-list'),true,id=>{stopFlow();chooseProduct(id)});
+    const sh=productsWheel.show(items,activeProduct,currentPeriod().range+' · '+channelName(activeChannel)+' · 套餐已拆分',total,r=>{
+      const [label,a,b,note]=selling[r.id];
+      const best=ordered(data.channels.map(c=>({...c,value:entries(c.id).find(p=>p.id===r.id).value}))).filter(c=>c.value>0);
+      const sum=entries('all').find(p=>p.id===r.id).value;
+      let origin=activeChannel==='all'?best.slice(0,2).map(c=>c.name+' '+share(c.value,sum)).join('　'):share(r.value,sum);
+      return '<p>'+label+'</p><p class="facts">'+a+'　·　'+b+'</p><p>'+note+'</p><small>'+(origin?(activeChannel==='all'?'主要来源　':'该渠道占此产品全渠道实付 ')+origin:'本期暂无可计算的来源占比')+'</small>'
+    },'<button class="graph">查看销售流向 ↓</button>');
+    sh.querySelector('.graph').onclick=()=>{productsWheel.stop();mode='flow';render();root.querySelector('#pd-analysis').scrollIntoView({block:'center'})};
+  }
+  function channelStage(retries=100){
+    const el=document.querySelector('sales-summary'),s=el?.shadowRoot;
+    if(!s?.querySelector('button.row')){if(retries>0)setTimeout(()=>channelStage(retries-1),300);return}
+    let id='抖音',key='',last='';
+    const buttons=()=>Array.from(s.querySelectorAll('button.row'));
+    const name=b=>b?.querySelector('span')?.textContent;
+    const view=()=>s.querySelector('section>div:first-child button[aria-pressed=true]')?.textContent.includes('累计')?'month':'week';
+    const colors=['#207486','#ad3971','#81499a','#a85325','#2167ab','#2a7260','#954b3b','#596e24','#536984','#795988'];
+    channelWheel=wheel(el,false,v=>{id=v;buttons().find(b=>name(b)===v)?.click();update()});
+    function update(){
+      const period=view(),m=period==='month',sale=window.salesData[period],total=sale.total+window.salesData.branches[+m].reduce((a,b)=>a+b,0);
+      const list=[...data.channels.map(c=>[c.name,sale.channels[c.name]]),['跑团',sale.offline]].map(([name,value],i)=>({name,value,id:name,color:colors[i]}));
+      const channel=id!=='跑团';
+      const sh=channelWheel.show(list,id,(m?'12.01—12.13':'12.07—12.13')+' · 占公司已报动销（含分公司）',total,r=>{
+        const pi=data.periods.find(p=>p.id===(m?'total':'week'));
+        const mix=ordered(data.products.map(p=>({...p,value:nsum(data.rows.filter(x=>x.channel===id&&x.product===p.id).map(x=>m?x.total:x.weeks[pi.index]))})));
+        const sum=nsum(mix.map(p=>p.value));
+        const top=mix.filter(p=>p.value>0).slice(0,2).map(p=>p.name+' '+share(p.value,sum)).join('　');
+        return '<p>'+(channel?'占线上动销 '+(share(r.value,sale.online)||'—'):'线下跑团 · 已从线上店铺扣除')+'</p>'+(channel?'<p class="facts">'+(top?'渠道内产品实付占比<br>'+top:'本期暂无可计算的产品占比')+'</p>':'')+(actions[id]?'<p>'+actions[id]+'</p>':'')+(id==='抖音'?'<small>12 月 13 日抖音未报</small>':'')
+      },channel?'<button class="jump">查看'+id+'产品结构 ↓</button>':'');
+      if(channel)sh.querySelector('.jump').onclick=()=>{channelWheel.stop();productsWheel?.stop();activePeriod=m?'total':'week';activeChannel=id;productPicked=false;stopFlow();productsWheel?.focus();render();root.scrollIntoView({block:'start'})}
+    }
+    function sync(){
+      const pressed=name(buttons().find(b=>b.getAttribute('aria-pressed')==='true'));
+      if(key===view()&&last===pressed)return;
+      key=view();last=pressed;if(pressed)id=pressed;update()
+    }
+    s.addEventListener('click',e=>{if(e.target.closest('button')){channelWheel.stop();channelWheel.focus()}});
+    new MutationObserver(sync).observe(s,{subtree:true,attributes:true,attributeFilter:['aria-pressed']});sync()
+  }
   function mount(){
-    root.innerHTML=`<div class="section-head pd-heading"><div><div class="label">PRODUCT / CHANNEL / FLOW</div><h2>产品销售结构</h2><p>点渠道，看产品；点产品，追踪销售从哪里来。</p></div><div class="pd-period" aria-label="产品结构统计期间">${data.periods.map(p=>`<button type="button" data-pd-period="${p.id}" aria-pressed="${p.id===activePeriod}">${safe(p.label)}</button>`).join('')}</div></div><div class="pd-shell"><div class="pd-topline"><div><h3 id="pd-view-title">全渠道 · 产品占比</h3><p id="pd-period-label"></p></div><div class="mix-view-switch"><button data-mix-view="flow" aria-pressed="true">销售流向</button><button data-mix-view="donut" aria-pressed="false">占比环</button><button data-flow-play aria-pressed="false">演示渠道 ▷</button></div></div><div class="pd-channel-list" aria-label="选择产品分析渠道"><button data-pd-channel="all" aria-pressed="true">全渠道</button>${data.channels.map(c=>`<button data-pd-channel="${c.id}" aria-pressed="false">${safe(c.name)}</button>`).join('')}</div><div id="pd-analysis" aria-live="polite" aria-atomic="false"></div><div id="pd-focus"></div></div><div class="pd-overview"><div class="pd-overview-title"><div><h3>各渠道的产品结构</h3><p>点击彩色区段，同时选中渠道与产品；色块宽度代表销售占比。</p></div><button type="button" id="pd-export">导出明细 ↓</button></div><div id="pd-composition" class="pd-composition"></div><div class="pd-stack-key">${data.products.map(p=>`<span><i style="background:${p.color}"></i>${safe(p.name)}</span>`).join('')}</div></div><p class="pd-note">产品支付：12.01—12.13，按付款日期统计 · 套餐按系统单品拆分，包装、跑鞋及物料不计入营养产品占比分母。<a href="${safe(data.meta.sourceUrl)}" target="_blank" rel="noopener">查看数据驾驶舱 ↗</a></p><details class="pd-details"><summary>渠道 × 产品 · 完整金额与占比 ＋</summary><div id="pd-matrix" class="tablewrap"></div><p>分公司拆品数据待补。京东自营、视频号等在当前网店口径下未覆盖付费产品；0元表示此文件内未分摊营养产品支付。单品支付与订单支付差5.19元，保留源分摊，不凑平。</p></details>`;
+    root.innerHTML=`<div class="section-head pd-heading"><div><div class="label">PRODUCT / CHANNEL / FLOW</div><h2>产品销售结构</h2><p>点渠道，看产品；点产品，追踪销售从哪里来。</p></div><div class="pd-period" aria-label="产品结构统计期间">${data.periods.map(p=>`<button type="button" data-pd-period="${p.id}" aria-pressed="${p.id===activePeriod}">${safe(p.label)}</button>`).join('')}</div></div><div class="pd-shell"><div class="pd-topline"><div><h3 id="pd-view-title">全渠道 · 产品占比</h3><p id="pd-period-label"></p></div><div class="mix-view-switch"><button data-mix-view="flow" aria-pressed="true">销售流向</button><button data-mix-view="donut" aria-pressed="false">占比环</button><button data-flow-play aria-pressed="false">演示渠道 ▷</button></div></div><div class="pd-channel-list" aria-label="选择产品分析渠道"><button data-pd-channel="all" aria-pressed="true">全渠道</button>${data.channels.map(c=>`<button data-pd-channel="${c.id}" aria-pressed="false">${safe(c.name)}</button>`).join('')}</div><div id="pd-analysis" aria-live="polite" aria-atomic="false"></div><div id="pd-focus"></div></div><div class="pd-overview"><div class="pd-overview-title"><div><h3>各渠道的产品结构</h3><p>点击彩色区段，同时选中渠道与产品；色块宽度代表销售占比。</p></div><button type="button" id="pd-export">导出明细 ↓</button></div><div id="pd-composition" class="pd-composition"></div><div class="pd-stack-key">${data.products.map(p=>`<span><i style="background:${p.color}"></i>${safe(p.name)}</span>`).join('')}</div></div><p class="pd-note">产品支付：12.01—12.13，按付款日期统计 · 套餐按系统单品拆分，包装、跑鞋及物料不计入营养产品占比分母。<a href="${safe(data.meta.sourceUrl)}" target="_blank" rel="noopener">查看数据驾驶舱 ↗</a></p><details class="pd-details"><summary>渠道 × 产品 · 完整金额与占比 ＋</summary><div id="pd-matrix" class="tablewrap"></div><p>分公司拆品数据待补。按所选期间查看各渠道实付；0元表示此文件内未分摊营养产品支付。单品支付与订单支付差5.19元，保留源分摊，不凑平。</p></details>`;
     root.addEventListener('click',onClick);
     root.addEventListener('keydown',e=>{if(e.target.matches('.pd-arc,.mix-node,.mix-route')&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
     root.addEventListener('pointermove',hoverRoute,{passive:true});
@@ -34,6 +149,7 @@
   }
   function stopFlow(){if(flowTimer){clearInterval(flowTimer);flowTimer=null;}root?.querySelector('[data-flow-play]')?.setAttribute('aria-pressed','false');const b=root?.querySelector('[data-flow-play]');if(b)b.textContent='演示渠道 ▷';}
   function onClick(e){
+    if(e.target.closest("button,[role=button]")){productsWheel?.stop();productsWheel?.focus()}
     const play=e.target.closest('[data-flow-play]');if(play){if(flowTimer){stopFlow();return;}if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const all=data.channels.filter(c=>nsum(entries(c.id).map(p=>p.value))>0);const step=()=>{if(document.hidden){stopFlow();return;}activeChannel=all[flowTick++%all.length]?.id||'all';productPicked=false;render();};if(!all.length)return;step();flowTimer=setInterval(step,2000);play.textContent='暂停演示 Ⅱ';play.setAttribute('aria-pressed','true');return;}
     const view=e.target.closest('[data-mix-view]');if(view){mode=view.dataset.mixView;render();return;}
     const pair=e.target.closest('[data-flow-channel][data-flow-product]');if(pair){stopFlow();activeChannel=pair.dataset.flowChannel;activeProduct=pair.dataset.flowProduct;productPicked=true;render();return;}
@@ -71,7 +187,7 @@
     const play=root.querySelector('[data-flow-play]');play.textContent=flowTimer?'暂停演示 Ⅱ':'演示渠道 ▷';play.setAttribute('aria-pressed',String(!!flowTimer));
     const leaders=sorted.filter(p=>p.value>0).slice(0,3);
     root.querySelector('#pd-analysis').innerHTML=`<div class="mix-stage"><div class="mix-stage-graph">${mode==='flow'?flowDiagram(items,total):`<div class="mix-donut-view">${donut(items,total)}<div><b>${items.filter(p=>p.value>0).length}款有动销</b><p>点击色环查看产品去向</p></div></div>`}</div><aside class="mix-leaders"><h4>当前筛选 TOP3 <small>销售占比</small></h4>${leaders.length?leaders.map((p,i)=>`<button class="mix-leader" data-pd-product="${p.id}" aria-pressed="${p.id===activeProduct}" style="--p:${p.color}"><span class="mix-rank">0${i+1}</span><img src="${p.image}" alt="${safe(p.name)}"><div><b>${safe(p.name)}</b><strong>${share(p.value,total)}</strong><small>¥${fmt(p.value)}</small></div><span class="mix-leader-arrow">↗</span></button>`).join(''):'<div class="mix-empty">当前筛选暂无网店支付产品记录</div>'}</aside></div><div class="mix-products-title"><h4>每一款产品的销售占比</h4><span>点击产品，联动路径与渠道贡献</span></div><div class="mix-product-grid">${sorted.map(p=>`<button class="mix-product-card" data-pd-product="${p.id}" aria-pressed="${p.id===activeProduct}" style="--p:${p.color}"><img src="${p.image}" alt="${safe(p.name)}" loading="eager"><b>${safe(p.name)}</b><strong>${share(p.value,total)||'0.00%'}</strong><span>¥${fmt(p.value||0)}</span><i><em style="width:${total?p.value/total*100:0}%"></em></i></button>`).join('')}</div>`;
-    renderFocus(items,total);renderComposition();renderMatrix();
+    productStage(items,total);renderFocus(items,total);renderComposition();renderMatrix();
     const graph=root.querySelector('.mix-stage-graph');if(graph)graph.scrollLeft=previousGraphScroll;
     if(focusSelector)root.querySelector(focusSelector)?.focus({preventScroll:true});
     animate();
