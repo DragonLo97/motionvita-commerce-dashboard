@@ -1,0 +1,92 @@
+<!doctype html><html lang="zh"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>动力之巅 · 运动营养产品手册</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px Arial,"PingFang SC",sans-serif;color:#361923;overflow:hidden}main{height:100dvh;position:relative;overflow:hidden;isolation:isolate;touch-action:none;user-select:none;background:radial-gradient(ellipse at 48% 23%,#fffcf5 10%,#fff7edbf 43%,transparent 90%),linear-gradient(165deg,#fffaf6 25%,var(--tone) 83%,#ffefe2);--tone:#ffaca4;--ink:#a3203b}
+header,footer{position:absolute;left:4%;right:4%;display:flex;align-items:center;justify-content:space-between;z-index:100}header{top:3%}header img{width:clamp(124px,12vw,186px)}header b{letter-spacing:3px;font-style:italic}button{color:inherit;font:inherit;cursor:pointer;background:none;border:1px solid #49132044;border-radius:44px;padding:11px 18px;touch-action:manipulation}button:hover{background:#fffb}footer{bottom:3.5%}footer span{font:13px monospace;letter-spacing:.1em}#play{color:white;background:#341921;padding:14px 25px}#play:hover{background:var(--ink)}.arrow{padding:0;width:46px;height:46px;margin-left:7px;font-size:25px;background:#fff5}
+#ring{position:absolute;left:7%;width:86%;top:31%;height:47%;border:1px solid white;border-radius:50%;background:radial-gradient(ellipse,transparent 50%,#ffffff50 83%);box-shadow:0 10px 0 #fff3,0 18px 40px #ac303115;z-index:-2}
+#intro,#en,#info,#hint{position:absolute;text-align:center;width:100%;pointer-events:none}#intro{top:40%;transform:translateY(-50%);color:var(--ink)}#intro em,#en{font:italic min(8vw,11vh) Georgia,serif;letter-spacing:-.066em}#intro h1{font-size:clamp(17px,2vw,32px);letter-spacing:.19em;margin:2px 0}#en{top:9%;font-size:min(16vw,21vh);color:var(--ink);z-index:-1}#hint{bottom:12%;font-size:13px;letter-spacing:2px}
+.item{position:absolute;left:0;top:0;border:0;padding:0;border-radius:0;will-change:transform;transform-origin:50% 100%;touch-action:none}
+.item:hover{background:none}.item img{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom;pointer-events:none;transition:translate .3s;filter:drop-shadow(5px 8px 6px #70202223)}.item:before{content:'';position:absolute;bottom:-4%;left:3%;width:94%;height:9%;background:radial-gradient(ellipse,#511a264d,transparent 69%);transform:skewX(-35deg)}
+@media(hover:hover){.item:hover img{translate:0 -7px}}
+#info{top:74%;display:flex;align-items:center;justify-content:center;gap:4vw}#info div{min-width:16%}#info b{display:block;font:italic clamp(23px,3.4vw,60px) Georgia,serif;color:var(--ink)}#info h2{font-size:clamp(20px,2.3vw,42px);margin:0 0 7px}#info p{margin:5px 0}small{font:12px monospace;letter-spacing:2px}#info section{min-width:25%}
+@media(max-width:700px){header b{font-size:11px;letter-spacing:1px}footer{bottom:3%;left:3%;right:3%}footer span{display:none}footer button,#play{padding:11px 14px;font-size:13px}.arrow{width:38px;height:38px;font-size:21px;padding:0;margin-left:3px}#intro em{font-size:12vw}#intro{top:42%}#intro h1{font-size:17px}#info{top:67%;flex-wrap:wrap;gap:1.4vh 0;font-size:12px}#info section{order:-1;width:100%}#info div{width:44%}#info b{font-size:6.5vw}#info h2{margin:0;font-size:21px}#info p{margin:3px 0}small{font-size:10px}#hint{font-size:11px;letter-spacing:1px;bottom:14%}#en{top:12%}}
+@media(max-height:540px){header img{width:105px}#info{top:70%;font-size:11px}#info h2{font-size:16px}#info b{font-size:21px}footer{bottom:1%}footer button,#play{padding:6px 12px}.arrow{padding:0;width:32px;height:32px}#hint{bottom:10%}}
+main:before{content:"";position:absolute;inset:0;z-index:-4;background:url(run.jpg) left 30%/48% auto no-repeat;mask-image:linear-gradient(90deg,black,transparent 48%);opacity:.25;mix-blend-mode:multiply}
+#intro em{font-weight:bold;font-size:min(7vw,11vh)}#intro h1{font-size:min(2vw,27px)}#ring{background:linear-gradient(170deg,#fff5,#fff1);box-shadow:0 8px 0 #fff5,0 15px 34px #92263826}
+#guide{position:absolute;left:50%;transform:translateX(-50%);background:#fff9;font-weight:bold;white-space:nowrap}
+dialog{border:none;padding:0;border-radius:22px;color:#241921;width:min(94vw,720px);max-height:91dvh;background:#faf9f7}dialog::backdrop{background:#21111980;backdrop-filter:blur(6px)}
+.cover{padding:45px 6% 26px;background:linear-gradient(90deg,#142620 24%,transparent 90%),url(run.jpg) right 24%/57% auto no-repeat;color:white;background-color:#142620}.cover h2{font-size:30px;margin:8px 0}.cover p{max-width:55%;line-height:1.6;margin:0}.close{position:absolute;right:12px;top:12px;background:white;color:black;padding:8px 12px}
+nav{display:flex;justify-content:space-around;padding:14px 0;position:sticky;top:0;background:white}nav button{padding:9px 12px;border:none}nav .sel{background:#291821;color:white}
+#cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px}#cards button{background:white;border:0;border-radius:14px;text-align:left;padding:15px;line-height:1.6}#cards img{width:100%;height:110px;object-fit:contain}#cards b,#cards span{display:block}#cards span{color:#75666c;font-size:12px;margin-bottom:9px}#cards button:hover{box-shadow:0 0 0 1px #b51e48}.note{text-align:center;font-size:12px;color:#77656a;padding:10px}
+@media(max-width:700px){header b{display:none}#guide{position:static;transform:none;font-size:12px}#intro h1{font-size:15px}#intro em{font-size:9vw}main:before{background-size:87% auto;opacity:.22;mask-image:linear-gradient(90deg,black,transparent 85%)}#cards{padding:9px;gap:7px}#cards button{font-size:12px;padding:10px}#cards span{font-size:11px}#info h2{font-size:19px}#info b{font-size:5.6vw}.cover h2{font-size:23px}}
+</style>
+<main id="stage"><header><img src="logo.webp" alt="动力之巅 欧福"><b>为科学训练而生</b><button id="guide">按运动场景选品</button></header>
+<div id="ring"></div><div id="intro"><em>MotionVita</em><h1>运动营养产品手册</h1></div><div id="en"></div>
+<div id="hint">轻触包装查看卖点 · 左右滑动切换</div><div id="info" aria-live="polite"></div>
+<footer><button id="all">全系总览</button><span id="counter"></span><button id="play">逐款展示　▶</button><div><button class="arrow" id="prev" aria-label="上一款">←</button><button class="arrow" id="next" aria-label="下一款">→</button></div></footer></main>
+<dialog id="book"><div class="cover"><button class="close" onclick="book.close()">关闭</button><small>为科学训练而生</small><h2 id="titleScene"></h2><p id="desc"></p></div><nav id="tabs"></nav><div id="cards"></div><div class="note">产品成分、规格及食用方法以实物包装为准</div></dialog><script>
+const data=[
+['berry','Strawberry','等渗电解质能量胶','元气草莓味 · 等渗口感','22.9 g','每袋碳水化合物','≥300 mg','每袋电解质','ff8799','af163e'],
+['cherry','Cherry','等渗电解质能量胶','活力樱桃味 · 等渗口感','22.9 g','每袋碳水化合物','≥300 mg','每袋电解质','fa8392','961331'],
+[172,'Jasmine','分段式能量胶','茉莉花味 · 旋盖分次补给','35 g','每袋碳水化合物','142 kcal','每袋能量','ffc671','99520d'],
+[154,'Beetroot','甜菜根液','天山雪莲与甜菜根','500 mg','每瓶硝酸盐','20 mg','每瓶天山雪莲','ec82ac','92144f'],
+[168,'Red Shot','小红瓶速耐饮','红参与黄精 · 小瓶直饮','50 ml','单瓶容量','红参＋黄精','搭配枸杞','ff956c','a12213'],
+[160,'Power','速度力量营养粉','力量训练与短距离冲刺','一水肌酸','配方成分','西瓜粉','配方成分','ffb580','a83515'],
+[193,'Race','金装赛速饮','赛道速耐饮 · 独立条装','50+ mg','每袋咖啡因','300+ mg','每袋牛磺酸','a0b7de','223962'],
+[199,'Endurance','耐力燃脂营养粉','长距离训练 · 冲调补给','3 类','快慢糖组合','左旋肉碱','搭配 B 族维生素','ffac8b','92251d'],
+[205,'Hydrate','多维电解质能量粉','N94 · 钠、钾、镁、钙、锌、磷','6 种','电解质','10 种','维生素','ff94be','a3175a'],
+[183,'Ultra','清酸 Ultra','耐力运动营养片','肌肽','配方成分','独立装','随身携带','da9ac5','6f194b'],
+[54,'Passion','欧福蛋清蛋白饮','百香果酸奶味 · 开盖直饮','20.5 g','每瓶蛋白质','不含乳糖','蛋清蛋白配方','84cbf7','165785'],
+[56,'Berry','欧福蛋清蛋白饮','草莓酸酸乳味 · 开盖直饮','20.5 g','每瓶蛋白质','不含乳糖','蛋清蛋白配方','ff9494','9d1d36']]
+const n=data.length,mod=v=>(v%n+n)%n,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches
+let x=0,target=0,zoom=0,focusMode=0,active=-1,auto=0,drag=null,moved=false,w,h,mobile,last=0,frame=0
+const items=data.map((d,i)=>{
+ const el=document.createElement('button');el.className='item';el.setAttribute('aria-label',d[2]+' '+d[3]);el.innerHTML='<img draggable="false" src="'+d[0]+'.webp" alt="">'
+ el.onclick=e=>{if(moved&&e.detail)return;stopShow();select(i)};stage.append(el);return el})
+function resize(){w=stage.clientWidth;h=stage.clientHeight;mobile=w<=700;requestDraw()}
+function requestDraw(){if(!frame)frame=requestAnimationFrame(draw)}
+function select(i){target=x+mod(i-x+6)-6;focusMode=1;requestDraw()}
+function step(dir){if(focusMode)target=Math.round(target)+dir;else target=Math.round(target)+(dir<0?-1:0);focusMode=1;requestDraw()}
+function stopShow(){clearInterval(auto);auto=0;play.textContent='逐款展示　▶'}
+play.onclick=()=>{if(auto)return stopShow();step(1);auto=setInterval(()=>step(1),4200);play.textContent='暂停展示　Ⅱ'}
+all.onclick=()=>{stopShow();focusMode=0;target=Math.round(target);requestDraw()}
+prev.onclick=()=>{stopShow();step(-1)};next.onclick=()=>{stopShow();step(1)}
+onkeydown=e=>{if(book.open)return;if(e.key==='Escape')all.click();if(e.key==='ArrowLeft')prev.click();if(e.key==='ArrowRight')next.click()}
+let lock=0
+if(window!==window.top){stage.style.touchAction="pan-y";items.forEach(el=>el.style.touchAction="pan-y")}else stage.onwheel=e=>{e.preventDefault();let delta=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;if(Math.abs(delta)<6||performance.now()<lock)return;lock=performance.now()+570;stopShow();step(Math.sign(delta))}
+stage.onpointerdown=e=>{if(e.target.closest('footer,header'))return;moved=false;drag=[e.clientX,e.clientY,x,e.pointerId];e.target.setPointerCapture(e.pointerId)}
+stage.onpointermove=e=>{if(!drag||drag[3]!==e.pointerId)return;let dx=drag[0]-e.clientX,dy=window===window.top?e.clientY-drag[1]:0,v=Math.abs(dx)>Math.abs(dy)?dx:dy;if(Math.abs(v)<6&&!moved)return;moved=true;stopShow();target=drag[2]+v/Math.min(w*.27,245);requestDraw()}
+stage.onpointercancel=()=>{drag=null;target=Math.round(target);requestDraw()};stage.onpointerup=e=>{if(!drag)return;if(moved){let diff=target-drag[2];target=Math.round(target);if(Math.abs(diff)>.18&&target===Math.round(drag[2]))target+=Math.sign(diff);focusMode=1;requestDraw()}drag=null}
+function draw(t){
+ frame=0;let dt=Math.min(64,t-last);last=t
+ let ease=reduce?1:1-Math.exp(-dt/(drag?42:140));x+=(target-x)*ease;zoom+=(focusMode-zoom)*ease
+ if(Math.abs(target-x)<.001)x=target;if(Math.abs(focusMode-zoom)<.001)zoom=focusMode
+ const k=mod(Math.round(x)),d=data[k],z=zoom
+ if(active!==k){active=k;en.textContent=d[1];const metric=r=>'<div><b>'+d[r]+'</b><p>'+d[r+1]+'</p></div>';info.innerHTML=metric(4)+'<section><small>'+String(k+1).padStart(2,'0')+' / 12　'+([3,4,5].includes(k)?'运动前':k>=10?'运动后':'运动中')+'</small><h2>'+d[2]+'</h2>'+d[3]+'</section>'+metric(6)}
+ counter.textContent=focusMode?'FUEL  /  '+String(k+1).padStart(2,'0'):'12  /  PRODUCTS'
+ const mix=(a,b,p)=>a.map((v,i)=>v+(b[i]-v)*p),rgb=s=>s.match(/../g).map(v=>parseInt(v,16))
+ for(let i=8;i<10;i++){let u=Math.floor(x),color=mix(rgb(i===8?'ffaca4':'a3203b'),mix(rgb(data[mod(u)][i]),rgb(data[mod(u+1)][i]),x-u),z);stage.style.setProperty(i===8?'--tone':'--ink','rgb('+color.join(',')+')')}
+ intro.style.opacity=hint.style.opacity=1-z;info.style.opacity=en.style.opacity=z*(1-.9*Math.abs(x-Math.round(x)))
+ ring.style.transform='translateY('+(-z*20)+'%) scaleY('+(1-.27*z)+')'
+ items.forEach((el,i)=>{
+ const a=(i-x)*Math.PI/6,c=Math.cos(a),s=Math.sin(a),depth=(1+c)/2,front=Math.pow(depth,28),wide=[5,7,9].includes(i)
+ let X=w*(.5+s*(mobile?.424:.419)),Y=h*(.545+.235*c-z*(.092+.043*c)+z*front*(mobile?-.015:.053))
+ let H=Math.min(h*(.14+.107*depth),w*(.19+.13*depth)),W=Math.min(w*(.108+.048*depth),H*(wide?1.08:.52))
+ if(wide)W*=.94
+ let scale=1-z*.32+front*z*.32
+ H=H*scale+front*z*(Math.min(h*(mobile?.43:.485),w*.91)-H)
+ W=W*scale+front*z*((wide?.365:(mobile?.38:.285))*w-W)
+ if(wide&&mobile)W+=front*z*w*.18
+ el.style.width=W+'px';el.style.height=H+'px';el.style.transform='translate3d('+(X-W/2)+'px,'+(Y-H)+'px,0) perspective(950px) rotateY('+(-s*29)+'deg) rotate('+(s*5)+'deg)'
+ el.style.zIndex=1+Math.round(depth*80);el.style.opacity=1-z*(1-front)*(.54+.46*Math.pow(1-depth,6));el.setAttribute('aria-pressed',i===k&&!!focusMode)
+ })
+ if(x!==target||zoom!==focusMode)requestDraw()
+}
+onresize=resize;resize()
+const scenes=[['全部','运动营养手册','从热身到完训，按训练场景查看补给。',data.map((_,i)=>i)],['长跑','长距离跑','途中补碳水和电解质，跑后补蛋白。',[3,0,1,2,6,7,8,9,10,11]],['间歇','间歇与冲刺','跑前准备、组间补水和训练后补给。',[4,5,8,10,11]],['力量','力量训练','关注肌酸、训练中补水和练后蛋白。',[5,8,10,11]],['练后','训练结束后','两种口味的蛋清蛋白饮，开盖即饮。',[10,11]]]
+function showScene(i){
+const [label,title,copy,ids]=scenes[i];titleScene.textContent=title;desc.textContent=copy
+tabs.innerHTML=scenes.map((v,j)=>'<button class="'+(j===i?'sel':'')+'" onclick="showScene('+j+')">'+v[0]+'</button>').join('')
+cards.innerHTML=ids.map(j=>{const d=data[j];return '<button onclick="book.close();select('+j+')"><img src="'+d[0]+'.webp"><b>'+d[2]+'</b><span>'+d[3]+'</span>'+d[4]+' · '+d[5]+'<br>'+d[6]+' · '+d[7]+'</button>'}).join('')
+book.scrollTop=0}
+guide.onclick=()=>{stopShow();showScene(0);book.showModal()}
+</script></html>
