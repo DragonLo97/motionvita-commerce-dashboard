@@ -12,10 +12,16 @@ header,main{max-width:1450px}header{padding-bottom:10px}h1{font-weight:900;lette
 @media(max-width:850px){.right{order:1;padding:12px}#route{order:2}.orbit{height:173px}.layout{gap:12px}.hero{padding:15px}.stage{height:122px;margin:10px 0}.stage.crowded{height:200px}.stage b{font-size:10px;padding:2px 5px;right:0}.hero .total{font-size:24px;letter-spacing:-1px}.hero h2{font-size:17px}.hero p{font-size:11px}.hero small{font-size:10px}.hero .line{gap:4px}.strip button{flex-basis:65px}.strip img{height:42px}#floating{display:none}.right h2{font-size:17px}#filters{margin:8px 0}.rackInfo{padding:11px 12px}footer b{font-size:16px}footer button{padding:8px 11px}#shop{scroll-margin-top:6px}h1{font-size:26px}.panel{margin-top:0}.stage.many button{width:14%}}
 @media(max-width:370px){.hero .total{font-size:21px}.hero h2{font-size:15px}footer button{font-size:11px;padding:7px}.rackInfo .price{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+header .signature{width:clamp(136px,14vw,212px);height:auto;object-fit:contain;order:5;mix-blend-mode:multiply}header{align-items:center}header img:first-child{margin-right:auto}header a{white-space:nowrap}
+@media(max-width:700px){header .signature{width:122px}header img:first-child{width:115px}}
+@media(prefers-reduced-motion:no-preference){header .signature{animation:inkReveal 1s cubic-bezier(.3,.7,.4,1) both}@keyframes inkReveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}}
+
+header{padding:10px 4%}header a{margin-right:22px}.sku .preview{background:white;border-radius:12px;padding:3px;width:55px;height:50px;box-shadow:0 3px 14px #4626330d}.sku .preview img,#cartRows img{object-fit:contain;width:100%;height:100%;transition:transform .35s}.preview:hover img{transform:scale(1.22) rotate(-4deg)}.sku .price{flex:1}.sku small{display:block;color:#675865;font-weight:400}#cartRows img{width:42px;height:50px}#cartRows span{flex:1}.rackInfo{background:linear-gradient(120deg,#ffffffed,#ffffffb8)}.hero{background:radial-gradient(ellipse at var(--x,20%) 5%,#fff,transparent 58%),linear-gradient(140deg,#fff1dc,var(--tint) 78%,#ffe9f1)}.showcase:before{background:radial-gradient(ellipse at 48% 10%,#fff,transparent 64%),linear-gradient(140deg,#e7ebf3,var(--shade))}.orbit{perspective:1100px}.orbit button{transition:transform .72s cubic-bezier(.18,.89,.24,1.09),opacity .52s}.hero .total{font-size:clamp(24px,2.6vw,40px)}.stage button:hover{transform:translateY(-14px) rotate(-4deg) scale(1.11)}.stage button:has(img[src$="box.svg"]){width:21%}.stage.many button{width:14%}
+@media(max-width:700px){header a{position:absolute;right:4%;top:74px;margin:0;font-size:12px;padding:6px 10px}main>.line:first-child{padding-right:100px;flex-wrap:nowrap}main>.line:first-child h1{font-size:clamp(17px,5.1vw,24px)}main>.line:first-child button{white-space:nowrap}main>.line:first-child button{padding:4px 8px;font-size:11px}header{height:65px}.hero .total{font-size:22px}footer b{font-size:14px}.sku .preview{width:38px;height:39px}.sku .price{font-size:12px}.sku{gap:4px}.row>img{display:none}.rackInfo .qty button{width:30px;height:30px}.qty{gap:4px}.right h2{font-size:15px}.right>.line .sub{font-size:10px}}
 </style>
-<header><img src="logo.webp" alt="动力之巅 × 欧福"><i>为科学训练而生</i><a href="./">全系产品手册</a></header>
+<header><img src="logo.webp" alt="动力之巅 × 欧福"><img class="signature" src="brush.png" alt="为科学训练而生"><a href="./">全系产品手册</a></header>
 <main><div class=line><h1>DIY 我的补给包</h1><button class=slim onclick="resetBag()">恢复推荐</button></div><nav id=modes></nav><div id=spec></div><div class=sub style="margin-bottom:10px">切换方案会重置搭配。选好后可复制清单分享。</div>
-<div class=layout><div class=left><div class=hero id=hero></div><section class=panel id=route></section></div><section id=shop class="panel right"><div class=line><h2>滑动选品</h2><button class=chip onclick="wipe()">清空已选</button></div><nav id=filters></nav><div class="showcase" id="case"><div class="orbit" id="orbit" aria-label="左右滑动选品"></div><span id="marker" class="marker"></span><div class="rackInfo" id="rackInfo"></div></div><div class="strip" style="position:relative" id="strip"></div><button id="expand" class="alllist" onclick="toggleList()">展开商品列表 · 快速多选</button><div id=list hidden></div><p class=foot>单件和整盒分开计价。购买数量不代表一次食用量，冲调比例及每日用量以包装为准。</p></section></div></main>
+<div class=layout><div class=left><div class=hero onpointermove="this.style.setProperty('--x',100*(event.clientX-this.getBoundingClientRect().left)/this.clientWidth+'%')" id=hero></div><section class=panel id=route></section></div><section id=shop class="panel right"><div class=line><h2>滑动选品</h2><span class=sub>点规格图预览 · 零售价</span><button class=chip onclick="wipe()">清空已选</button></div><nav id=filters></nav><div class="showcase" id="case"><div class="orbit" id="orbit" aria-label="左右滑动选品"></div><span id="marker" class="marker"></span><div class="rackInfo" id="rackInfo"></div></div><div class="strip" style="position:relative" id="strip"></div><button id="expand" class="alllist" onclick="toggleList()">展开商品列表 · 快速多选</button><div id=list hidden></div><p class=foot>单件和整盒分开计价。购买数量不代表一次食用量，冲调比例及每日用量以包装为准。</p></section></div></main>
 <footer><div id=cost aria-live=polite></div><div id=floating></div><button onclick="jump('shop')">选产品</button><button class=pink onclick="bill()">查看清单</button></footer>
 <dialog id=receipt><div class=line><h2>我的补给清单</h2><button onclick="receipt.close()">关闭 ×</button></div><div id=cartRows></div><p id=sumLine class=foot></p><button class=dark onclick="copyBill(this)">复制清单和分享链接</button><textarea hidden id=output readonly></textarea></dialog>
 <script>
@@ -34,11 +40,13 @@ const data=[
 [56,'Berry','欧福蛋清蛋白饮','草莓酸酸乳味 · 开盖直饮','20.5 g','每瓶蛋白质','不含乳糖','蛋清蛋白配方','ff9494','9d1d36']]
 const plans=[["2:12", "3′08″", [["10 KM", "0:31:17", [0]], ["19 KM", "1:00:00", [0, 9]], ["30 KM", "1:33:51", [0, 6]], ["38 KM", "2:00:00", [0, 9]]]], ["2:19", "3′18″", [["9 KM", "0:30:00", [0]], ["18 KM", "1:00:00", [0, 9]], ["27 KM", "1:30:00", [0, 6]], ["36 KM", "2:00:00", [0, 9]]]], ["2:30", "3′33″", [["8 KM", "0:30:00", [0]], ["17 KM", "1:00:00", [0, 9]], ["25 KM", "1:28:52", [0, 9, 6]], ["34 KM", "2:00:00", [0, 9]]]], ["2:45", "3′55″", [["8 KM", "0:30:00", [0]], ["15 KM", "0:58:39", [0, 9]], ["23 KM", "1:30:00", [0, 9]], ["31 KM", "2:00:00", [0, 9, 6]], ["38 KM", "2:30:00", [0, 9]]]], ["2:50", "4′02″", [["7 KM", "0:30:00", [0]], ["15 KM", "1:00:26", [0, 9]], ["22 KM", "1:30:00", [0, 9]], ["30 KM", "2:00:52", [0, 9, 6]], ["37 KM", "2:30:00", [0, 9]]]], ["3:00", "4′16″", [["7 KM", "0:30:00", [0, 9]], ["14 KM", "1:00:00", [0, 9]], ["HALF", "1:30:00", [0, 9]], ["28 KM", "2:00:00", [0, 9, 6]], ["35 KM", "2:29:18", [0, 9]]]], ["3:15", "4′37″", [["6 KM", "0:30:00", [0, 9]], ["13 KM", "1:00:00", [0, 9]], ["19 KM", "1:30:00", [0, 9]], ["26 KM", "2:00:00", [0, 9, 6]], ["32 KM", "2:30:00", [0, 9]], ["39 KM", "3:00:00", [0, 9]]]], ["3:30", "4′59″", [["6 KM", "0:30:00", [0, 9]], ["12 KM", "1:00:00", [0, 9]], ["18 KM", "1:30:00", [0, 9]], ["24 KM", "2:00:00", [0, 9, 6]], ["30 KM", "2:29:18", [0, 9]], ["36 KM", "3:00:00", [0, 9]]]], ["3:45", "5′20″", [["6 KM", "0:30:00", [0]], ["11 KM", "1:00:00", [0, 9]], ["17 KM", "1:30:00", [0, 9]], ["23 KM", "2:00:00", [0, 9, 6]], ["28 KM", "2:30:00", [0, 9]], ["34 KM", "3:00:00", [0, 9]], ["39 KM", "3:30:00", [0, 9]]]], ["4:00", "5′41″", [["5 KM", "0:28:26", [0]], ["11 KM", "1:00:00", [0, 9]], ["16 KM", "1:30:00", [0, 9]], ["HALF", "2:00:00", [0, 9, 6]], ["26 KM", "2:30:00", [0, 9]], ["32 KM", "3:00:00", [0, 9]], ["37 KM", "3:30:00", [0, 9]]]], ["4:30", "6′24″", [["5 KM", "0:30:00", [0]], ["9 KM", "1:00:00", [0, 9]], ["14 KM", "1:30:00", [0]], ["19 KM", "2:00:00", [0, 9, 6]], ["23 KM", "2:30:00", [0, 9]], ["28 KM", "3:00:00", [0, 9]], ["33 KM", "3:30:00", [0, 9]], ["38 KM", "4:00:00", [0, 9]]]], ["5:00", "7′07″", [["4 KM", "0:30:00", [0]], ["8 KM", "1:00:00", [0, 9]], ["13 KM", "1:30:00", [0]], ["17 KM", "2:00:00", [0, 9]], ["HALF", "2:30:00", [0, 9, 6]], ["25 KM", "2:57:45", [0, 9]], ["30 KM", "3:33:18", [0]], ["34 KM", "4:00:00", [0, 9]], ["38 KM", "4:30:00", [0, 9]]]], ["5:30", "7′49″", [["4 KM", "0:30:00", [0]], ["8 KM", "1:00:00", [0, 9]], ["12 KM", "1:30:00", [0]], ["15 KM", "1:57:19", [0, 9]], ["19 KM", "2:30:00", [0]], ["23 KM", "3:00:00", [0, 9, 6]], ["27 KM", "3:30:00", [0, 9]], ["31 KM", "4:00:00", [0, 9]], ["35 KM", "4:33:44", [0]], ["38 KM", "5:00:00", [0, 9]]]]]
 const $=id=>document.getElementById(id),names=['等渗水合胶 · 草莓','等渗水合胶 · 樱桃','分段式能量胶','甜菜根液','小红瓶速耐饮','速度力量粉','赛道速耐饮','耐力运动营养粉','多维电解质粉','清酸 Ultra','蛋白饮 · 百香果','蛋白饮 · 草莓']
-const units=[['支',600],['支',600],['支',1000,9900,10],['瓶',1500,19900,15],['瓶',1990,19900,10],['袋',1990,19900,10],['支',990],['袋',995,19900,20],['桶',19900],['包',1500,7900,7],['瓶',1990],['瓶',1990]]
+const units=[['支',600],['支',600],['支',1000,9900,10],['瓶',1500,19900,15],['瓶',1990,19900,10],['袋',1990,19900,10],['支',990,19900,20],['袋',995,19900,20],['桶',19900],['包',1500,7900,7],['瓶',1990],['瓶',1990]]
 const use=['长距离途中撕口即食，按补水计划饮水。半马、全马参考图为每半小时 1 支。','途中撕口即食，可与草莓味交替，两种口味合并计数。','运动中旋开瓶盖，按节奏分次食用，拧紧后继续携带。','HYROX 参考图为赛前 2–3 小时饮用 1 瓶。','参考全马及 HYROX 方案，赛前 30 分钟饮用 1 瓶。','力量或间歇训练前约 30 分钟，按袋身标注的水量冲调。','半马参考图为赛前 30 分钟，全马按腕带节点。撕开即饮，含咖啡因。','长距离有氧运动前、中或后，按包装比例用水冲调。','按桶身标注的份量和水量冲调，长跑或骑行中分次饮用。','口含片。马拉松图按包计，HYROX 图按片计。清单按 1 包 1 片计，使用前请核对实物。','训练后开盖即饮，按个人需要补充蛋白质。','赛后 30 分钟内可开盖饮用，参考量 1 瓶。']
 const titles=['跑团套餐','全马腕带','半马','HYROX','日常训练','自由搭配'],phases=['全部','运动前','运动中','运动后'],phase=[2,2,2,1,1,1,2,2,2,2,3,3],training=['耐力跑','力量训练','骑行'],mins=[120,90]
 let mode=0,v=0,bag={},filter=0,rows=[],baseBag={},label='',hint='',station='',pending=[],amount='',billText=''
-const cash=c=>'¥'+(c/100).toFixed(2),pic=i=>'<img src="'+data[i][0]+'.webp" alt="'+names[i]+'">',unit=k=>+k>=12?'盒':units[k][0],price=k=>units[k%12][+k>=12?2:1],keys=()=>Object.keys(bag).filter(k=>bag[k]>0)
+const photos={2:'jasmine.svg',5:'power-stick.svg',7:'endurance-stick.svg',9:'ultra-pack.svg',14:'jasmine-ten.svg',15:'beet-box.svg',16:'speed-box.svg',17:'160.webp',18:'race-box.svg',19:'199.webp',21:'183.webp'}
+const asset=k=>photos[k]||data[k%12][0]+'.webp'
+const cash=c=>'¥'+(c/100).toFixed(2),pic=i=>'<img src="'+asset(i)+'" alt="'+names[i%12]+'">',unit=k=>+k>=12?'盒':units[k][0],price=k=>units[k%12][+k>=12?2:1],keys=()=>Object.keys(bag).filter(k=>bag[k]>0)
 let selected=0,visible=[],openList=false,swipe=null,muteTap=false
 const motion=!matchMedia('(prefers-reduced-motion: reduce)').matches
 const animate=(el,frames,duration=520)=>motion&&el?.animate(frames,{duration,easing:'cubic-bezier(.22,.76,.24,1)'})
@@ -52,6 +60,7 @@ function rack(){
  choose(selected)
 }
 function choose(i){
+ $('orb'+i).querySelector('img').src=asset(i)
  selected=i
  let j=visible.indexOf(i),len=visible.length
  visible.forEach((id,l)=>{
@@ -66,7 +75,7 @@ function choose(i){
  const thumb=$('thumb'+i),s=$('strip');s.scrollTo({left:thumb.offsetLeft-s.offsetLeft-(s.clientWidth-thumb.offsetWidth)/2,behavior:motion?'smooth':'instant'})
  $('marker').textContent=String(j+1).padStart(2,'0')+' / '+len
  $('case').style.setProperty('--shade','#'+data[i][8]+'99')
- $('rackInfo').innerHTML='<div class=line><h3>'+names[i]+'</h3><button class=chip onclick="showUse()">怎么吃</button></div><p>'+data[i][4]+' '+data[i][5]+'　·　'+data[i][6]+' '+data[i][7]+'</p><p id="usage" hidden>'+use[i]+'</p>'+[i,...(units[i][3]?[i+12]:[])].map(k=>'<div class=line><span class=price>'+cash(price(k))+' / '+unit(k)+(k>=12?'（'+units[i][3]+units[i][0]+'）':'')+'</span><div class=qty><button aria-label="减一'+unit(k)+'" onclick="change('+k+',-1)">−</button><strong id="rackQty'+k+'">'+(bag[k]||0)+'</strong><button aria-label="加一'+unit(k)+'" onclick="change('+k+',1)">+</button></div></div>').join('')
+ $('rackInfo').innerHTML='<div class=line><h3>'+names[i]+'</h3><button class=chip onclick="showUse()">怎么吃</button></div><p>'+data[i][4]+' '+data[i][5]+'　·　'+data[i][6]+' '+data[i][7]+'</p><p id="usage" hidden>'+use[i]+'</p>'+[i,...(units[i][3]?[i+12]:[])].map(k=>'<div class="line sku"><button class=preview aria-label="预览'+names[i]+unit(k)+'装" onclick="preview('+k+')">'+pic(k)+'</button><span class=price>'+cash(price(k))+' / '+unit(k)+(k>=12?'（'+units[i][3]+units[i][0]+'）':'')+(k===14?'<small>组合示意</small>':'')+'</span><div class=qty><button aria-label="减一'+unit(k)+'" onclick="change('+k+',-1)">−</button><strong id="rackQty'+k+'">'+(bag[k]||0)+'</strong><button aria-label="加一'+unit(k)+'" onclick="change('+k+',1)">+</button></div></div>').join('')
  animate($('rackInfo'),[{opacity:.6,transform:'translateY(8px)'},{opacity:1,transform:'translateY(0)'}],360)
  updateShelf()
 }
@@ -74,7 +83,7 @@ function showUse(){$('usage').hidden=!$('usage').hidden}
 function updateShelf(){
  visible.forEach(i=>{const n=(bag[i]||0)+(bag[i+12]||0)*(units[i][3]||0);$('badge'+i).textContent=n?n+units[i][0]:'';$('row'+i).classList.toggle('selectedRow',n>0)})
  document.querySelectorAll('.qty strong').forEach(e=>e.textContent=bag[e.id.replace(/\D/g,'')]||0)
- $('floating').innerHTML=[...new Set(keys().map(k=>k%12))].slice(0,9).map(pic).join('')
+ $('floating').innerHTML=keys().slice(0,9).map(pic).join('')
 }
 function stepShelf(step){choose(visible[(visible.indexOf(selected)+step+visible.length)%visible.length])}
 $('orbit').onpointerdown=e=>{swipe=e.clientX;muteTap=false;if(e.target.setPointerCapture)e.target.setPointerCapture(e.pointerId)}
@@ -92,7 +101,7 @@ function flight(k,delta,rect){
  if(!motion||!rect)return
  let dest=($('slot'+k)||$('hero')).getBoundingClientRect()
  if(dest.bottom<55||dest.top>innerHeight-80)dest=$('cost').getBoundingClientRect()
- let img=document.createElement('img');img.src=data[k%12][0]+'.webp';img.className='fly';img.style.cssText='width:64px;height:98px;top:0;left:0';document.body.append(img)
+ let img=document.createElement('img');img.src=asset(k);img.className='fly';img.style.cssText='width:64px;height:98px;top:0;left:0';document.body.append(img)
  const point=(r)=>[r.left+r.width/2-32,r.top+r.height/2-49]
  let [x,y]=point(rect),[u,w]=point(dest)
  if(delta<0)[x,y,u,w]=[u,w,x,y]
@@ -126,17 +135,26 @@ function init(m,t=0){
 }
 function resetBag(){bag={...baseBag};render()}
 function wipe(){bag={};render()}
+function preview(k){
+ const i=k%12
+ if(selected!==i)choose(i)
+ const img=$('orb'+i).querySelector('img')
+ img.src=asset(k)
+ animate(img,[{transform:'translateX(32px) rotateY(-35deg) scale(.72)',opacity:.3},{transform:'none',opacity:1}],480)
+ if(document.activeElement?.closest('.row'))jump('shop')
+}
 function change(k,n){
+ if(selected===k%12)preview(k)
 const i=k%12,src=(document.activeElement?.closest('.row')?$('row'+i):$('orb'+i))?.querySelector('img')
 let rect=src?.getBoundingClientRect()
 if((!bag[k]&&n<0)||(bag[k]===99&&n>0))return
 bag[k]=Math.min(99,Math.max(0,(bag[k]||0)+n));if(!bag[k])delete bag[k];render(k);flight(k,n,rect)}
-function focusItem(i){filter=0;selected=i;catalog();showUse();jump('shop')}
+function focusItem(i){filter=0;selected=i%12;catalog();preview(i);showUse();jump('shop')}
 function catalog(){
  $('filters').innerHTML=phases.map((s,i)=>'<button class="chip '+(filter===i?'on':'')+'" onclick="filter='+i+';catalog()">'+s+'</button>').join('')
  $('list').innerHTML=names.map((n,i)=>{
  if(filter&&phase[i]!==filter&&!(i===6&&filter===1)&&!(i===9)&&!(i===7))return ''
- return '<div class="row" id="row'+i+'">'+pic(i)+'<div><b>'+n+'</b><div class=sub>'+data[i][4]+' '+data[i][5]+' · '+data[i][6]+' '+data[i][7]+'</div>'+[i,...(units[i][3]?[i+12]:[])].map(k=>'<div class=line><span class=price>'+(price(k)==null?'待询价':cash(price(k)))+' / '+unit(k)+(k>=12?'（'+units[i][3]+units[i][0]+'）':'')+'</span><div class=qty><button aria-label="减少'+n+unit(k)+'" onclick="change('+k+',-1)">−</button><strong id=q'+k+'>'+(bag[k]||0)+'</strong><button aria-label="增加'+n+unit(k)+'" onclick="change('+k+',1)">+</button></div></div>').join('')+'<details id=tip'+i+'><summary>怎么吃 · '+phases[phase[i]]+'</summary><p>'+use[i]+'</p></details></div></div>'
+ return '<div class="row" id="row'+i+'">'+pic(i)+'<div><b>'+n+'</b><div class=sub>'+data[i][4]+' '+data[i][5]+' · '+data[i][6]+' '+data[i][7]+'</div>'+[i,...(units[i][3]?[i+12]:[])].map(k=>'<div class="line sku"><button class=preview aria-label="预览'+names[i]+unit(k)+'装" onclick="preview('+k+')">'+pic(k)+'</button><span class=price>'+(price(k)==null?'待询价':cash(price(k)))+' / '+unit(k)+(k>=12?'（'+units[i][3]+units[i][0]+'）':'')+(k===14?'<small>组合示意</small>':'')+'</span><div class=qty><button aria-label="减少'+n+unit(k)+'" onclick="change('+k+',-1)">−</button><strong id=q'+k+'>'+(bag[k]||0)+'</strong><button aria-label="增加'+n+unit(k)+'" onclick="change('+k+',1)">+</button></div></div>').join('')+'<details id=tip'+i+'><summary>怎么吃 · '+phases[phase[i]]+'</summary><p>'+use[i]+'</p></details></div></div>'
  }).join('')
 rack()
 }
@@ -144,9 +162,9 @@ function render(changed=-1){
  const ks=keys(),same=JSON.stringify(bag)===JSON.stringify(baseBag),deal=mode===0&&same
  pending=deal?[]:ks.filter(k=>price(k)==null)
  const sum=ks.reduce((s,k)=>s+(price(k)||0)*bag[k],0)
- amount=deal?'跑团专享 '+cash(v?9900:8900):pending.length?(pending.length===ks.length?'待询价':'已计价 '+cash(sum)):'合计 '+cash(sum)
+ amount=deal?'跑团专享价 '+cash(v?9900:8900):pending.length?(pending.length===ks.length?'待询价':'已计价 '+cash(sum)):'零售价 '+cash(sum)
  const note=pending.length?'另有 '+pending.length+' 项待询价，未计入金额':deal?'仅限合作跑团 · 改动后按零售价计':'按所选规格零售价计算'
- $('hero').innerHTML='<small>MOTIONVITA　 /　 '+(same&&mode!==5?'推荐组合':'自选组合')+'</small><div class=line><h2>'+label+'</h2><div class=total>'+amount+'</div></div><div class="stage '+(ks.length>12?'crowded many':ks.length>5?'many':'')+'">'+(ks.map(k=>'<button id="slot'+k+'" title="'+names[k%12]+'" onclick="focusItem('+k%12+')">'+pic(k%12)+'<b>'+bag[k]+unit(k)+'</b></button>').join('')||'<button style="width:auto" onclick="jump(\'shop\')">＋ 选择第一款产品</button>')+'</div><div class=line><p>'+(deal?'零售合计 '+cash(sum)+' · 省 '+cash(sum-(v?9900:8900))+'<br>':'')+note+'</p><button class=slim onclick="jump(\'shop\')">调整搭配</button></div>'
+ $('hero').innerHTML='<small>MOTIONVITA　 /　 '+(same&&mode!==5?'推荐组合':'自选组合')+'</small><div class=line><h2>'+label+'</h2><div class=total>'+amount+'</div></div><div class="stage '+(ks.length>12?'crowded many':ks.length>5?'many':'')+'">'+(ks.map(k=>'<button id="slot'+k+'" title="'+names[k%12]+'" onclick="focusItem('+k+')">'+pic(k)+'<b>'+bag[k]+unit(k)+'</b></button>').join('')||'<button style="width:auto" onclick="jump(\'shop\')">＋ 选择第一款产品</button>')+'</div><div class=line><p>'+(deal?'零售价 '+cash(sum)+' · 省 '+cash(sum-(v?9900:8900))+'<br>':'')+note+'</p><button class=slim onclick="jump(\'shop\')">调整搭配</button></div>'
  if(bag[9]>=6){
  const count=Math.floor((bag[9]+1)/7),saved=Math.min(count*7,bag[9])*1500-count*7900
  if(count+(bag[21]||0)<=99)$('hero').insertAdjacentHTML('beforeend','<button style="margin-top:10px;color:#a60043;font-size:13px" onclick="swapUltra()">清酸换成 '+count+' 盒'+(bag[9]%7===6?'，多 1 包':'')+'，省 '+cash(saved)+'</button>')
@@ -162,7 +180,7 @@ function render(changed=-1){
 }
 function bill(){
  const lines=keys().map(k=>[names[k%12]+' × '+bag[k]+unit(k),mode===0&&JSON.stringify(bag)===JSON.stringify(baseBag)?'套餐内':price(k)==null?'待询价':cash(price(k)*bag[k])])
- $('cartRows').innerHTML=lines.map(([a,b])=>'<div class=line>'+a+'<b>'+b+'</b></div>').join('')||'还没有选择产品'
+ $('cartRows').innerHTML=lines.map(([a,b],j)=>'<div class=line>'+pic(keys()[j])+'<span>'+a+'</span><b>'+b+'</b></div>').join('')||'还没有选择产品'
  $('sumLine').textContent=amount+(pending.length?'，另有 '+pending.length+' 项未计价':'')
  billText=label+(label===titles[mode]?'':'（'+titles[mode]+'）')+'\n'+lines.map(l=>l.join('　')).join('\n')+'\n'+$('sumLine').textContent+'\n'+location.href.split('#')[0]+'#'+[mode,v,...mins,...keys().map(k=>k+'x'+bag[k])].join(',')
  $('output').hidden=true;$('receipt').querySelector('.dark').textContent='复制清单和分享链接';$('receipt').showModal()
@@ -170,6 +188,6 @@ function bill(){
 async function copyBill(el){try{await navigator.clipboard.writeText(billText);el.textContent='已复制'}catch{let o=$('output');o.hidden=false;o.value=billText;o.select();el.textContent='请长按复制'}}
 let [m,t,h,y,...arr]=location.hash.slice(1).split(',')
 if(/^[0-5]$/.test(m)&&/^\d{1,2}$/.test(t)&&+t<[2,13,1,1,3,1][m]&&[h,y].every(s=>/^\d+$/.test(s)&&+s>=60&&+s<=210)){
- mins[0]=+h;mins[1]=+y;init(+m,+t);bag={};for(let item of arr){if(!/^\d{1,2}x[1-9]\d?$/.test(item))continue;let [k,n]=item.split('x').map(Number);if(k<12||[14,15,16,17,19,21].includes(k))bag[k]=n}render()
+ mins[0]=+h;mins[1]=+y;init(+m,+t);bag={};for(let item of arr){if(!/^\d{1,2}x[1-9]\d?$/.test(item))continue;let [k,n]=item.split('x').map(Number);if(k<12||[14,15,16,17,18,19,21].includes(k))bag[k]=n}render()
 }else if(/^#pick=([0-9]|1[01])$/.test(location.hash)){init(5);let id=+location.hash.slice(6);change(id,1);focusItem(id)}else init(0)
 </script></html>
