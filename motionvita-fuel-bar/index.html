@@ -27,7 +27,7 @@ header #guide{position:static;transform:none}header{gap:16px}#buildKit{box-shado
 @media(max-width:700px){header{gap:6px;flex-wrap:wrap;top:1.5%}header .signature{order:0;margin-left:auto}header img:first-child{margin-right:0}header #guide,header #buildKit{position:absolute;top:105%;padding:6px 12px!important;font-size:12px!important}header #guide{left:0}header #buildKit{right:0}#info{top:65%;gap:.7vh 0}.retail{font-size:13px;margin:2px 0}#en{top:15%}#info b{font-size:min(5.5vw,3.7vh)}#info p{margin:0}footer{bottom:1.7%}}
 @media(max-height:560px) and (min-width:701px){header .signature{width:115px}#info{top:66%}.retail{font-size:12px}}
 </style>
-<main id="stage"><header><img src="logo.webp" alt="动力之巅 欧福"><img class="signature" src="brush.png" alt="为科学训练而生"><button id="guide">运动场景</button><a id="buildKit" href="diy.html" target="_blank" rel="noopener" style="background:#bd0046;color:white;padding:11px 17px;border-radius:32px;text-decoration:none;font-weight:bold;font-size:13px">DIY 补给包</a></header>
+<main id="stage"><header><img src="logo.webp" alt="动力之巅 欧福"><img class="signature" src="brush.png" alt="为科学训练而生"><button id="guide">运动场景</button><a id="buildKit" href="diy.html?v=studio22" target="_blank" rel="noopener" style="background:#bd0046;color:white;padding:11px 17px;border-radius:32px;text-decoration:none;font-weight:bold;font-size:13px">DIY 补给包</a></header>
 <div id="ring"></div><div id="intro"><em>MotionVita</em><h1>运动营养产品手册</h1></div><div id="en"></div>
 <div id="hint">轻触包装查看卖点 · 左右滑动切换</div><div id="info" aria-live="polite"></div>
 <footer><button id="all">全系总览</button><span id="counter"></span><button id="play">逐款展示　▶</button><div><button class="arrow" id="prev" aria-label="上一款">←</button><button class="arrow" id="next" aria-label="下一款">→</button></div></footer></main>
@@ -76,7 +76,7 @@ function draw(t){
  if(Math.abs(target-x)<.001)x=target;if(Math.abs(focusMode-zoom)<.001)zoom=focusMode
  const k=mod(Math.round(x)),d=data[k],z=zoom
  if(active!==k){active=k;en.textContent=d[1];const metric=r=>'<div><b>'+d[r]+'</b><p>'+d[r+1]+'</p></div>';info.innerHTML=metric(4)+'<section><small>'+String(k+1).padStart(2,'0')+' / 12　'+([3,4,5].includes(k)?'运动前':k>=10?'运动后':'运动中')+'</small><h2>'+d[2]+'</h2>'+d[3]+priceMark(k)+'</section>'+metric(6)}
- document.getElementById("buildKit").href=focusMode?"diy.html#pick="+k:"diy.html"
+ document.getElementById("buildKit").href=focusMode?"diy.html?v=studio22#pick="+k:"diy.html?v=studio22"
  counter.textContent=focusMode?'FUEL  /  '+String(k+1).padStart(2,'0'):'12  /  PRODUCTS'
  const mix=(a,b,p)=>a.map((v,i)=>v+(b[i]-v)*p),rgb=s=>s.match(/../g).map(v=>parseInt(v,16))
  for(let i=8;i<10;i++){let u=Math.floor(x),color=mix(rgb(i===8?'ffaca4':'a3203b'),mix(rgb(data[mod(u)][i]),rgb(data[mod(u+1)][i]),x-u),z);stage.style.setProperty(i===8?'--tone':'--ink','rgb('+color.join(',')+')')}

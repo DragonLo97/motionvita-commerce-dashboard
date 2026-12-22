@@ -18,10 +18,21 @@ header .signature{width:clamp(136px,14vw,212px);height:auto;object-fit:contain;o
 
 header{padding:10px 4%}header a{margin-right:22px}.sku .preview{background:white;border-radius:12px;padding:3px;width:55px;height:50px;box-shadow:0 3px 14px #4626330d}.sku .preview img,#cartRows img{object-fit:contain;width:100%;height:100%;transition:transform .35s}.preview:hover img{transform:scale(1.22) rotate(-4deg)}.sku .price{flex:1}.sku small{display:block;color:#675865;font-weight:400}#cartRows img{width:42px;height:50px}#cartRows span{flex:1}.rackInfo{background:linear-gradient(120deg,#ffffffed,#ffffffb8)}.hero{background:radial-gradient(ellipse at var(--x,20%) 5%,#fff,transparent 58%),linear-gradient(140deg,#fff1dc,var(--tint) 78%,#ffe9f1)}.showcase:before{background:radial-gradient(ellipse at 48% 10%,#fff,transparent 64%),linear-gradient(140deg,#e7ebf3,var(--shade))}.orbit{perspective:1100px}.orbit button{transition:transform .72s cubic-bezier(.18,.89,.24,1.09),opacity .52s}.hero .total{font-size:clamp(24px,2.6vw,40px)}.stage button:hover{transform:translateY(-14px) rotate(-4deg) scale(1.11)}.stage button:has(img[src$="box.svg"]){width:21%}.stage.many button{width:14%}
 @media(max-width:700px){header a{position:absolute;right:4%;top:74px;margin:0;font-size:12px;padding:6px 10px}main>.line:first-child{padding-right:100px;flex-wrap:nowrap}main>.line:first-child h1{font-size:clamp(17px,5.1vw,24px)}main>.line:first-child button{white-space:nowrap}main>.line:first-child button{padding:4px 8px;font-size:11px}header{height:65px}.hero .total{font-size:22px}footer b{font-size:14px}.sku .preview{width:38px;height:39px}.sku .price{font-size:12px}.sku{gap:4px}.row>img{display:none}.rackInfo .qty button{width:30px;height:30px}.qty{gap:4px}.right h2{font-size:15px}.right>.line .sub{font-size:10px}}
+body{background:radial-gradient(ellipse at 0 15%,#fff4e8,transparent 55%),radial-gradient(ellipse at 90% 0%,#ffe4ee,transparent 55%),#f2f3f6;background-attachment:fixed}
+main,header{max-width:1510px}header{padding-block:9px}main{padding-top:0}h1{font-size:clamp(28px,3vw,42px)}.layout{grid-template-columns:minmax(0,1.6fr) minmax(350px,1fr);gap:22px}.left{grid-column:2;grid-row:1;position:static;display:flex;flex-direction:column;gap:14px}.right{grid-column:1;grid-row:1;min-width:0;padding:18px;position:sticky;top:8px}.right:has(#list:not([hidden])){position:static}#modes{margin:10px 0}#modes button{padding:8px 17px}#spec:empty{display:none}#filters{margin:0}.right>.line{margin-bottom:12px}.showcase{border-radius:19px}.orbit{height:clamp(185px,26vh,290px)}.orbit button{width:27%}.orbit button[aria-current=true] img{filter:drop-shadow(8px 16px 9px #66232c39)}.orbit:after{content:'左右滑动切换';position:absolute;right:15px;top:11px;font-size:11px;letter-spacing:1px;color:#693449}.rackInfo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;padding:14px}.rackInfo>*{grid-column:1/-1}.rackInfo .sku{grid-column:auto;background:white;border-radius:15px;margin:0;padding:7px;gap:6px;border:1.5px solid transparent;display:grid;grid-template-columns:36% 1fr;grid-template-rows:auto auto;transition:border-color .3s,box-shadow .35s}.rackInfo .sku:only-of-type,.rackInfo .sku:first-of-type{grid-column:auto}.rackInfo .sku:nth-last-child(1):not(.sku+.sku){grid-column:1/-1;grid-template-columns:20% 1fr auto;grid-template-rows:auto}.rackInfo .sku .preview{width:100%;height:82px;grid-row:1/3;box-shadow:none;background:transparent;padding:1px}.rackInfo .sku .price{font-size:14px}.rackInfo .sku .qty{justify-content:start}.qty button:first-child{background:#f2f0f3}.rackInfo .sku.picked{border-color:#d70a50;box-shadow:0 5px 17px #c9004212}.rackInfo p,.rackInfo .line{margin:0}.rackInfo .sku .qty button{height:32px;width:35px}.strip{padding:12px 0}.strip button{flex-basis:72px}.strip img{height:46px}.strip sup{max-width:100%;font-size:10px}.thumbGroup{display:flex;justify-content:center;align-items:end;height:52px}.thumbGroup img{width:45%;margin:0 0 3px}.thumbGroup img+img{margin-left:-6px}.strip button:has(.thumbGroup){flex-basis:87px}
+#recs{display:grid;gap:10px}#recs h2{font-size:17px}.offer{display:grid;grid-template-columns:31% 1fr;background:white;border-radius:18px;padding:0;overflow:hidden;text-align:left;gap:0;transition:box-shadow .3s,transform .35s}.offer:hover{transform:translateY(-3px);box-shadow:0 9px 20px #75233a1a}.offer.active{outline:2px solid #cd0251}.art{position:relative;overflow:hidden;background:#811d28;min-height:118px}.art img{width:100%;height:100%;object-fit:cover;position:absolute;object-position:50% 90%;transition:transform .6s}.offer:hover .art img{transform:scale(1.09)}.art.run img{height:175%;bottom:-13%;object-position:22% 100%}.art.run.four img{object-position:68% 100%}.art.winter img{height:353%;object-position:95% 0;right:0;top:0}.offer .text{padding:10px 14px;display:flex;flex-direction:column;justify-content:center}.titleOffer{font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center}.titleOffer small{font-size:11px;color:#9b2453}.was{font-size:14px;font-weight:700;display:flex;gap:9px;align-items:center;color:#1d1922;white-space:nowrap}.was s{font:bold italic clamp(23px,2.15vw,33px) Arial;text-decoration-thickness:2px;text-decoration-color:#ce0755;letter-spacing:-1px}.now{color:#bb0044;font-weight:700;font-size:13px}.now b{font-size:20px;margin-left:6px}.hero{padding:16px 18px;background:radial-gradient(ellipse at var(--x,25%) 10%,white,transparent 75%),linear-gradient(130deg,#ffe5dc,#ffd4e2 66%,#fff1e0)}.hero h2{font-size:16px}.hero .total{font-size:25px;letter-spacing:-1px}.hero .stage{height:110px;margin:7px 0}.hero .stage.crowded{height:202px}.hero .stage.many{height:170px}.hero .stage b{font-size:10px;padding:2px 6px}.hero p{font-size:12px}.hero .was{margin-top:5px}.hero .was s{font-size:30px}.hero .now{font-size:15px}.hero .empty{display:flex;justify-content:center;align-items:center;gap:10px;margin:14px auto}.empty b{display:grid;place-items:center;border:1px dashed #aa7385;border-radius:17px;width:62px;height:72px;font-size:22px;font-weight:400;color:#a55870;background:#ffffff50}.empty b:first-child{transform:rotate(-7deg)}.empty b:last-child{transform:rotate(7deg)}
+#route{margin:0;max-height:none;overflow:visible}#route:empty{display:none}#route h2{font-size:17px}.clubInfo{font-size:13px;line-height:1.75;padding-block:8px}.mini{display:flex;flex-wrap:wrap;gap:5px}.mini span{background:#fff;border-radius:10px;padding:5px 9px;font-size:12px}.mini img{height:34px;width:38px;vertical-align:middle;object-fit:contain}.subnote{font-size:12px;color:#746676;margin-bottom:8px}#cost .was{color:white;font-size:13px}#cost .was s{font-size:22px;text-decoration-color:#ff709f}#cost .now{color:#ffa9c7}.foot{padding-bottom:0}
+@media(max-width:980px){.layout{grid-template-columns:minmax(0,1.4fr) minmax(300px,1fr);gap:12px}.rackInfo .sku .preview{height:64px}.rackInfo .sku .price{font-size:12px}.rackInfo .sku .qty button{width:28px}.offer .text{padding-inline:9px}}
+@media(max-width:850px){.layout{display:flex}.left{display:contents}.right{order:0;position:static;padding:10px}.hero{order:1}#recs{order:2;width:100%}#route{order:3;width:100%}.hero:has(.empty){display:none}.right>.line{margin-bottom:6px}.right>.line .sub{display:none}#modes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:8px 0}#modes button{flex-shrink:0;padding:7px 12px;font-size:12px}#filters{gap:3px}#filters button{padding:5px 7px;font-size:11px}.right h2{font-size:14px}.right .chip{font-size:11px}.orbit{height:155px}.rackInfo{padding:9px;gap:6px}.rackInfo .sku{display:flex;flex-direction:column;gap:3px;justify-content:center;padding:5px}.rackInfo .sku .preview{height:61px}.rackInfo .sku .price{flex:none;font-size:12px}.rackInfo .sku .qty button{width:36px;height:31px}.rackInfo .sku:nth-last-child(1):not(.sku+.sku){flex-direction:row;justify-content:space-between}.rackInfo .sku:nth-last-child(1):not(.sku+.sku) .preview{width:24%}.rackInfo p{font-size:12px}.strip{padding:8px 0}.strip button{flex-basis:64px}.strip img{height:40px}.thumbGroup{height:45px}.right .foot{font-size:11px;padding-top:6px}header{padding-block:6px}header a{top:61px}main>.line:first-child h1{font-size:5vw}#cost .was s{font-size:17px}#cost .now b{font-size:15px}.art{min-height:110px}.hero .stage{height:105px}.offer .was s{font-size:27px}.hero .line{gap:8px}.hero .was s{font-size:24px}#shop{scroll-margin-top:0}.subnote{font-size:11px}}
+
+.fit{background:linear-gradient(#ffcede33,#fb558128),url(hyrox.webp) 46% 39.4% / 620% auto no-repeat}.offer .text{line-height:1.4}#spec{display:flex;flex-wrap:wrap;gap:5px;align-items:center}#spec button{padding:8px 12px;font-size:13px}#spec .classnote{flex-basis:100%;padding:6px 0}.hero .now b{font-size:21px}#shop #filters{margin-left:auto}.right .line>.chip{margin-left:5px}.hero .stage button{max-width:25%}.hero .stage button img{object-position:center}.sku .price small{font-size:10px}.strip button{flex-shrink:0}.hero .stage button:has(img[src*="box"]),.hero .stage button:has(img[src*="183."]){width:24%}.hero .stage.many button{width:14%}.hero .stage.many{align-content:space-around}.right{align-self:start}#sumLine{line-height:1.7}#cost .total{font-size:22px;letter-spacing:-.6px}.hero .line .total{color:#a90042}.rackInfo .sku.picked{background:linear-gradient(150deg,#fff,#fff5f8)}.hero .stage .tile label{display:block}
+@media(max-width:850px){.left{display:contents}.right{width:100%}#cost .total{font-size:17px}#recs{grid-template-columns:1fr 1fr;gap:8px}#recs>.line{grid-column:1/-1}#recs .offer{grid-template-columns:1fr}#recs .art{min-height:78px}.art.run img{object-position:50% 76%;height:180%}.art.winter img{object-position:90% 6%;height:360%}#recs .was{font-size:12px;gap:5px}#recs .was s{font-size:21px}.now b{font-size:17px}.titleOffer{font-size:13px}.titleOffer small{font-size:10px}.offer .text{padding:9px}.fit{background-size:360%;background-position:44% 42%}.right>.line{gap:3px}#shop #filters{margin-left:0}.hero .line .total{font-size:19px}#shop .foot{display:none}#shop .alllist{padding:6px}#recs .offer .text{min-height:100px}}
+#route .rail{max-height:330px}.art.run img{height:250%;bottom:-16%;object-position:24% 99%}.art.run.four img{object-position:73% 99%}.hero .stage.many.crowded{height:230px}.hero .stage.many.crowded button{height:27%}.hero .stage button{min-width:0;flex-shrink:1}.hero .stage:not(.many){flex-wrap:nowrap}.hero .stage button img{max-width:100%}.offer .art.run{background:#881126}.now{white-space:nowrap}.classnote{font-size:13px;max-width:850px}#receipt .total{font-size:23px}.rackInfo .sku .preview img{height:100%;width:100%}.hero .stage button:has(img[src$="box.svg"]){min-width:19%}.hero .stage.many button:has(img[src$="box.svg"]){min-width:0}
+@media(max-width:850px){.art.run img{height:255%}.hero{scroll-margin-top:10px}.offer .text{justify-content:flex-start}.hero .stage.many{height:165px}#cost .mute{display:none}#receipt .total{font-size:18px}}
 </style>
 <header><img src="logo.webp" alt="动力之巅 × 欧福"><img class="signature" src="brush.png" alt="为科学训练而生"><a href="./">全系产品手册</a></header>
-<main><div class=line><h1>DIY 我的补给包</h1><button class=slim onclick="resetBag()">恢复推荐</button></div><nav id=modes></nav><div id=spec></div><div class=sub style="margin-bottom:10px">切换方案会重置搭配。选好后可复制清单分享。</div>
-<div class=layout><div class=left><div class=hero onpointermove="this.style.setProperty('--x',100*(event.clientX-this.getBoundingClientRect().left)/this.clientWidth+'%')" id=hero></div><section class=panel id=route></section></div><section id=shop class="panel right"><div class=line><h2>滑动选品</h2><span class=sub>点规格图预览 · 零售价</span><button class=chip onclick="wipe()">清空已选</button></div><nav id=filters></nav><div class="showcase" id="case"><div class="orbit" id="orbit" aria-label="左右滑动选品"></div><span id="marker" class="marker"></span><div class="rackInfo" id="rackInfo"></div></div><div class="strip" style="position:relative" id="strip"></div><button id="expand" class="alllist" onclick="toggleList()">展开商品列表 · 快速多选</button><div id=list hidden></div><p class=foot>单件和整盒分开计价。购买数量不代表一次食用量，冲调比例及每日用量以包装为准。</p></section></div></main>
+<main><div class=line><h1>DIY 我的补给包</h1><button class=slim onclick="resetBag()">重置搭配</button></div><nav id=modes></nav><div id=spec></div><div class=sub style="margin-bottom:10px">切换场景将重置搭配，可先复制清单。</div>
+<div class=layout><div class=left><div class=hero onpointermove="this.style.setProperty('--x',100*(event.clientX-this.getBoundingClientRect().left)/this.clientWidth+'%')" id=hero></div><section class=panel id=route></section><aside id=recs></aside></div><section id=shop class="panel right"><div class=line><h2>选产品</h2><nav id=filters></nav><button class=chip onclick="wipe()">清空已选</button></div><div class="showcase" id="case"><div class="orbit" id="orbit" aria-label="左右滑动选品"></div><span id="marker" class="marker"></span><div class="rackInfo" id="rackInfo"></div></div><div class="strip" style="position:relative" id="strip"></div><button id="expand" class="alllist" onclick="toggleList()">展开商品列表 · 快速多选</button><div id=list hidden></div><p class=foot>单件和整盒分开计价。购买数量不代表一次食用量，冲调比例及每日用量以包装为准。</p></section></div></main>
 <footer><div id=cost aria-live=polite></div><div id=floating></div><button onclick="jump('shop')">选产品</button><button class=pink onclick="bill()">查看清单</button></footer>
 <dialog id=receipt><div class=line><h2>我的补给清单</h2><button onclick="receipt.close()">关闭 ×</button></div><div id=cartRows></div><p id=sumLine class=foot></p><button class=dark onclick="copyBill(this)">复制清单和分享链接</button><textarea hidden id=output readonly></textarea></dialog>
 <script>
@@ -42,12 +53,12 @@ const plans=[["2:12", "3′08″", [["10 KM", "0:31:17", [0]], ["19 KM", "1:00:0
 const $=id=>document.getElementById(id),names=['等渗水合胶 · 草莓','等渗水合胶 · 樱桃','分段式能量胶','甜菜根液','小红瓶速耐饮','速度力量粉','赛道速耐饮','耐力运动营养粉','多维电解质粉','清酸 Ultra','蛋白饮 · 百香果','蛋白饮 · 草莓']
 const units=[['支',600],['支',600],['支',1000,9900,10],['瓶',1500,19900,15],['瓶',1990,19900,10],['袋',1990,19900,10],['支',990,19900,20],['袋',995,19900,20],['桶',19900],['包',1500,7900,7],['瓶',1990],['瓶',1990]]
 const use=['长距离途中撕口即食，按补水计划饮水。半马、全马参考图为每半小时 1 支。','途中撕口即食，可与草莓味交替，两种口味合并计数。','运动中旋开瓶盖，按节奏分次食用，拧紧后继续携带。','HYROX 参考图为赛前 2–3 小时饮用 1 瓶。','参考全马及 HYROX 方案，赛前 30 分钟饮用 1 瓶。','力量或间歇训练前约 30 分钟，按袋身标注的水量冲调。','半马参考图为赛前 30 分钟，全马按腕带节点。撕开即饮，含咖啡因。','长距离有氧运动前、中或后，按包装比例用水冲调。','按桶身标注的份量和水量冲调，长跑或骑行中分次饮用。','口含片。马拉松图按包计，HYROX 图按片计。清单按 1 包 1 片计，使用前请核对实物。','训练后开盖即饮，按个人需要补充蛋白质。','赛后 30 分钟内可开盖饮用，参考量 1 瓶。']
-const titles=['跑团套餐','全马腕带','半马','HYROX','日常训练','自由搭配'],phases=['全部','运动前','运动中','运动后'],phase=[2,2,2,1,1,1,2,2,2,2,3,3],training=['耐力跑','力量训练','骑行'],mins=[120,90]
+const titles=['跑团套餐','全马腕带','半马','HYROX','日常训练','自由搭配','冬训月卡','操课'],phases=['全部','运动前','运动中','运动后'],phase=[2,2,2,1,1,1,2,2,2,2,3,3],training=['耐力跑','力量训练','骑行'],mins=[120,90]
 let mode=0,v=0,bag={},filter=0,rows=[],baseBag={},label='',hint='',station='',pending=[],amount='',billText=''
 const photos={2:'jasmine.svg',5:'power-stick.svg',7:'endurance-stick.svg',9:'ultra-pack.svg',14:'jasmine-ten.svg',15:'beet-box.svg',16:'speed-box.svg',17:'160.webp',18:'race-box.svg',19:'199.webp',21:'183.webp'}
 const asset=k=>photos[k]||data[k%12][0]+'.webp'
 const cash=c=>'¥'+(c/100).toFixed(2),pic=i=>'<img src="'+asset(i)+'" alt="'+names[i%12]+'">',unit=k=>+k>=12?'盒':units[k][0],price=k=>units[k%12][+k>=12?2:1],keys=()=>Object.keys(bag).filter(k=>bag[k]>0)
-let selected=0,visible=[],openList=false,swipe=null,muteTap=false
+let selected=4,visible=[],openList=false,swipe=null,muteTap=false
 const motion=!matchMedia('(prefers-reduced-motion: reduce)').matches
 const animate=(el,frames,duration=520)=>motion&&el?.animate(frames,{duration,easing:'cubic-bezier(.22,.76,.24,1)'})
 const shortNames=['草莓胶','樱桃胶','分段胶','甜菜根','小红瓶','力量粉','赛道速耐饮','耐力粉','电解质粉','清酸','百香果','草莓蛋白']
@@ -55,12 +66,12 @@ function rack(){
  visible=names.map((_,i)=>i).filter(i=>$('row'+i))
  if(!visible.includes(selected))selected=visible[0]
  $('orbit').innerHTML=visible.map(i=>'<button id="orb'+i+'" aria-label="选中'+names[i]+'" onclick="if(!muteTap) choose('+i+')">'+pic(i)+'</button>').join('')
- $('strip').innerHTML=visible.map(i=>'<button id="thumb'+i+'" onclick="choose('+i+')">'+pic(i)+shortNames[i]+'<sup id="badge'+i+'"></sup></button>').join('')
+ $('strip').innerHTML=visible.map(i=>'<button id="thumb'+i+'" onclick="choose('+i+')"> <div class=thumbGroup>'+ (units[i][3]?pic(i+12)+pic(i):pic(i))+'</div>'+shortNames[i]+'<sup id="badge'+i+'"></sup></button>').join('')
  visible.forEach(i=>{$('row'+i).querySelector('img').onclick=()=>{choose(i);jump('shop')}})
  choose(selected)
 }
 function choose(i){
- $('orb'+i).querySelector('img').src=asset(i)
+ $('orb'+i).querySelector('img').src=asset(bag[i+12]&&!bag[i]?i+12:i)
  selected=i
  let j=visible.indexOf(i),len=visible.length
  visible.forEach((id,l)=>{
@@ -80,10 +91,13 @@ function choose(i){
  updateShelf()
 }
 function showUse(){$('usage').hidden=!$('usage').hidden}
-function updateShelf(){
- visible.forEach(i=>{const n=(bag[i]||0)+(bag[i+12]||0)*(units[i][3]||0);$('badge'+i).textContent=n?n+units[i][0]:'';$('row'+i).classList.toggle('selectedRow',n>0)})
+function updateShelf(changedShelf=false){
+ visible.forEach(i=>{const n=(bag[i]||0)+(bag[i+12]||0);$('badge'+i).textContent=[bag[i]?bag[i]+unit(i):'',bag[i+12]?bag[i+12]+'盒':''].filter(Boolean).join(' + ');
+ const primary=bag[i+12]&&!bag[i]?i+12:i;
+ if(i!==selected||!n||changedShelf)$('orb'+i).querySelector('img').src=asset(primary);
+ $('row'+i).querySelector('img').src=asset(primary);$('row'+i).classList.toggle('selectedRow',n>0)})
  document.querySelectorAll('.qty strong').forEach(e=>e.textContent=bag[e.id.replace(/\D/g,'')]||0)
- $('floating').innerHTML=keys().slice(0,9).map(pic).join('')
+ hilite();$('floating').innerHTML=keys().slice(0,9).map(pic).join('')
 }
 function stepShelf(step){choose(visible[(visible.indexOf(selected)+step+visible.length)%visible.length])}
 $('orbit').onpointerdown=e=>{swipe=e.clientX;muteTap=false;if(e.target.setPointerCapture)e.target.setPointerCapture(e.pointerId)}
@@ -110,16 +124,36 @@ function flight(k,delta,rect){
 }
 
 function jump(id){$(id).scrollIntoView({behavior:'smooth',block:'start'})}
+const classes=[
+ ['动感单车','站姿爬坡、坐姿冲刺与变阻力骑行。','长课或连续上课时，可将耐力运动营养粉按包装冲调，分次饮用。',{7:1},7],
+ ['搏击操','跟随音乐做直拳、摆拳、踢腿与移动组合。','连上两节时，可在课间按需选一支等渗胶，配合饮水。单节可只带水。',{0:1},0],
+ ['有氧舞蹈','舞步、踏板和连续跳跃组合。','出汗多时可选多维电解质粉，按标签取用并冲调。整桶为备货规格。',{8:1},8],
+ ['杠铃操','轻重量、多次数的深蹲、推举、划船。','训练前可选速度力量粉，按标签冲调。练后想补蛋白可选一瓶蛋白饮。',{5:1,11:1},5],
+ ['瑜伽 / 普拉提','拉伸、核心控制与呼吸练习。','轻量课带水即可。课后有蛋白补充需求时，可自行添加蛋白饮。',{},10]
+]
+const clubRetail=[17070,18270],clubPrice=[8900,9900]
+const striked=(r,p)=>'<div class="was">零售价 <s>'+cash(r)+'</s></div><div class="now">跑团专属价 <b>¥'+p/100+'</b></div>'
+function offers(){
+ $('recs').innerHTML='<div class=line><h2>场景推荐</h2><span class=sub>点选整套替换当前搭配</span></div>'+['3H 全马','4H 全马','冬训月卡'].map((n,j)=>'<button class="offer '+((mode===0&&v===j)||(mode===6&&j===2)?'active':'')+'" onclick="applyOffer('+j+')"><span class="art '+['run','run four','winter'][j]+'"><img src="'+['full3.webp','full4.webp','camp.webp'][j]+'" alt=""></span><div class=text><div class=titleOffer>'+n+'<small>'+(j===2?'1 套':'含 '+(7+2*j)+' 支胶')+'</small></div>'+(j===2?'<div class=was>零售价 <b style="font-size:27px">¥199</b> / 套</div><span class=sub>双口味能量胶 · 清酸 · 双饮</span>':striked(clubRetail[j],clubPrice[j]))+'</div></button>').join('')+'<button class="offer '+(mode===7?'active':'')+'" onclick="applyOffer(3)"><span class="art fit"></span><div class=text><div class=titleOffer>操课 <small>5 类课程</small></div><div class=was>单车课 · 零售价 ¥9.95</div><span class=sub>单车 · 搏击 · 舞蹈 · 杠铃 · 瑜伽</span></div></button>'
+}
+function applyOffer(j){init(j===3?7:j===2?6:0,j<2?j:0);jump(j===3?'spec':'hero')}
+function isOriginal(){return JSON.stringify(bag)===JSON.stringify(baseBag)}
+function pricePanel(){return mode===0&&isOriginal()?striked(clubRetail[v],clubPrice[v]):'<div class=total>'+amount+'</div>'}
+function classRoute(){
+ const c=classes[v]
+ return '<h2>'+c[0]+'</h2><p class=clubInfo>'+c[1]+'</p><p>'+c[2]+'</p><p class=foot>可选搭配 · 普通单节课可只带水，购买数量不代表一节课用量。</p><div class=mini>'+[...new Set([c[4],8,11])].map(i=>'<button class=slim onclick="focusItem('+i+')">'+pic(i)+names[i]+' '+cash(price(i))+'</button>').join('')+'</div>'
+}
+
 function init(m,t=0){
  mode=m;v=t;filter=0;rows=[];station='';hint='';let opt='',b={}
  const add=(a,z,ids)=>rows.push([a,z,ids]),btn=(n,i)=>'<button class="'+(i===v?'on':'')+'" onclick="init('+mode+','+i+')">'+n+'</button>'
- $('modes').innerHTML=titles.map((n,i)=>'<button class="'+(i===mode?'on':'')+'" onclick="init('+i+','+(i===1?5:0)+')">'+n+'</button>').join('')
+ $('modes').innerHTML=[5,7,0,6,1,2,3,4].map(i=>'<button class="'+(i===mode?'on':'')+'" onclick="init('+i+','+(i===1?5:0)+')">'+titles[i]+'</button>').join('')
  if(m<=1){
  let p=plans[m?t:t?9:5];label=p[0]+' 全马'+(m?'腕带':'跑团包')
- opt=m?'目标完赛　<select aria-label="目标完赛时间" onchange="init(1,+this.value)">'+plans.map((r,i)=>'<option value="'+i+'" '+(i===t?'selected':'')+'>'+r[0]+'　'+r[1]+' / km</option>').join('')+'</select>':['3H · ¥89','4H · ¥99'].map(btn).join('')
+ opt=m?'目标完赛　<select aria-label="目标完赛时间" onchange="init(1,+this.value)">'+plans.map((r,i)=>'<option value="'+i+'" '+(i===t?'selected':'')+'>'+r[0]+'　'+r[1]+' / km</option>').join('')+'</select>':['3H 全马','4H 全马'].map(btn).join('')
  add('赛前 30 分钟','起跑准备',[4,0,9]);p[2].forEach(([km,time,ids])=>add(km==='HALF'?'半程':km,time,ids));add('赛后 30 分钟内','完赛',[11])
  rows.forEach(r=>r[2].forEach(i=>b[i]=(b[i]||0)+1))
- if(!m){b[0]=t?9:7;delete b[9];b[21]=1;hint='合作跑团原组合专享。腕带列出 '+(b[0]-1)+' 支胶，套餐另含 1 支备用。清酸整盒 7 包。'}
+ if(!m){selected=0;b[0]=t?9:7;delete b[9];b[21]=1;hint='合作跑团原组合专享。腕带列出 '+(b[0]-1)+' 支胶，套餐另含 1 支备用。清酸整盒 7 包。'}
  else{if(t<2)b[9]=4;hint='按目标腕带的累计时间和公里数展示。'+(t<2?'清酸清单为 4 包，标注节点用 3 包，另留 1 包。':'')+'实际里程和时间可能略有偏差。'}
  }else if(m===2||m===3){
  const half=m===2,d=mins[m-2];label=half?'半程马拉松':'HYROX'
@@ -130,11 +164,16 @@ function init(m,t=0){
  add('赛后 30 分钟内','结束',half?[9]:[11]);rows.forEach(r=>r[2].forEach(i=>b[i]=(b[i]||0)+1))
  hint=(half?'赛中按每 30 分钟 1 支胶、每小时 1 包清酸估算。':'原图每 20–30 分钟 1 支胶，此处按 30 分钟估算。清酸按片记录、按包购买。')+'完赛时刻不重复计算。'
  }else if(m===4){opt=training.map(btn).join('');label=training[t];b=[{7:1,0:1,10:1},{5:1,11:1},{8:1,2:1}][t];Object.keys(b).sort((a,b)=>phase[a]-phase[b]).forEach(i=>add(phases[phase[i]],'可选',[+i]));hint='训练搭配示例，整桶按购买单位计价。'}
- else{label='自由搭配';hint='从下方产品中选择规格和数量，点开「怎么吃」查看使用方式。'}
- $('spec').innerHTML=opt;baseBag={...b};bag={...b};catalog();render()
+ else if(m===6){label='冬训月卡 · 1 套';b={0:5,1:5,4:1,6:4,21:1};selected=9;hint='小红瓶 1 瓶、清酸 Ultra 1 盒、草莓和樱桃等渗胶各 5 支、赛道速耐饮 4 支。按月分次使用。变更后按单品零售价计算。'}
+ else if(m===7){const c=classes[t];label=c[0];b={...c[3]};selected=c[4];opt=classes.map((z,i)=>btn(z[0],i)).join('')+'<div class=classnote>'+c[1]+' '+c[2]+'</div>'}
+ else{selected=4;label='自由搭配';hint='从下方产品中选择规格和数量，点开「怎么吃」查看使用方式。'}
+ offers();$('spec').innerHTML=opt;baseBag={...b};bag={...b};catalog();render()
 }
-function resetBag(){bag={...baseBag};render()}
+function resetBag(){bag={...baseBag};catalog();render()}
 function wipe(){bag={};render()}
+function hilite(){
+ document.querySelectorAll('#rackInfo .sku').forEach(el=>{const k=+el.querySelector('strong').id.slice(7);el.classList.toggle('picked',!!bag[k])})
+}
 function preview(k){
  const i=k%12
  if(selected!==i)choose(i)
@@ -162,32 +201,37 @@ function render(changed=-1){
  const ks=keys(),same=JSON.stringify(bag)===JSON.stringify(baseBag),deal=mode===0&&same
  pending=deal?[]:ks.filter(k=>price(k)==null)
  const sum=ks.reduce((s,k)=>s+(price(k)||0)*bag[k],0)
- amount=deal?'跑团专享价 '+cash(v?9900:8900):pending.length?(pending.length===ks.length?'待询价':'已计价 '+cash(sum)):'零售价 '+cash(sum)
+ amount=mode===6&&same?'零售价 ¥199 / 套':deal?'零售价 '+cash(sum)+' · 跑团专属价 '+cash(clubPrice[v]):pending.length?(pending.length===ks.length?'待询价':'已计价 '+cash(sum)):'零售价 '+cash(sum)
  const note=pending.length?'另有 '+pending.length+' 项待询价，未计入金额':deal?'仅限合作跑团 · 改动后按零售价计':'按所选规格零售价计算'
- $('hero').innerHTML='<small>MOTIONVITA　 /　 '+(same&&mode!==5?'推荐组合':'自选组合')+'</small><div class=line><h2>'+label+'</h2><div class=total>'+amount+'</div></div><div class="stage '+(ks.length>12?'crowded many':ks.length>5?'many':'')+'">'+(ks.map(k=>'<button id="slot'+k+'" title="'+names[k%12]+'" onclick="focusItem('+k+')">'+pic(k)+'<b>'+bag[k]+unit(k)+'</b></button>').join('')||'<button style="width:auto" onclick="jump(\'shop\')">＋ 选择第一款产品</button>')+'</div><div class=line><p>'+(deal?'零售价 '+cash(sum)+' · 省 '+cash(sum-(v?9900:8900))+'<br>':'')+note+'</p><button class=slim onclick="jump(\'shop\')">调整搭配</button></div>'
+ $('hero').innerHTML='<small>MOTIONVITA　 /　 '+(same&&mode!==5?'推荐组合':'自选组合')+'</small><div class=line><h2>'+label+'</h2>'+pricePanel()+'</div><div class="stage '+(ks.length>12?'crowded many':ks.length>5?'many':'')+'">'+(ks.map(k=>'<button id="slot'+k+'" title="'+names[k%12]+'" onclick="focusItem('+k+')">'+pic(k)+'<b>'+bag[k]+unit(k)+'</b></button>').join('')||'<button style="width:auto" onclick="jump(\'shop\')">＋ 选择第一款产品</button>')+'</div><div class=line><p>'+(deal?'节省 '+cash(sum-clubPrice[v])+' · ':'')+(mode===6&&same?'冬训月卡固定套价 · 调整后按单品计':note)+'</p><button class=slim onclick="jump(\'shop\')">调整搭配</button></div>'
+ if(!ks.length)$('hero').innerHTML='<div class=line><h2>我的补给包</h2>'+pricePanel()+'</div><div class=empty><b>＋</b><b>＋</b><b>＋</b></div><p style="text-align:center">点选单件或整盒旁的 ＋，查看搭配效果</p>'
  if(bag[9]>=6){
  const count=Math.floor((bag[9]+1)/7),saved=Math.min(count*7,bag[9])*1500-count*7900
  if(count+(bag[21]||0)<=99)$('hero').insertAdjacentHTML('beforeend','<button style="margin-top:10px;color:#a60043;font-size:13px" onclick="swapUltra()">清酸换成 '+count+' 盒'+(bag[9]%7===6?'，多 1 包':'')+'，省 '+cash(saved)+'</button>')
  }
- $('cost').innerHTML='<b>'+amount+'</b><div class=mute>'+(pending.length?'另 '+pending.length+' 项待询价':ks.length+' 种规格')+'</div>'
+ $('cost').innerHTML=pricePanel()+'<div class=mute>'+(pending.length?'另 '+pending.length+' 项待询价':ks.length+' 种规格')+'</div>'
  $('route').innerHTML='<h2>'+(mode===5?'我的补给顺序':'补给参考')+'</h2><p class=foot>'+hint+'</p>'+station+(!same&&mode!==5?'<p class=price>已调整清单，下方保留原方案供对照。</p>':'')+'<div class=rail>'+rows.map(([a,z,ids])=>'<div class=stop><b>'+a+'</b>　'+z+'<br>'+ids.map(i=>'<span>'+pic(i)+names[i]+' 1'+(i===9&&mode===3?'片':unit(i))+'</span>').join('')+'</div>').join('')+'</div>'+(!same||mode===5?'<h2>已选产品怎么吃</h2>'+[...new Set(ks.map(k=>k%12))].sort((a,b)=>phase[a]-phase[b]).map(i=>'<div class=stop><b>'+names[i]+'</b>　'+use[i]+'</div>').join(''):'')+'<p class=sub>按个人体能、运动强度和耐受调整。请核对包装标示及每日用量，留意含咖啡因产品。各方案独立参考，勿叠加。</p>'
+ if(mode===5&&!ks.length)$('route').innerHTML=''
+ if(mode===7)$('route').innerHTML=classRoute()
+ if(mode===6&&same)$('route').innerHTML='<h2>冬训月卡内容</h2><p class=clubInfo>'+hint+'</p>'
  if(!$('list').children.length||!$('filters').querySelector('.on')||$('filters').querySelector('.on').textContent!==phases[filter])catalog()
- updateShelf()
+ updateShelf(true)
+ if(changed>=0&&selected===changed%12&&bag[changed])$('orb'+selected).querySelector('img').src=asset(changed)
  $('hero').style.setProperty('--tint','#'+data[(changed<0?+(ks[0]||0):changed)%12][8]+'ae')
  ks.forEach((k,j)=>{if(changed<0||+k===changed)animate($('slot'+k),[{opacity:.1,transform:'translateY(36px) rotate(-16deg) scale(.58)'},{opacity:1,transform:'translateY(-8px) rotate(4deg) scale(1.09)',offset:.72},{transform:'none',opacity:1}],490+35*j)})
  animate($('cost'),[{transform:'translateY(5px)',opacity:.5},{transform:'none',opacity:1}],330)
  
 }
 function bill(){
- const lines=keys().map(k=>[names[k%12]+' × '+bag[k]+unit(k),mode===0&&JSON.stringify(bag)===JSON.stringify(baseBag)?'套餐内':price(k)==null?'待询价':cash(price(k)*bag[k])])
+ const lines=keys().map(k=>[names[k%12]+' × '+bag[k]+unit(k),(mode===0||mode===6)&&isOriginal()?'套餐内':price(k)==null?'待询价':cash(price(k)*bag[k])])
  $('cartRows').innerHTML=lines.map(([a,b],j)=>'<div class=line>'+pic(keys()[j])+'<span>'+a+'</span><b>'+b+'</b></div>').join('')||'还没有选择产品'
- $('sumLine').textContent=amount+(pending.length?'，另有 '+pending.length+' 项未计价':'')
- billText=label+(label===titles[mode]?'':'（'+titles[mode]+'）')+'\n'+lines.map(l=>l.join('　')).join('\n')+'\n'+$('sumLine').textContent+'\n'+location.href.split('#')[0]+'#'+[mode,v,...mins,...keys().map(k=>k+'x'+bag[k])].join(',')
+ $('sumLine').innerHTML=pricePanel()
+ billText=label+(label===titles[mode]?'':'（'+titles[mode]+'）')+'\n'+lines.map(l=>l.join('　')).join('\n')+'\n'+amount+'\n'+location.href.split('#')[0]+'#'+[mode,v,...mins,...keys().map(k=>k+'x'+bag[k])].join(',')
  $('output').hidden=true;$('receipt').querySelector('.dark').textContent='复制清单和分享链接';$('receipt').showModal()
 }
 async function copyBill(el){try{await navigator.clipboard.writeText(billText);el.textContent='已复制'}catch{let o=$('output');o.hidden=false;o.value=billText;o.select();el.textContent='请长按复制'}}
 let [m,t,h,y,...arr]=location.hash.slice(1).split(',')
-if(/^[0-5]$/.test(m)&&/^\d{1,2}$/.test(t)&&+t<[2,13,1,1,3,1][m]&&[h,y].every(s=>/^\d+$/.test(s)&&+s>=60&&+s<=210)){
+if(/^[0-7]$/.test(m)&&/^\d{1,2}$/.test(t)&&+t<[2,13,1,1,3,1,1,5][m]&&[h,y].every(s=>/^\d+$/.test(s)&&+s>=60&&+s<=210)){
  mins[0]=+h;mins[1]=+y;init(+m,+t);bag={};for(let item of arr){if(!/^\d{1,2}x[1-9]\d?$/.test(item))continue;let [k,n]=item.split('x').map(Number);if(k<12||[14,15,16,17,18,19,21].includes(k))bag[k]=n}render()
-}else if(/^#pick=([0-9]|1[01])$/.test(location.hash)){init(5);let id=+location.hash.slice(6);change(id,1);focusItem(id)}else init(0)
+}else if(/^#pick=([0-9]|1[01])$/.test(location.hash)){init(5);let id=+location.hash.slice(6);change(id,1);focusItem(id)}else init(location.hash==="#classes"?7:location.hash==="#winter"?6:5)
 </script></html>
